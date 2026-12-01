@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-01T07:08:27.675Z",
+  "testedAt": "2026-12-01T07:42:42.225Z",
   "credentialsUsed": false,
   "accountOrCharacterCreated": false,
   "results": [
@@ -26,7 +26,7 @@
       ],
       "health": {
         "status": 200,
-        "build": "10d9a8faeb0e"
+        "build": "8266625cb29b"
       },
       "session": {
         "status": 200,
@@ -52,6 +52,10 @@
         },
         {
           "path": "/api/session",
+          "status": 200
+        },
+        {
+          "path": "/api/health",
           "status": 200
         },
         {
@@ -83,7 +87,7 @@
       ],
       "health": {
         "status": 200,
-        "build": "10d9a8faeb0e"
+        "build": "8266625cb29b"
       },
       "session": {
         "status": 200,
@@ -144,7 +148,7 @@
       ],
       "health": {
         "status": 200,
-        "build": "10d9a8faeb0e"
+        "build": "8266625cb29b"
       },
       "session": {
         "status": 200,

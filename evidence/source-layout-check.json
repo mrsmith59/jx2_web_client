@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-01T07:45:42.421Z",
+  "modules": 142,
+  "entryLines": 4,
+  "sessionLines": 751,
+  "stageLines": 258,
+  "features": 73,
+  "stageGroups": 22,
+  "controllers": 9,
+  "cycles": [],
+  "newUnboundIdentifiers": [],
+  "remainingEscapedReadableText": [],
+  "unitTests": {
+    "passed": 25,
+    "failed": 0
+  },
+  "differential": {
+    "comparisons": 91,
+    "failed": 0,
+    "errors": []
+  },
+  "missingImports": [],
+  "snapshotHashMismatches": [],
+  "browserModes": [
+    {
+      "mode": "snapshot",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "source",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "build",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "errors": [],
+      "failed": []
+    }
+  ],
+  "accountEvidence": "evidence/source-layout-account-game.json",
+  "build": "142 ESM modules with source maps; code-only build"
+}

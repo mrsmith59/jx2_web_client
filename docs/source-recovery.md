@@ -4,33 +4,34 @@ Source bắt đầu từ các bundle nguyên byte trong `public/dist`. `npm run 
 chạy lại toàn bộ bước giải chuỗi, đổi tên theo binding, bung cú pháp nén và tách module.
 Các sửa đổi ở `src` sẽ bị ghi đè; sửa quy tắc trong `tools` để tái tạo được kết quả.
 Bản source trước lượt này được sao lưu tại
-`evidence/source-backups/before-readable-pass.tgz`.
+`evidence/source-backups/before-readable-pass.tgz`; bản ngay trước khi tách
+module nằm tại `evidence/source-backups/before-module-layout.tgz`.
 
 ## Chỗ sửa theo chức năng
 
-| Chức năng                                              | Source                                           |
-| ------------------------------------------------------ | ------------------------------------------------ |
-| Đăng nhập, request API, timeout, boot                  | `src/auth/portal.js`                             |
-| Chọn / vào / xóa / khôi phục nhân vật                  | `src/ui/character-hub.js`                        |
-| WebSocket, reconnect, command / reply                  | `src/network/transport.js`                       |
-| MessagePack, entity delta                              | `src/network/messagepack.js`, `state-delta.js`   |
-| Session asset key, world / map / skill pack            | `src/network/asset-packs.js`                     |
-| State nhân vật, NPC, item rơi, listener                | `src/game/state.js`                              |
-| Auto chiến đấu, tìm vị trí bắn, thoát kẹt              | `src/game/auto-combat.js`                        |
-| Hotbar, skill / item tại từng ô                        | `src/game/hotbar.js`                             |
-| Bản đồ, scene, render nhân vật và preview              | `src/engine/assets-renderer.js`                  |
-| JXM / JXA, bone matrix, skin, attachment               | `src/engine/model-loader.js`                     |
-| Fetch asset, gzip, đường dẫn WebP                      | `src/engine/asset-loader.js`                     |
-| Chuyển mã chữ legacy / GBK                             | `src/engine/text-codec.js`                       |
-| Âm thanh và thiết lập âm lượng                         | `src/engine/audio.js`                            |
-| Giao diện hành trang và item                           | `src/ui/item-panels.js`                          |
-| Màn hình tải, menu thao tác                            | `src/ui/loading-screen.js`, `action-menu.js`     |
-| Đích dịch chuyển và catalog tĩnh                       | `src/game/teleport-destinations.js`, `src/data/` |
-| Three.js r186 phát hành kèm game                       | `src/vendor/three-r186.js`                       |
-| Điều phối thế giới, HUD và subsystem còn trong closure | `src/game/main.js`                               |
+| Chức năng                                   | Source                                           |
+| ------------------------------------------- | ------------------------------------------------ |
+| Đăng nhập, request API, timeout, boot       | `src/auth/portal.js`                             |
+| Chọn / vào / xóa / khôi phục nhân vật       | `src/ui/character-hub.js`                        |
+| WebSocket, reconnect, command / reply       | `src/network/transport.js`                       |
+| MessagePack, entity delta                   | `src/network/messagepack.js`, `state-delta.js`   |
+| Session asset key, world / map / skill pack | `src/network/asset-packs.js`                     |
+| State nhân vật, NPC, item rơi, listener     | `src/game/state.js`                              |
+| Auto chiến đấu, tìm vị trí bắn, thoát kẹt   | `src/game/auto-combat.js`                        |
+| Hotbar, skill / item tại từng ô             | `src/game/hotbar.js`                             |
+| Bản đồ, scene, render nhân vật và preview   | `src/engine/assets-renderer.js`                  |
+| JXM / JXA, bone matrix, skin, attachment    | `src/engine/model-loader.js`                     |
+| Fetch asset, gzip, đường dẫn WebP           | `src/engine/asset-loader.js`                     |
+| Chuyển mã chữ legacy / GBK                  | `src/engine/text-codec.js`                       |
+| Âm thanh và thiết lập âm lượng              | `src/engine/audio.js`                            |
+| Giao diện hành trang và item                | `src/ui/item-panels.js`                          |
+| Màn hình tải, menu thao tác                 | `src/ui/loading-screen.js`, `action-menu.js`     |
+| Đích dịch chuyển và catalog tĩnh            | `src/game/teleport-destinations.js`, `src/data/` |
+| Three.js r186 phát hành kèm game            | `src/vendor/three-r186.js`                       |
+| Entry point và controller ứng dụng          | `src/game/main.js`, `src/app/`                   |
 
 Đã giải **11.289 lời gọi chuỗi**, bỏ **760 alias decoder** và khôi phục hơn
-**3.600 binding** có tên mô tả; source hiện có **36 module ESM**.
+**3.600 binding** có tên mô tả. Lượt tách tiếp theo tổ chức source thành **142 module ESM**; `main.js` còn **4 dòng**.
 
 ## Cách phục dựng
 
@@ -75,15 +76,53 @@ khách mới. Unit test đối chiếu riêng toàn bộ 537 chuỗi RC4 với d
 VM giới hạn thời gian; đây là bước kiểm chứng runtime, khác với pipeline tĩnh.
 Kết quả được ghi tại `evidence/readability-check.json`.
 
-Source vẫn có biến local chưa suy ra được tên và closure điều phối lớn. Không có
+Source vẫn có biến local chưa suy ra được tên. Không có
 source map gốc nên không thể xác nhận tên private, comment, TypeScript types hay
 cấu trúc repository trước build. Đây là source phục dựng có thể sửa và build lại,
 không phải bản sao xác minh của repository chưa phát hành. API, login và WebSocket
 vẫn sử dụng dịch vụ gốc thông qua proxy hiện có.
 
-Lượt kiểm chứng sau phục dựng: 22 bài test qua, 91 phép đối chiếu engine khớp,
-36 module build với source map. Đã đăng nhập tài khoản test, vào Biện Kinh (map
-200), mở Hành trang / Bản thân, xác minh 4 export UI tải động và nhận 2.844
-frame WebSocket trong khoảng theo dõi; không ghi nhận JS error. Model p0 trả
-200 từ đĩa, đúng 15.212 byte và hash gốc. Chi tiết:
-`evidence/readability-account-game.json`, `evidence/readability-status.json`.
+Lượt kiểm chứng sau khi tách module: 25 bài test qua, 91 phép đối chiếu engine
+khớp, 142 module build với source map. Cả snapshot/source/build mở màn hình
+đăng nhập và import được graph game, không có lỗi JS hay request thất bại trong
+phạm vi kiểm tra trước đăng nhập. Phiên tài khoản test hiện có vào Biện Kinh
+(map 200), mở Hành trang / Bản thân / Kỹ năng, nhận dữ liệu WebSocket và không
+ghi nhận JS error trong khoảng theo dõi. Model p0 trả 200, đúng 15.212 byte và
+hash gốc. Chi tiết: `evidence/source-layout-account-game.json`,
+`evidence/readability-status.json`.
+
+## Cấu trúc sau khi tách main.js
+
+`src/game/main.js` là entry point 4 dòng. Logic từng phần nằm trong module riêng:
+
+| Phần                                                       | File / thư mục                                                            |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Tạo phiên và thứ tự khởi tạo                               | `src/app/session.js`                                                      |
+| State dùng chung trong phiên                               | `src/app/runtime-context.js`                                              |
+| Tải dữ liệu và bắt đầu thế giới                            | `src/app/world-entry.js`                                                  |
+| Bind sự kiện và cập nhật HUD                               | `src/app/hud-events.js`, `hud-render.js`                                  |
+| Gửi lệnh, chiến đấu và di chuyển                           | `src/app/command-actions.js`, `combat-actions.js`, `movement-controls.js` |
+| Ghép class stage                                           | `src/engine/game-stage.js`                                                |
+| Camera, actor, animation, effect, bản đồ và vòng render    | `src/engine/stage/`                                                       |
+| Render batch và cache GPU                                  | `src/engine/*-batching.js`, `map-texture-cache.js`                        |
+| Mỗi màn hình HUD / bản đồ / chat / xã hội                  | `src/ui/`                                                                 |
+| Điều khiển bàn phím, chuột và cảm ứng                      | `src/input/`                                                              |
+| Nhiệm vụ theo chương                                       | `src/quests/chapters/`                                                    |
+| Chính sách tự động, cây trồng, nhập môn, hướng dẫn tân thủ | `src/automation/`                                                         |
+
+Khối stage trước đây hơn 8.500 dòng được chia thành 22 nhóm phương thức.
+`game-stage.js` còn khoảng 260 dòng cho constructor, static methods và ghép nhóm.
+Khi ghép giữ nguyên descriptor, getter, async method và đích của `super`.
+Các controller phiên chia sẻ `runtime`; hàm được đăng ký trước khi chạy các
+initializer theo thứ tự cũ. Lời gọi hàm giữ ngữ nghĩa `this` của module ESM.
+
+Chuỗi hiển thị dùng ký tự Unicode trực tiếp, chẳng hạn:
+
+```js
+say: `${name}: cổng Giang Tân chưa mở, cần Thần Hành Bảo Điển dùng được`;
+```
+
+Các escape điều khiển như `\n`, biểu thức regex và raw của tagged template
+được giữ khi cần để không đổi ý nghĩa. Bản đồ tách file và ánh xạ tên được lưu
+trong `evidence/source-layout.json`. Pipeline tại `tools/finalize-source.mjs`
+được gọi tự động từ `npm run recover`.

@@ -24535,6 +24535,13 @@
     "newUnboundIdentifiers": [],
     "originalGlobalNames": 257
   },
+  "layout": {
+    "manifest": "evidence/source-layout.json",
+    "entry": "src/game/main.js",
+    "featureModules": 73,
+    "stageGroups": 22,
+    "controllers": 9
+  },
   "extracted": [
     {
       "path": "network/messagepack.js",

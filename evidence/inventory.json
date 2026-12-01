@@ -1,7 +1,287 @@
 {
-  "generatedAt": "2026-12-01T07:07:19.913Z",
+  "generatedAt": "2026-12-01T07:41:59.456Z",
   "evidenceType": "Static source observations; endpoint listings do not establish authorization or runtime reachability.",
   "modules": [
+    {
+      "file": "src/app/combat-actions.js",
+      "bytes": 18955,
+      "imports": [
+        "/src/app/runtime-context.js",
+        "/src/engine/combat-effects.js",
+        "/src/quests/pack-reader.js",
+        "/src/ui/skill-tooltips.js",
+        "/src/engine/assets-renderer.js",
+        "/src/app/text-helpers.js",
+        "/src/automation/newbie-guide.js",
+        "/src/ui/npc-dialog.js"
+      ],
+      "exports": [
+        "castSkill",
+        "Us",
+        "r3",
+        "Vx",
+        "P7",
+        "R7",
+        "l3",
+        "C0",
+        "F7",
+        "Oc",
+        "v0",
+        "S0",
+        "z7",
+        "Xy",
+        "A0",
+        "K7"
+      ]
+    },
+    {
+      "file": "src/app/command-actions.js",
+      "bytes": 8683,
+      "imports": [
+        "/src/app/runtime-context.js",
+        "/src/engine/bow-animation.js",
+        "/src/engine/assets-renderer.js",
+        "/src/app/text-helpers.js",
+        "/src/ui/desktop-layout.js"
+      ],
+      "exports": [
+        "sendCommand",
+        "B7",
+        "q7",
+        "Kx",
+        "vo"
+      ]
+    },
+    {
+      "file": "src/app/hud-events.js",
+      "bytes": 30544,
+      "imports": [
+        "/src/app/runtime-context.js",
+        "/src/ui/npc-dialog.js",
+        "/src/app/text-helpers.js",
+        "/src/engine/combat-effects.js",
+        "/src/ui/skill-tooltips.js",
+        "/src/game/hotbar.js",
+        "/src/ui/hud.js",
+        "/src/ui/skill-aim.js",
+        "/src/ui/control-settings.js",
+        "/src/ui/minimap.js",
+        "/src/ui/action-menu.js",
+        "/src/ui/system-settings.js",
+        "/src/ui/chat.js",
+        "/src/input/keymap.js",
+        "/src/ui/hud-shell.js",
+        "/src/input/touch-controls.js",
+        "/src/ui/target-frame.js",
+        "/src/ui/skill-progress.js",
+        "/src/input/combat-input.js"
+      ],
+      "exports": [
+        "installHudEvents"
+      ]
+    },
+    {
+      "file": "src/app/hud-render.js",
+      "bytes": 26334,
+      "imports": [
+        "/src/app/runtime-context.js",
+        "/src/ui/minimap.js",
+        "/src/app/text-helpers.js",
+        "/src/ui/item-helpers.js",
+        "/src/ui/hud.js",
+        "/src/game/hotbar.js",
+        "/src/ui/npc-dialog.js",
+        "/src/ui/equipment-summary.js",
+        "/src/game/status-effects.js"
+      ],
+      "exports": [
+        "renderHud",
+        "el",
+        "tp",
+        "Jr",
+        "Vy",
+        "Ex",
+        "u0",
+        "Dc",
+        "Uc",
+        "Qc",
+        "Dx"
+      ]
+    },
+    {
+      "file": "src/app/movement-controls.js",
+      "bytes": 3278,
+      "imports": [
+        "/src/app/runtime-context.js",
+        "/src/ui/skill-tooltips.js",
+        "/src/input/combat-input.js"
+      ],
+      "exports": [
+        "Yy",
+        "n$",
+        "e$",
+        "g3"
+      ]
+    },
+    {
+      "file": "src/app/runtime-context.js",
+      "bytes": 130,
+      "imports": [],
+      "exports": []
+    },
+    {
+      "file": "src/app/session-lifecycle.js",
+      "bytes": 8557,
+      "imports": [
+        "/src/app/runtime-context.js",
+        "/src/app/text-helpers.js",
+        "/src/engine/combat-effects.js",
+        "/src/automation/newbie-guide.js",
+        "/src/network/state-delta.js"
+      ],
+      "exports": [
+        "startAssetHeartbeat",
+        "$0",
+        "T7",
+        "C7",
+        "M7",
+        "b0",
+        "Ri",
+        "Jn",
+        "Iy",
+        "S7",
+        "Lx",
+        "A7"
+      ]
+    },
+    {
+      "file": "src/app/session-transport.js",
+      "bytes": 10952,
+      "imports": [
+        "/src/app/runtime-context.js",
+        "/src/app/text-helpers.js",
+        "/src/engine/assets-renderer.js",
+        "/src/engine/combat-effects.js"
+      ],
+      "exports": [
+        "V7",
+        "Ux",
+        "L0",
+        "applyServerState",
+        "N0",
+        "X7",
+        "U7",
+        "Q7",
+        "x3",
+        "Y7",
+        "al",
+        "J7",
+        "qx",
+        "u3",
+        "Z7"
+      ]
+    },
+    {
+      "file": "src/app/session.js",
+      "bytes": 19938,
+      "imports": [
+        "/src/app/runtime-context.js",
+        "/src/input/keymap.js",
+        "/src/ui/control-settings.js",
+        "/src/engine/assets-renderer.js",
+        "/src/input/touch-controls.js",
+        "/src/auth/portal.js",
+        "/src/app/text-helpers.js",
+        "/src/ui/battle-score.js",
+        "/src/input/combat-input.js",
+        "/src/quests/pack-reader.js",
+        "/src/engine/combat-effects.js",
+        "/src/ui/skill-tooltips.js",
+        "/src/runtime/wake-lock.js",
+        "/src/ui/login-extras.js",
+        "/src/game/state.js",
+        "/src/ui/character-hub.js",
+        "/src/app/session-lifecycle.js",
+        "/src/app/command-actions.js",
+        "/src/app/hud-render.js",
+        "/src/app/combat-actions.js",
+        "/src/app/world-actions.js",
+        "/src/app/session-transport.js",
+        "/src/app/hud-events.js",
+        "/src/app/movement-controls.js",
+        "/src/app/world-entry.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/app/text-helpers.js",
+      "bytes": 654,
+      "imports": [
+        "/src/engine/assets-renderer.js"
+      ],
+      "exports": [
+        "queryElement",
+        "plainUiText",
+        "escapeUiHtml",
+        "readableText"
+      ]
+    },
+    {
+      "file": "src/app/world-actions.js",
+      "bytes": 6702,
+      "imports": [
+        "/src/app/runtime-context.js",
+        "/src/input/combat-input.js",
+        "/src/input/keymap.js",
+        "/src/app/text-helpers.js"
+      ],
+      "exports": [
+        "handleGameAction"
+      ]
+    },
+    {
+      "file": "src/app/world-entry.js",
+      "bytes": 47337,
+      "imports": [
+        "/src/app/runtime-context.js",
+        "/src/engine/assets-renderer.js",
+        "/src/engine/texture-frames.js",
+        "/src/ui/desktop-layout.js",
+        "/src/ui/login-extras.js",
+        "/src/app/text-helpers.js",
+        "/src/engine/game-stage.js",
+        "/src/game/status-effects.js",
+        "/src/ui/tester-tools.js",
+        "/src/ui/automation-panel.js",
+        "/src/game/teleport-routes.js",
+        "/src/game/auto-combat.js",
+        "/src/ui/area-map.js",
+        "/src/ui/world-map.js",
+        "/src/game/navigation.js",
+        "/src/automation/newbie-guide.js",
+        "/src/ui/combat-mode.js",
+        "/src/ui/item-panels.js",
+        "/src/ui/chat.js",
+        "/src/ui/daily-activities.js",
+        "/src/ui/tournament.js",
+        "/src/ui/master-apprentice.js",
+        "/src/ui/quest-journal.js",
+        "/src/ui/social.js",
+        "/src/input/combat-input.js",
+        "/src/ui/skill-tooltips.js",
+        "/src/input/mouse-bindings.js",
+        "/src/ui/chat-faces.js",
+        "/src/ui/npc-dialog.js",
+        "/src/quests/chapters/mingjiao.js",
+        "/src/ui/minimap.js",
+        "/src/engine/combat-effects.js",
+        "/src/network/transport.js",
+        "/src/quests/pack-reader.js"
+      ],
+      "exports": [
+        "startWorld"
+      ]
+    },
     {
       "file": "src/auth/index.js",
       "bytes": 628,
@@ -24,7 +304,7 @@
     },
     {
       "file": "src/auth/portal.js",
-      "bytes": 28064,
+      "bytes": 27639,
       "imports": [],
       "exports": [
         "apiRequest",
@@ -37,6 +317,121 @@
         "LOOKS_DATA",
         "lookPicture",
         "AuthPortal"
+      ]
+    },
+    {
+      "file": "src/automation/combat-movement.js",
+      "bytes": 3707,
+      "imports": [
+        "/src/game/auto-combat.js"
+      ],
+      "exports": [
+        "CombatStepPlanner",
+        "Cp",
+        "G0",
+        "Tp",
+        "xs",
+        "K0",
+        "$p",
+        "kp",
+        "Du"
+      ]
+    },
+    {
+      "file": "src/automation/combat-policy.js",
+      "bytes": 13733,
+      "imports": [],
+      "exports": [
+        "Auto9yinSequence",
+        "nmkBuffAllowed",
+        "seedNmk",
+        "normalizeNmkBuff",
+        "LowHealthRetreat",
+        "observeQuota",
+        "startQuota",
+        "addonEntitlement",
+        "v5Glyph",
+        "quotaLimit",
+        "auto9yinCondition",
+        "resolveAuto9yinSkill"
+      ]
+    },
+    {
+      "file": "src/automation/entitlements.js",
+      "bytes": 6898,
+      "imports": [
+        "/src/ui/world-map.js"
+      ],
+      "exports": [
+        "o0",
+        "qs",
+        "$r",
+        "oc",
+        "Wb",
+        "Wk",
+        "i0",
+        "Ib",
+        "_b"
+      ]
+    },
+    {
+      "file": "src/automation/faction-joining.js",
+      "bytes": 11234,
+      "imports": [
+        "/src/automation/tree-farming.js"
+      ],
+      "exports": [
+        "factionJoinPlan",
+        "ac",
+        "Vh",
+        "Xh"
+      ]
+    },
+    {
+      "file": "src/automation/newbie-guide.js",
+      "bytes": 80595,
+      "imports": [
+        "/src/game/auto-combat.js",
+        "/src/ui/item-panels.js",
+        "/src/automation/faction-joining.js",
+        "/src/automation/tree-farming.js",
+        "/src/quests/chapters/mingjiao.js",
+        "/src/game/teleport-routes.js",
+        "/src/automation/combat-movement.js",
+        "/src/ui/system-settings.js",
+        "/src/ui/skill-tooltips.js",
+        "/src/runtime/dom-updates.js",
+        "/src/runtime/performance.js"
+      ],
+      "exports": [
+        "Ys",
+        "Sx",
+        "createNewbieGuide",
+        "Ly",
+        "Ny"
+      ]
+    },
+    {
+      "file": "src/automation/tree-farming.js",
+      "bytes": 10645,
+      "imports": [
+        "/src/automation/entitlements.js"
+      ],
+      "exports": [
+        "Tr",
+        "Gh",
+        "Ik",
+        "createTreeFarming",
+        "zr",
+        "Ob"
+      ]
+    },
+    {
+      "file": "src/data/chat-emotes.js",
+      "bytes": 33566,
+      "imports": [],
+      "exports": [
+        "CHAT_EMOTES"
       ]
     },
     {
@@ -120,8 +515,26 @@
       ]
     },
     {
+      "file": "src/engine/astc-textures.js",
+      "bytes": 6913,
+      "imports": [],
+      "exports": [
+        "Ag",
+        "ti",
+        "Cg",
+        "f5",
+        "w5",
+        "b5",
+        "y5",
+        "Mg",
+        "bs",
+        "v5",
+        "uploadAstcTexture"
+      ]
+    },
+    {
       "file": "src/engine/audio.js",
-      "bytes": 26936,
+      "bytes": 26734,
       "imports": [
         "/src/engine/asset-loader.js",
         "/src/engine/text-codec.js"
@@ -129,6 +542,38 @@
       "exports": [
         "GameAudio",
         "createAudioSettings"
+      ]
+    },
+    {
+      "file": "src/engine/bow-animation.js",
+      "bytes": 9161,
+      "imports": [
+        "/src/engine/assets-renderer.js"
+      ],
+      "exports": [
+        "Xm",
+        "kv",
+        "Tv",
+        "wv",
+        "yv",
+        "$v",
+        "Zm",
+        "Wr",
+        "hh",
+        "Jm"
+      ]
+    },
+    {
+      "file": "src/engine/character-batching.js",
+      "bytes": 42157,
+      "imports": [
+        "/src/engine/stage-overlays.js"
+      ],
+      "exports": [
+        "Rp",
+        "Jg",
+        "Zg",
+        "createCharacterBatchRenderer"
       ]
     },
     {
@@ -140,6 +585,204 @@
       ],
       "exports": [
         "characterPicture"
+      ]
+    },
+    {
+      "file": "src/engine/combat-effects.js",
+      "bytes": 68679,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/ui/chat-faces.js",
+        "/src/engine/character-batching.js",
+        "/src/engine/map-texture-cache.js",
+        "/src/engine/map-batching.js",
+        "/src/engine/sheet-crops.js",
+        "/src/engine/effect-batching.js",
+        "/src/engine/texture-frames.js"
+      ],
+      "exports": [
+        "mv",
+        "Km",
+        "sh",
+        "ql",
+        "Pl",
+        "uv",
+        "gv",
+        "Gm",
+        "_r",
+        "Tm",
+        "$m",
+        "Fn",
+        "Cm",
+        "$d",
+        "eh",
+        "vs",
+        "textDecoder",
+        "I4",
+        "F4",
+        "ia",
+        "oh",
+        "qm",
+        "hm",
+        "br",
+        "Zp",
+        "SkillWordSprites",
+        "Rr",
+        "nh",
+        "El",
+        "jl",
+        "wd",
+        "Yp",
+        "cv",
+        "nm",
+        "Cl",
+        "vd",
+        "vm",
+        "yr",
+        "SkillEffectRenderer",
+        "Dp",
+        "ch",
+        "xm",
+        "Em",
+        "Hm",
+        "Y4",
+        "Z4",
+        "Pm",
+        "Fm",
+        "nv",
+        "X4",
+        "U4",
+        "ah",
+        "Bm",
+        "K4",
+        "V4",
+        "z4",
+        "_m",
+        "Dm",
+        "Wm",
+        "Im",
+        "tv",
+        "rv",
+        "lv",
+        "Td",
+        "Sm",
+        "ImpactParticles",
+        "CombatTextRenderer",
+        "Xp",
+        "Cd",
+        "Om",
+        "zm",
+        "jm",
+        "j4",
+        "ev",
+        "rh",
+        "dv",
+        "ov",
+        "iv",
+        "_4",
+        "D4",
+        "W4",
+        "Am",
+        "xv",
+        "hv",
+        "Wa",
+        "R4",
+        "Md",
+        "Ad",
+        "dd",
+        "pd",
+        "Ll",
+        "ni",
+        "He",
+        "Mm",
+        "O4",
+        "H4",
+        "E4",
+        "Jp",
+        "Rm",
+        "J4",
+        "pv",
+        "_p",
+        "Qp",
+        "ym",
+        "_l",
+        "em",
+        "ga"
+      ]
+    },
+    {
+      "file": "src/engine/effect-batching.js",
+      "bytes": 22702,
+      "imports": [
+        "/src/engine/texture-frames.js"
+      ],
+      "exports": [
+        "T5",
+        "Pg",
+        "qg",
+        "createEffectBatchRenderer"
+      ]
+    },
+    {
+      "file": "src/engine/game-stage.js",
+      "bytes": 7484,
+      "imports": [
+        "/src/engine/stage/install-methods.js",
+        "/src/engine/stage/camera.js",
+        "/src/engine/stage/animation.js",
+        "/src/engine/stage/labels.js",
+        "/src/engine/stage/remote-appearance.js",
+        "/src/engine/stage/casting.js",
+        "/src/engine/stage/map-actors.js",
+        "/src/engine/stage/effect-textures.js",
+        "/src/engine/stage/effect-transforms.js",
+        "/src/engine/stage/combat-impact.js",
+        "/src/engine/stage/skill-effects.js",
+        "/src/engine/stage/auras.js",
+        "/src/engine/stage/missiles.js",
+        "/src/engine/stage/effect-playback.js",
+        "/src/engine/stage/hit-effects.js",
+        "/src/engine/stage/placed-effects.js",
+        "/src/engine/stage/actor-sync.js",
+        "/src/engine/stage/prediction.js",
+        "/src/engine/stage/graphics.js",
+        "/src/engine/stage/attack-animation.js",
+        "/src/engine/stage/movement.js",
+        "/src/engine/stage/map-streaming.js",
+        "/src/engine/stage/frame-loop.js",
+        "/src/engine/assets-renderer.js",
+        "/src/engine/effect-batching.js",
+        "/src/engine/texture-frames.js",
+        "/src/engine/character-batching.js",
+        "/src/engine/combat-effects.js"
+      ],
+      "exports": [
+        "GameStage"
+      ]
+    },
+    {
+      "file": "src/engine/map-batching.js",
+      "bytes": 7819,
+      "imports": [
+        "/src/engine/texture-frames.js",
+        "/src/engine/astc-textures.js"
+      ],
+      "exports": [
+        "createMapBatchRenderer"
+      ]
+    },
+    {
+      "file": "src/engine/map-texture-cache.js",
+      "bytes": 21937,
+      "imports": [
+        "/src/engine/texture-frames.js",
+        "/src/engine/astc-textures.js",
+        "/src/engine/effect-batching.js"
+      ],
+      "exports": [
+        "k5",
+        "$5",
+        "createMapTextureCache"
       ]
     },
     {
@@ -159,6 +802,265 @@
       ]
     },
     {
+      "file": "src/engine/sheet-crops.js",
+      "bytes": 4241,
+      "imports": [
+        "/src/engine/map-texture-cache.js",
+        "/src/engine/effect-batching.js"
+      ],
+      "exports": [
+        "collectSheetCrops"
+      ]
+    },
+    {
+      "file": "src/engine/stage/actor-sync.js",
+      "bytes": 4755,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/engine/combat-effects.js",
+        "/src/engine/texture-frames.js",
+        "/src/game/frame-rate.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/animation.js",
+      "bytes": 15790,
+      "imports": [
+        "/src/engine/combat-effects.js",
+        "/src/engine/stage-overlays.js",
+        "/src/data/npc-attachments.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/attack-animation.js",
+      "bytes": 17927,
+      "imports": [
+        "/src/engine/combat-effects.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/auras.js",
+      "bytes": 6266,
+      "imports": [
+        "/src/engine/combat-effects.js",
+        "/src/engine/assets-renderer.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/camera.js",
+      "bytes": 1886,
+      "imports": [
+        "/src/engine/combat-effects.js",
+        "/src/engine/assets-renderer.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/casting.js",
+      "bytes": 23781,
+      "imports": [
+        "/src/engine/combat-effects.js",
+        "/src/engine/texture-frames.js",
+        "/src/engine/assets-renderer.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/combat-impact.js",
+      "bytes": 8245,
+      "imports": [
+        "/src/engine/combat-effects.js",
+        "/src/engine/texture-frames.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/effect-playback.js",
+      "bytes": 6418,
+      "imports": [
+        "/src/engine/combat-effects.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/effect-textures.js",
+      "bytes": 8713,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/engine/combat-effects.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/effect-transforms.js",
+      "bytes": 23766,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/engine/combat-effects.js",
+        "/src/engine/texture-frames.js",
+        "/src/engine/stage-overlays.js",
+        "/src/engine/bow-animation.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/frame-loop.js",
+      "bytes": 16258,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/engine/combat-effects.js",
+        "/src/engine/stage-overlays.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/graphics.js",
+      "bytes": 5406,
+      "imports": [
+        "/src/engine/combat-effects.js",
+        "/src/game/frame-rate.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/hit-effects.js",
+      "bytes": 6999,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/engine/combat-effects.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/install-methods.js",
+      "bytes": 353,
+      "imports": [],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/labels.js",
+      "bytes": 18064,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/engine/stage-overlays.js",
+        "/src/engine/combat-effects.js",
+        "/src/engine/text-sprites.js",
+        "/src/ui/chat-faces.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/map-actors.js",
+      "bytes": 29800,
+      "imports": [
+        "/src/engine/stage-overlays.js",
+        "/src/engine/assets-renderer.js",
+        "/src/engine/combat-effects.js",
+        "/src/input/mouse-bindings.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/map-streaming.js",
+      "bytes": 11682,
+      "imports": [
+        "/src/engine/astc-textures.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/missiles.js",
+      "bytes": 15855,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/engine/combat-effects.js",
+        "/src/engine/texture-frames.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/movement.js",
+      "bytes": 7427,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/engine/combat-effects.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/placed-effects.js",
+      "bytes": 4984,
+      "imports": [
+        "/src/engine/assets-renderer.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/prediction.js",
+      "bytes": 11578,
+      "imports": [
+        "/src/engine/combat-effects.js",
+        "/src/engine/assets-renderer.js",
+        "/src/engine/texture-frames.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/remote-appearance.js",
+      "bytes": 11352,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/engine/combat-effects.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage/skill-effects.js",
+      "bytes": 9519,
+      "imports": [
+        "/src/engine/combat-effects.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/engine/stage-overlays.js",
+      "bytes": 18098,
+      "imports": [],
+      "exports": [
+        "Tl",
+        "Og",
+        "ed",
+        "zg",
+        "B5",
+        "L5",
+        "Xg",
+        "Kg",
+        "Gg",
+        "j5",
+        "E5",
+        "H5",
+        "q5",
+        "P5",
+        "R5",
+        "W5",
+        "I5",
+        "_5",
+        "D5",
+        "Vg",
+        "N5",
+        "_g",
+        "renderCharacterPreviewCanvas",
+        "showMapLoading",
+        "Ig",
+        "Fg",
+        "Dg"
+      ]
+    },
+    {
       "file": "src/engine/text-codec.js",
       "bytes": 6883,
       "imports": [],
@@ -166,6 +1068,49 @@
         "decodeLegacyText",
         "encodeLegacyText",
         "decodeGbk"
+      ]
+    },
+    {
+      "file": "src/engine/text-sprites.js",
+      "bytes": 2865,
+      "imports": [],
+      "exports": [
+        "Mp",
+        "O3",
+        "TextSpriteCache"
+      ]
+    },
+    {
+      "file": "src/engine/texture-frames.js",
+      "bytes": 18668,
+      "imports": [],
+      "exports": [
+        "$o",
+        "g5",
+        "createTextureFrameRenderer",
+        "dg",
+        "yg",
+        "bg",
+        "sg",
+        "Ep",
+        "$g",
+        "jp",
+        "mr",
+        "ms",
+        "Wo",
+        "td",
+        "Hp",
+        "xg",
+        "cg",
+        "fg",
+        "vg",
+        "wg",
+        "Np",
+        "hg",
+        "ug",
+        "Tg",
+        "kg",
+        "fs"
       ]
     },
     {
@@ -204,31 +1149,45 @@
     },
     {
       "file": "src/game/main.js",
-      "bytes": 1971588,
+      "bytes": 174,
       "imports": [
-        "/src/network/transport.js",
-        "/src/network/state-delta.js",
-        "/src/network/messagepack.js",
-        "/src/input/mouse-bindings.js",
-        "/src/ui/item-panels.js",
-        "/src/game/hotbar.js",
-        "/src/ui/action-menu.js",
-        "/src/ui/loading-screen.js",
-        "/src/ui/character-hub.js",
-        "/src/data/faction-npc-routes.js",
-        "/src/data/daily-activities.js",
-        "/src/data/npc-attachments.js",
-        "/src/game/auto-combat.js",
-        "/src/game/frame-rate.js",
-        "/src/game/state.js",
-        "/src/game/teleport-destinations.js",
-        "/src/auth/portal.js",
         "/src/input/no-zoom.js",
-        "/src/engine/assets-renderer.js",
-        "/src/ui/item-helpers.js",
-        "/src/runtime/require-shim.js"
+        "/src/runtime/require-shim.js",
+        "/src/app/session.js"
       ],
       "exports": []
+    },
+    {
+      "file": "src/game/navigation.js",
+      "bytes": 5592,
+      "imports": [
+        "/src/data/faction-npc-routes.js",
+        "/src/ui/tournament.js"
+      ],
+      "exports": [
+        "createNavigationIndicator"
+      ]
+    },
+    {
+      "file": "src/game/skill-rules.js",
+      "bytes": 18441,
+      "imports": [
+        "/src/ui/target-frame.js"
+      ],
+      "exports": [
+        "fw",
+        "Kl",
+        "zd",
+        "yw",
+        "V1",
+        "vw",
+        "ww",
+        "no",
+        "bw",
+        "G1",
+        "Od",
+        "calculateSkillTiming"
+      ]
     },
     {
       "file": "src/game/state.js",
@@ -239,11 +1198,58 @@
       ]
     },
     {
+      "file": "src/game/status-effects.js",
+      "bytes": 22346,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/ui/item-panels.js",
+        "/src/engine/game-stage.js",
+        "/src/engine/combat-effects.js"
+      ],
+      "exports": [
+        "Hb",
+        "createStatusBar"
+      ]
+    },
+    {
       "file": "src/game/teleport-destinations.js",
       "bytes": 13595,
       "imports": [],
       "exports": [
         "TELEPORT_DESTINATIONS"
+      ]
+    },
+    {
+      "file": "src/game/teleport-routes.js",
+      "bytes": 2403,
+      "imports": [
+        "/src/game/teleport-destinations.js"
+      ],
+      "exports": [
+        "Ra",
+        "_u",
+        "O0",
+        "us",
+        "z0"
+      ]
+    },
+    {
+      "file": "src/input/combat-input.js",
+      "bytes": 9820,
+      "imports": [
+        "/src/input/mouse-bindings.js"
+      ],
+      "exports": [
+        "resolveCastAction",
+        "canAttackTarget",
+        "W0",
+        "installGameCursors",
+        "Ru",
+        "bp",
+        "yp",
+        "fl",
+        "qu",
+        "installSecondaryPointer"
       ]
     },
     {
@@ -256,6 +1262,22 @@
       "exports": [
         "installNoZoom",
         "isZoomKey"
+      ]
+    },
+    {
+      "file": "src/input/keymap.js",
+      "bytes": 33648,
+      "imports": [
+        "/src/game/hotbar.js",
+        "/src/ui/minimap.js"
+      ],
+      "exports": [
+        "f1",
+        "qd",
+        "Ed",
+        "u1",
+        "x1",
+        "createKeymap"
       ]
     },
     {
@@ -273,6 +1295,23 @@
       "exports": [
         "isZoomKey",
         "installNoZoom"
+      ]
+    },
+    {
+      "file": "src/input/touch-controls.js",
+      "bytes": 19264,
+      "imports": [
+        "/src/ui/skill-progress.js"
+      ],
+      "exports": [
+        "ef",
+        "Q1",
+        "Mh",
+        "createPhoneCombatControls",
+        "createMobileTargetLock",
+        "Z1",
+        "J1",
+        "createTouchMovement"
       ]
     },
     {
@@ -323,11 +1362,281 @@
       ]
     },
     {
+      "file": "src/quests/chapters/biankinh.js",
+      "bytes": 4051,
+      "imports": [
+        "/src/quests/chapters/fengdu.js"
+      ],
+      "exports": [
+        "P2",
+        "U8",
+        "X8"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/changge.js",
+      "bytes": 11268,
+      "imports": [
+        "/src/quests/chapters/dali.js"
+      ],
+      "exports": [
+        "Sc",
+        "Ka",
+        "D2",
+        "x9",
+        "p9",
+        "cx",
+        "c9",
+        "h9",
+        "d9"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/chengdu-refugees.js",
+      "bytes": 9166,
+      "imports": [
+        "/src/quests/chapters/wudang.js",
+        "/src/quests/chapters/fengdu.js",
+        "/src/quests/chapters/yangzhou.js"
+      ],
+      "exports": [
+        "i9"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/dali.js",
+      "bytes": 19509,
+      "imports": [
+        "/src/quests/chapters/tangmen.js"
+      ],
+      "exports": [
+        "yo",
+        "Cc",
+        "Mc",
+        "sa",
+        "io",
+        "dx",
+        "Os",
+        "zs"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/fan-zhongyan.js",
+      "bytes": 3450,
+      "imports": [],
+      "exports": [
+        "V8"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/fengdu.js",
+      "bytes": 4308,
+      "imports": [
+        "/src/quests/story-chapters.js",
+        "/src/quests/pack-reader.js"
+      ],
+      "exports": [
+        "Fs",
+        "q2",
+        "G8"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/kunlun.js",
+      "bytes": 4759,
+      "imports": [
+        "/src/quests/chapters/changge.js"
+      ],
+      "exports": [
+        "Ac",
+        "I2",
+        "Bc",
+        "W2",
+        "g9",
+        "px",
+        "hx",
+        "u9"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/letter-delivery.js",
+      "bytes": 2271,
+      "imports": [
+        "/src/quests/chapters/quanzhou.js"
+      ],
+      "exports": [
+        "Y8"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/mingjiao.js",
+      "bytes": 48300,
+      "imports": [
+        "/src/ui/item-panels.js",
+        "/src/quests/chapters/kunlun.js",
+        "/src/quests/chapters/dali.js",
+        "/src/quests/chapters/changge.js",
+        "/src/quests/chapters/fan-zhongyan.js",
+        "/src/quests/chapters/biankinh.js",
+        "/src/quests/chapters/quanzhou.js",
+        "/src/quests/chapters/letter-delivery.js",
+        "/src/quests/chapters/yangzhou.js",
+        "/src/quests/chapters/wudang.js",
+        "/src/quests/chapters/chengdu-refugees.js",
+        "/src/quests/chapters/tangmen.js",
+        "/src/quests/story-chapters.js",
+        "/src/quests/chapters/fengdu.js"
+      ],
+      "exports": [
+        "Y2",
+        "Eo",
+        "S9",
+        "Ec",
+        "la",
+        "V2",
+        "K2",
+        "A9",
+        "fx",
+        "C9",
+        "bx",
+        "P9",
+        "Gs",
+        "q9",
+        "mx",
+        "H9",
+        "ka",
+        "E9",
+        "w9",
+        "J2",
+        "Hc",
+        "X2",
+        "gx",
+        "Ks",
+        "Lc",
+        "Z2"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/quanzhou.js",
+      "bytes": 4799,
+      "imports": [
+        "/src/quests/chapters/biankinh.js"
+      ],
+      "exports": [
+        "wc",
+        "Q8"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/tangmen.js",
+      "bytes": 9771,
+      "imports": [],
+      "exports": [
+        "uo",
+        "jo",
+        "_2",
+        "s9",
+        "Tc",
+        "p0",
+        "a9",
+        "o9",
+        "r9"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/wudang.js",
+      "bytes": 11986,
+      "imports": [
+        "/src/quests/chapters/yangzhou.js"
+      ],
+      "exports": [
+        "Is",
+        "e9",
+        "lx",
+        "n9"
+      ]
+    },
+    {
+      "file": "src/quests/chapters/yangzhou.js",
+      "bytes": 7974,
+      "imports": [],
+      "exports": [
+        "ra",
+        "xx",
+        "kc",
+        "sx",
+        "t9",
+        "$c",
+        "Vr",
+        "Z8",
+        "J8"
+      ]
+    },
+    {
+      "file": "src/quests/pack-reader.js",
+      "bytes": 38616,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/game/skill-rules.js"
+      ],
+      "exports": [
+        "Oe",
+        "Ga",
+        "j2",
+        "E2",
+        "z8",
+        "Mr",
+        "vc",
+        "ax",
+        "N2"
+      ]
+    },
+    {
+      "file": "src/quests/story-chapters.js",
+      "bytes": 6124,
+      "imports": [
+        "/src/quests/pack-reader.js"
+      ],
+      "exports": [
+        "Vi",
+        "ux",
+        "rx",
+        "H2",
+        "K8"
+      ]
+    },
+    {
+      "file": "src/runtime/dom-updates.js",
+      "bytes": 1411,
+      "imports": [],
+      "exports": [
+        "installQuietDomUpdates"
+      ]
+    },
+    {
+      "file": "src/runtime/performance.js",
+      "bytes": 2919,
+      "imports": [
+        "/src/ui/login-extras.js"
+      ],
+      "exports": [
+        "createPerformanceMonitor"
+      ]
+    },
+    {
       "file": "src/runtime/require-shim.js",
       "bytes": 593,
       "imports": [],
       "exports": [
         "d"
+      ]
+    },
+    {
+      "file": "src/runtime/wake-lock.js",
+      "bytes": 2055,
+      "imports": [],
+      "exports": [
+        "createWakeLock"
       ]
     },
     {
@@ -339,8 +1648,58 @@
       ]
     },
     {
+      "file": "src/ui/area-map.js",
+      "bytes": 30364,
+      "imports": [
+        "/src/game/teleport-destinations.js",
+        "/src/engine/bow-animation.js"
+      ],
+      "exports": [
+        "Wl",
+        "Ld",
+        "o1",
+        "Sv",
+        "xh",
+        "Bd",
+        "Nd",
+        "createAreaMap"
+      ]
+    },
+    {
+      "file": "src/ui/automation-panel.js",
+      "bytes": 350177,
+      "imports": [
+        "/src/game/auto-combat.js",
+        "/src/game/hotbar.js",
+        "/src/ui/item-panels.js",
+        "/src/ui/minimap.js",
+        "/src/ui/skill-tooltips.js",
+        "/src/game/teleport-routes.js",
+        "/src/automation/entitlements.js",
+        "/src/automation/combat-policy.js",
+        "/src/input/keymap.js",
+        "/src/automation/tree-farming.js",
+        "/src/automation/combat-movement.js",
+        "/src/automation/faction-joining.js"
+      ],
+      "exports": [
+        "createAutomationPanel",
+        "ri"
+      ]
+    },
+    {
+      "file": "src/ui/battle-score.js",
+      "bytes": 5306,
+      "imports": [
+        "/src/ui/master-apprentice.js"
+      ],
+      "exports": [
+        "createBattleScore"
+      ]
+    },
+    {
       "file": "src/ui/character-hub.js",
-      "bytes": 23075,
+      "bytes": 22684,
       "imports": [
         "/src/auth/portal.js",
         "/src/engine/assets-renderer.js"
@@ -350,8 +1709,112 @@
       ]
     },
     {
+      "file": "src/ui/chat-faces.js",
+      "bytes": 11267,
+      "imports": [],
+      "exports": [
+        "CHAT_FACES",
+        "wl",
+        "Gu",
+        "U0",
+        "zu",
+        "Vu",
+        "X0"
+      ]
+    },
+    {
+      "file": "src/ui/chat.js",
+      "bytes": 28555,
+      "imports": [
+        "/src/ui/chat-faces.js",
+        "/src/data/chat-emotes.js"
+      ],
+      "exports": [
+        "createChat",
+        "createChatWindow",
+        "ry",
+        "hy",
+        "cy",
+        "maxLines",
+        "createDiceWindow"
+      ]
+    },
+    {
+      "file": "src/ui/combat-mode.js",
+      "bytes": 2850,
+      "imports": [
+        "/src/ui/hud.js"
+      ],
+      "exports": [
+        "C1",
+        "Rd",
+        "createCombatModeMenu"
+      ]
+    },
+    {
+      "file": "src/ui/control-settings.js",
+      "bytes": 53557,
+      "imports": [
+        "/src/engine/assets-renderer.js"
+      ],
+      "exports": [
+        "Uw",
+        "zw",
+        "vf",
+        "Xw",
+        "Gw",
+        "of",
+        "ff",
+        "lf",
+        "pf",
+        "createControlSettings"
+      ]
+    },
+    {
+      "file": "src/ui/daily-activities.js",
+      "bytes": 5391,
+      "imports": [
+        "/src/data/daily-activities.js",
+        "/src/ui/npc-dialog.js"
+      ],
+      "exports": [
+        "ig",
+        "Z3",
+        "n5",
+        "t5",
+        "i5",
+        "a5",
+        "e5",
+        "createDailyActivities"
+      ]
+    },
+    {
+      "file": "src/ui/desktop-layout.js",
+      "bytes": 7100,
+      "imports": [
+        "/src/ui/loading-screen.js"
+      ],
+      "exports": [
+        "x2",
+        "A8",
+        "loadingScreen",
+        "c2"
+      ]
+    },
+    {
+      "file": "src/ui/equipment-summary.js",
+      "bytes": 3535,
+      "imports": [
+        "/src/ui/item-helpers.js",
+        "/src/engine/text-sprites.js"
+      ],
+      "exports": [
+        "renderEquipmentSummary"
+      ]
+    },
+    {
       "file": "src/ui/fair-star.js",
-      "bytes": 25765,
+      "bytes": 25499,
       "imports": [
         "/src/runtime/require-shim.js"
       ],
@@ -360,8 +1823,50 @@
       ]
     },
     {
+      "file": "src/ui/guild.js",
+      "bytes": 9203,
+      "imports": [
+        "/src/ui/item-helpers.js"
+      ],
+      "exports": [
+        "createGuildPanel",
+        "fy"
+      ]
+    },
+    {
+      "file": "src/ui/hud-shell.js",
+      "bytes": 13967,
+      "imports": [
+        "/src/engine/bow-animation.js"
+      ],
+      "exports": [
+        "createHudShell"
+      ]
+    },
+    {
+      "file": "src/ui/hud.js",
+      "bytes": 50282,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/game/hotbar.js",
+        "/src/input/keymap.js",
+        "/src/ui/minimap.js",
+        "/src/ui/area-map.js",
+        "/src/engine/bow-animation.js"
+      ],
+      "exports": [
+        "Fv",
+        "Ia",
+        "ma",
+        "fa",
+        "Wv",
+        "yh",
+        "createHud"
+      ]
+    },
+    {
       "file": "src/ui/item-helpers.js",
-      "bytes": 3839,
+      "bytes": 3827,
       "imports": [],
       "exports": [
         "formatMoneyText",
@@ -374,7 +1879,7 @@
     },
     {
       "file": "src/ui/item-panels.js",
-      "bytes": 715367,
+      "bytes": 707820,
       "imports": [
         "/src/ui/item-helpers.js",
         "/src/game/hotbar.js",
@@ -402,7 +1907,7 @@
     },
     {
       "file": "src/ui/left-pearl.js",
-      "bytes": 94031,
+      "bytes": 91785,
       "imports": [
         "/src/runtime/require-shim.js"
       ],
@@ -412,15 +1917,43 @@
     },
     {
       "file": "src/ui/loading-screen.js",
-      "bytes": 13789,
+      "bytes": 13550,
       "imports": [],
       "exports": [
         "LoadingScreen"
       ]
     },
     {
+      "file": "src/ui/login-extras.js",
+      "bytes": 12155,
+      "imports": [
+        "/src/ui/loading-screen.js",
+        "/src/ui/desktop-layout.js"
+      ],
+      "exports": [
+        "S2",
+        "Ds",
+        "createLoginMusic",
+        "c0",
+        "installWorldEntryRecovery"
+      ]
+    },
+    {
+      "file": "src/ui/master-apprentice.js",
+      "bytes": 17098,
+      "imports": [
+        "/src/ui/social.js"
+      ],
+      "exports": [
+        "a7",
+        "r7",
+        "s7",
+        "createMasterApprenticePanel"
+      ]
+    },
+    {
       "file": "src/ui/meridian.js",
-      "bytes": 54662,
+      "bytes": 54163,
       "imports": [
         "/src/runtime/require-shim.js"
       ],
@@ -429,14 +1962,210 @@
       ]
     },
     {
+      "file": "src/ui/minimap.js",
+      "bytes": 24044,
+      "imports": [
+        "/src/ui/item-panels.js",
+        "/src/ui/area-map.js",
+        "/src/engine/bow-animation.js"
+      ],
+      "exports": [
+        "AUTO_ACTIONS",
+        "escapeHtml",
+        "to",
+        "Ti",
+        "createMinimap",
+        "c1"
+      ]
+    },
+    {
+      "file": "src/ui/npc-dialog.js",
+      "bytes": 23527,
+      "imports": [],
+      "exports": [
+        "Q3",
+        "gr",
+        "ng",
+        "J3",
+        "Sp",
+        "renderNpcDialog",
+        "Qu",
+        "Yu"
+      ]
+    },
+    {
+      "file": "src/ui/quest-journal.js",
+      "bytes": 21828,
+      "imports": [
+        "/src/quests/chapters/mingjiao.js"
+      ],
+      "exports": [
+        "createQuestJournal",
+        "createQuestTracker"
+      ]
+    },
+    {
+      "file": "src/ui/skill-aim.js",
+      "bytes": 17575,
+      "imports": [
+        "/src/ui/skill-tooltips.js"
+      ],
+      "exports": [
+        "cw",
+        "createSkillAim"
+      ]
+    },
+    {
+      "file": "src/ui/skill-progress.js",
+      "bytes": 5969,
+      "imports": [
+        "/src/game/skill-rules.js"
+      ],
+      "exports": [
+        "$w",
+        "kw",
+        "createSkillProgress"
+      ]
+    },
+    {
+      "file": "src/ui/skill-tooltips.js",
+      "bytes": 17406,
+      "imports": [
+        "/src/game/hotbar.js",
+        "/src/engine/assets-renderer.js",
+        "/src/ui/item-panels.js",
+        "/src/ui/combat-mode.js"
+      ],
+      "exports": [
+        "Wd",
+        "sw",
+        "Id",
+        "W1",
+        "rw",
+        "Ze",
+        "Qv",
+        "R1",
+        "_1",
+        "Yv",
+        "nw",
+        "lw",
+        "Jv",
+        "D1",
+        "ow",
+        "aw",
+        "ew",
+        "P1",
+        "Ch",
+        "q1",
+        "Fr",
+        "Fa",
+        "kh",
+        "Dd",
+        "Fl",
+        "E1",
+        "H1",
+        "Th",
+        "j1",
+        "A1",
+        "describeSkill",
+        "installSkillTooltips",
+        "$h"
+      ]
+    },
+    {
+      "file": "src/ui/social.js",
+      "bytes": 43969,
+      "imports": [
+        "/src/ui/item-panels.js",
+        "/src/engine/assets-renderer.js",
+        "/src/ui/guild.js"
+      ],
+      "exports": [
+        "o7",
+        "wx",
+        "e7",
+        "t7",
+        "n7",
+        "createSocialPanels"
+      ]
+    },
+    {
+      "file": "src/ui/system-settings.js",
+      "bytes": 23029,
+      "imports": [
+        "/src/ui/control-settings.js"
+      ],
+      "exports": [
+        "l6",
+        "Tf",
+        "createSystemSettings"
+      ]
+    },
+    {
+      "file": "src/ui/target-frame.js",
+      "bytes": 12975,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/ui/skill-tooltips.js",
+        "/src/ui/skill-aim.js"
+      ],
+      "exports": [
+        "Ol",
+        "pw",
+        "zl",
+        "z1",
+        "To",
+        "createTargetFrame"
+      ]
+    },
+    {
+      "file": "src/ui/tester-tools.js",
+      "bytes": 46372,
+      "imports": [
+        "/src/ui/item-panels.js",
+        "/src/game/teleport-destinations.js",
+        "/src/ui/item-helpers.js",
+        "/src/ui/system-settings.js"
+      ],
+      "exports": [
+        "createTesterCharacterPanel",
+        "createTesterTools"
+      ]
+    },
+    {
+      "file": "src/ui/tournament.js",
+      "bytes": 18767,
+      "imports": [
+        "/src/ui/daily-activities.js"
+      ],
+      "exports": [
+        "h5",
+        "p5",
+        "createTournamentPanel"
+      ]
+    },
+    {
       "file": "src/ui/war-seal.js",
-      "bytes": 42205,
+      "bytes": 41644,
       "imports": [
         "/src/ui/item-helpers.js",
         "/src/runtime/require-shim.js"
       ],
       "exports": [
         "createWarSeal"
+      ]
+    },
+    {
+      "file": "src/ui/world-map.js",
+      "bytes": 38929,
+      "imports": [
+        "/src/game/teleport-destinations.js",
+        "/src/data/faction-npc-routes.js",
+        "/src/engine/bow-animation.js"
+      ],
+      "exports": [
+        "Dk",
+        "createWorldMap"
       ]
     },
     {
@@ -492,7 +2221,7 @@
       "locations": [
         {
           "file": "src/auth/portal.js",
-          "line": 633
+          "line": 630
         }
       ]
     },
@@ -503,12 +2232,12 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 60804
+          "file": "src/app/hud-events.js",
+          "line": 96
         },
         {
-          "file": "src/game/main.js",
-          "line": 61373
+          "file": "src/app/hud-events.js",
+          "line": 670
         },
         {
           "file": "src/ui/character-hub.js",
@@ -523,12 +2252,12 @@
       ],
       "locations": [
         {
-          "file": "src/auth/portal.js",
-          "line": 705
+          "file": "src/app/hud-events.js",
+          "line": 727
         },
         {
-          "file": "src/game/main.js",
-          "line": 61430
+          "file": "src/auth/portal.js",
+          "line": 702
         }
       ]
     },
@@ -539,8 +2268,8 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 32978
+          "file": "src/automation/entitlements.js",
+          "line": 61
         }
       ]
     },
@@ -551,8 +2280,8 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 57978
+          "file": "src/app/session-lifecycle.js",
+          "line": 16
         }
       ]
     },
@@ -563,8 +2292,8 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 62406
+          "file": "src/app/world-entry.js",
+          "line": 634
         }
       ]
     },
@@ -575,12 +2304,12 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 60503
+          "file": "src/app/session-transport.js",
+          "line": 52
         },
         {
-          "file": "src/game/main.js",
-          "line": 63538
+          "file": "src/app/session.js",
+          "line": 675
         },
         {
           "file": "src/ui/character-hub.js",
@@ -603,8 +2332,8 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 58435
+          "file": "src/app/command-actions.js",
+          "line": 112
         }
       ]
     },
@@ -615,8 +2344,8 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 30842
+          "file": "src/ui/tester-tools.js",
+          "line": 1026
         }
       ]
     },
@@ -627,8 +2356,8 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 30782
+          "file": "src/ui/tester-tools.js",
+          "line": 966
         }
       ]
     },
@@ -640,7 +2369,7 @@
       "locations": [
         {
           "file": "src/ui/item-panels.js",
-          "line": 9149
+          "line": 9137
         }
       ]
     },
@@ -652,7 +2381,7 @@
       "locations": [
         {
           "file": "src/ui/item-panels.js",
-          "line": 9173
+          "line": 9161
         }
       ]
     },
@@ -663,8 +2392,8 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 61467
+          "file": "src/app/hud-events.js",
+          "line": 764
         }
       ]
     },
@@ -675,12 +2404,12 @@
       ],
       "locations": [
         {
-          "file": "src/auth/portal.js",
-          "line": 494
+          "file": "src/app/session-transport.js",
+          "line": 158
         },
         {
-          "file": "src/game/main.js",
-          "line": 60620
+          "file": "src/auth/portal.js",
+          "line": 494
         }
       ]
     },
@@ -691,20 +2420,20 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 2210
-        },
-        {
-          "file": "src/game/main.js",
-          "line": 54240
+          "file": "src/ui/item-panels.js",
+          "line": 11595
         },
         {
           "file": "src/ui/item-panels.js",
-          "line": 11609
+          "line": 11791
         },
         {
-          "file": "src/ui/item-panels.js",
-          "line": 11805
+          "file": "src/ui/social.js",
+          "line": 835
+        },
+        {
+          "file": "src/ui/tournament.js",
+          "line": 222
         }
       ]
     },
@@ -739,16 +2468,16 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 20306
+          "file": "src/automation/newbie-guide.js",
+          "line": 1120
         },
         {
-          "file": "src/game/main.js",
-          "line": 50501
+          "file": "src/quests/chapters/mingjiao.js",
+          "line": 1268
         },
         {
-          "file": "src/game/main.js",
-          "line": 56317
+          "file": "src/ui/area-map.js",
+          "line": 391
         }
       ]
     },
@@ -759,8 +2488,8 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 30922
+          "file": "src/ui/tester-tools.js",
+          "line": 1106
         }
       ]
     },
@@ -771,8 +2500,8 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 30878
+          "file": "src/ui/tester-tools.js",
+          "line": 1062
         }
       ]
     },
@@ -784,7 +2513,7 @@
       "locations": [
         {
           "file": "src/ui/item-panels.js",
-          "line": 8804
+          "line": 8794
         }
       ]
     },
@@ -796,7 +2525,7 @@
       "locations": [
         {
           "file": "src/ui/item-panels.js",
-          "line": 8827
+          "line": 8817
         }
       ]
     },
@@ -808,7 +2537,7 @@
       "locations": [
         {
           "file": "src/ui/item-panels.js",
-          "line": 8914
+          "line": 8904
         }
       ]
     },
@@ -820,32 +2549,32 @@
       ],
       "locations": [
         {
+          "file": "src/app/session.js",
+          "line": 567
+        },
+        {
+          "file": "src/app/session.js",
+          "line": 591
+        },
+        {
+          "file": "src/app/session.js",
+          "line": 644
+        },
+        {
+          "file": "src/app/world-entry.js",
+          "line": 1583
+        },
+        {
           "file": "src/auth/portal.js",
           "line": 85
         },
         {
           "file": "src/auth/portal.js",
-          "line": 695
+          "line": 692
         },
         {
           "file": "src/auth/portal.js",
-          "line": 744
-        },
-        {
-          "file": "src/game/main.js",
-          "line": 63313
-        },
-        {
-          "file": "src/game/main.js",
-          "line": 63430
-        },
-        {
-          "file": "src/game/main.js",
-          "line": 63454
-        },
-        {
-          "file": "src/game/main.js",
-          "line": 63507
+          "line": 741
         }
       ]
     },
@@ -880,8 +2609,8 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 63381
+          "file": "src/app/world-entry.js",
+          "line": 1651
         }
       ]
     },
@@ -929,12 +2658,12 @@
       ],
       "locations": [
         {
-          "file": "src/game/main.js",
-          "line": 30738
+          "file": "src/ui/tester-tools.js",
+          "line": 922
         },
         {
-          "file": "src/game/main.js",
-          "line": 30761
+          "file": "src/ui/tester-tools.js",
+          "line": 945
         }
       ]
     },

@@ -22,13 +22,13 @@ Build nằm trong `build/`, có source map cho source đã phục dựng. `CLIEN
 
 ## Kết quả kiểm chứng
 
-- Lượt khôi phục JS mới đã qua **22 test và 91 phép đối chiếu với engine gốc**. Source mới vào Biện Kinh (map 200), mở Hành trang/Bản thân, nhận 2.844 frame WebSocket, không ghi nhận lỗi JS. Bằng chứng: `evidence/readability-status.json`.
+- Lượt khôi phục JS mới đã qua **25 test và 91 phép đối chiếu với engine gốc**. Đã tái tạo và build 142 module với source map. Source mới vào Biện Kinh (map 200), mở Hành trang/Bản thân/Kỹ năng, nhận dữ liệu WebSocket và không ghi nhận lỗi JS. Bằng chứng: `evidence/readability-status.json`.
 - Ba chế độ snapshot/source/build đều mở màn hình đăng nhập và import toàn bộ module game, không có lỗi JavaScript trong kiểm thử trước đăng nhập.
-- `GET /api/session` và `GET /api/health` đi tới server gốc, trả HTTP 200. Build server quan sát: `9f2d93f3f674`.
+- `GET /api/session` và `GET /api/health` đi tới server gốc, trả HTTP 200. Build server quan sát ở lượt kiểm tra mới: `8266625cb29b`.
 - Luồng khách thực đã tới màn hình chọn nhân vật, mở relay WebSocket gốc và nhận **331 frame MessagePack nhị phân**.
 - Phiên khách nhận **403 `ACCOUNT_FLAGGED`** khi tải tài nguyên và `/api/map-meta`; cảnh game dừng tại bước nạp bản đồ. Trạng thái này do upstream trả về; client/proxy giữ nguyên.
 - Tài khoản test do người dùng cung cấp đã đăng nhập HTTP 200 trên web gốc và localhost. Nhân vật `kakaaa` cấp 6 vào Biện Kinh (map 200), map tải xong, WebSocket nhận dữ liệu và không có lỗi JavaScript. `/assets/models/p0.jxm` trả 200, 15.212 byte, magic `JXM1`, đã phục vụ lại từ đĩa. Bằng chứng: `evidence/account-assets.json`, `test-results/account-local-game.png`.
-- Đã chạy 22 bài kiểm thử về wire format MessagePack, delta state, giải mã chuỗi, chuyển tiếp login/cookie/CSRF/tab, relay WebSocket và lưu asset nguyên byte. Proxy test dùng fixture riêng, không ghi mật khẩu test lên server gốc.
+- Đã chạy 25 bài kiểm thử, gồm Unicode, tách stage/controller, wire format MessagePack, delta state, giải mã chuỗi, chuyển tiếp login/cookie/CSRF/tab, relay WebSocket và lưu asset nguyên byte. Proxy test dùng fixture riêng, không ghi mật khẩu test lên server gốc.
 
 Các lượt kiểm thử đã tạo bốn nhân vật khách, không đăng ký tài khoản. Phiên tạm dùng cho điều tra không được đưa vào source. Chi tiết tại `evidence/browser-check.json`, `evidence/guest-smoke.json` và `evidence/origin-visible-guest.json`.
 
@@ -36,28 +36,31 @@ Các lượt kiểm thử đã tạo bốn nhân vật khách, không đăng ký
 
 ## Cấu trúc
 
-| Thư mục/tệp                                        | Nội dung                                                  |
-| -------------------------------------------------- | --------------------------------------------------------- |
-| `src/auth/portal.js`                               | Đăng nhập, đăng ký, chơi khách, request API, boot portal  |
-| `src/game/main.js`                                 | Điều phối game loop, HUD và subsystem còn trong closure   |
-| `src/game/state.js`, `hotbar.js`, `auto-combat.js` | State game, hotbar, auto chiến đấu                        |
-| `src/ui/character-hub.js`, `loading-screen.js`     | Chọn nhân vật và màn hình tải                             |
-| `src/network/transport.js`                         | WebSocket, reconnect, ping/pong, command/reply            |
-| `src/network/messagepack.js`                       | Codec nhị phân lấy trực tiếp từ client phát hành          |
-| `src/network/state-delta.js`                       | Ghép entity và tuple delta                                |
-| `src/engine/assets-renderer.js`                    | Bản đồ, scene, renderer và preview                        |
-| `src/engine/model-loader.js`, `audio.js`           | Model JXM/JXA, skin/bone và âm thanh                      |
-| `src/engine/asset-loader.js`, `text-codec.js`      | Fetch/gzip/WebP và chuyển mã chữ                          |
-| `src/network/asset-packs.js`                       | Session asset key, world/map/skill packs                  |
-| `src/vendor/three-r186.js`                         | Three.js r186 tách khỏi mã game                           |
-| `src/ui/`                                          | Kinh mạch, Tả Châu, Phúc Tinh, Chiến Ấn và helper item    |
-| `src/workers/`                                     | Worker xử lý sprite sheet                                 |
-| `public/`                                          | HTML/CSS/JS và tài nguyên tải công khai, giữ byte gốc     |
-| `tools/dev-server.mjs`                             | Dev server + proxy HTTP/WebSocket tới upstream            |
-| `tools/recover.mjs`                                | Pipeline phục dựng bằng AST, có thể chạy lại              |
-| `evidence/`                                        | SHA-256, kết quả REA, provenance, inventory và kiểm chứng |
+| Thư mục/tệp                                        | Nội dung                                                         |
+| -------------------------------------------------- | ---------------------------------------------------------------- |
+| `src/auth/portal.js`                               | Đăng nhập, đăng ký, chơi khách, request API, boot portal         |
+| `src/game/main.js`                                 | Entry point 4 dòng, khởi động các module ứng dụng                |
+| `src/game/state.js`, `hotbar.js`, `auto-combat.js` | State game, hotbar, auto chiến đấu                               |
+| `src/ui/character-hub.js`, `loading-screen.js`     | Chọn nhân vật và màn hình tải                                    |
+| `src/network/transport.js`                         | WebSocket, reconnect, ping/pong, command/reply                   |
+| `src/network/messagepack.js`                       | Codec nhị phân lấy trực tiếp từ client phát hành                 |
+| `src/network/state-delta.js`                       | Ghép entity và tuple delta                                       |
+| `src/engine/assets-renderer.js`                    | Bản đồ, scene, renderer và preview                               |
+| `src/engine/model-loader.js`, `audio.js`           | Model JXM/JXA, skin/bone và âm thanh                             |
+| `src/engine/asset-loader.js`, `text-codec.js`      | Fetch/gzip/WebP và chuyển mã chữ                                 |
+| `src/network/asset-packs.js`                       | Session asset key, world/map/skill packs                         |
+| `src/vendor/three-r186.js`                         | Three.js r186 tách khỏi mã game                                  |
+| `src/app/`                                         | Controller phiên, khởi tạo thế giới, HUD, chiến đấu và di chuyển |
+| `src/engine/stage/`                                | Camera, actor, animation, effect, bản đồ và vòng render          |
+| `src/input/`, `src/automation/`, `src/quests/`     | Điều khiển, tự động hóa và nhiệm vụ theo chương                  |
+| `src/ui/`                                          | HUD, chat, xã hội, bản đồ, thiết lập và các bảng chức năng       |
+| `src/workers/`                                     | Worker xử lý sprite sheet                                        |
+| `public/`                                          | HTML/CSS/JS và tài nguyên tải công khai, giữ byte gốc            |
+| `tools/dev-server.mjs`                             | Dev server + proxy HTTP/WebSocket tới upstream                   |
+| `tools/recover.mjs`                                | Pipeline phục dựng bằng AST, có thể chạy lại                     |
+| `evidence/`                                        | SHA-256, kết quả REA, provenance, inventory và kiểm chứng        |
 
-Đã tách 19 subsystem ngoài các module network trước đó. Đã phục hồi hơn 3.600 binding bằng tên có căn cứ; tên được suy ra từ export và call site; vẫn còn local chưa xác định và closure lớn. Xem [hướng dẫn sửa source](docs/source-recovery.md) và ánh xạ tại `evidence/recovery.json`.
+Chuỗi tiếng Việt trong string và template thông thường đã chuyển sang Unicode trực tiếp; các escape có ý nghĩa đặc biệt được giữ nguyên. Đã chia source thành 142 module ESM, gồm controller phiên, HUD, input, nhiệm vụ, tự động hóa và 22 nhóm phương thức stage. `main.js` chỉ còn entry point 4 dòng. Đã phục hồi hơn 3.600 binding bằng tên có căn cứ; tên được suy ra từ export và call site; vẫn còn local chưa xác định tên. Xem [hướng dẫn sửa source](docs/source-recovery.md) và ánh xạ tại `evidence/recovery.json`.
 
 ## Kết nối server gốc
 

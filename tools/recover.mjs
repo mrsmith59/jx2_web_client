@@ -18,12 +18,14 @@ import {
 } from "./split-readable.mjs";
 import { relinkSource } from "./relink-source.mjs";
 import { auditSource } from "./audit-source.mjs";
+import { cleanupSourceLayout, finalizeSource } from "./finalize-source.mjs";
 
 const traverse = traverseModule.default ?? traverseModule;
 const generate = generateModule.default ?? generateModule;
 const root = path.resolve(import.meta.dirname, "..");
 const banner =
   "/*! Copyright (c) VoLam2US. All rights reserved. */\n// Recovered from the public release. Descriptive names inferred; see evidence/recovery.json.\n";
+await cleanupSourceLayout(root);
 const manifest = [];
 const subsystems = [];
 async function write(relative, code) {
@@ -260,6 +262,7 @@ for (const [file, output] of Object.entries(modules)) {
   });
 }
 const relinked = await relinkSource(root);
+const layout = await finalizeSource(root);
 const audit = await auditSource(root);
 if (audit.newUnboundIdentifiers.length)
   throw new Error(
@@ -279,6 +282,13 @@ await fs.writeFile(
       subsystems,
       relinked,
       audit,
+      layout: {
+        manifest: "evidence/source-layout.json",
+        entry: layout.entry,
+        featureModules: layout.modules.length,
+        stageGroups: layout.stage.groups.length,
+        controllers: layout.session.controllers.length,
+      },
       extracted: extractions,
     },
     null,

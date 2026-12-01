@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-01T07:10:14.905Z",
+  "checkedAt": "2026-12-01T07:45:42.421Z",
   "mode": "recovered ESM source",
-  "modules": 36,
+  "modules": 142,
   "decodedStrings": 11289,
   "tables": [
     {
@@ -102,7 +102,7 @@
   ],
   "unboundIdentifiers": [],
   "unitTests": {
-    "passed": 22,
+    "passed": 25,
     "failed": 0
   },
   "differential": {
@@ -136,34 +136,45 @@
   "originalSnapshotUnchanged": true,
   "limits": [
     "Original private names, comments, TypeScript types and repository layout cannot be verified without original source maps.",
-    "Main orchestration and some local variables remain bundled/minified."
+    "Some local and shared-state binding names remain abbreviated; feature names and module layout are inferred from recovered behavior."
   ],
   "accountGame": {
-    "checkedAt": "2026-12-01T07:16:10.200Z",
+    "checkedAt": "2026-12-01T07:45:02.158Z",
+    "mode": "source",
+    "diagnosticsStartedAt": "2026-12-01T07:43:00.939Z",
     "map": 200,
     "mapLoaded": true,
     "mapLoading": false,
     "mapError": null,
+    "websocketFrames": 2977,
+    "websocketReadyState": 1,
+    "errors": [],
+    "panelsOpened": [
+      "inventory",
+      "character",
+      "skills"
+    ],
     "model": {
       "path": "/assets/models/p0.jxm",
       "status": 200,
-      "source": "disk",
       "bytes": 15212,
       "magic": "JXM1",
       "sha256": "86f1592daedfdf6d3e4b7b9f0804719be40b82689ecbadc17e13288872eb2713"
     },
-    "panelsOpened": [
-      "inventory",
-      "character",
-      "action-menu"
-    ],
-    "lazyExportsVerified": [
-      "createMeridian",
-      "createLeftPearl",
-      "createFairStar",
-      "createWarSeal"
-    ],
-    "errors": [],
-    "websocketFrames": 2844
+    "display": {
+      "inventory": true,
+      "character": true,
+      "skills": true
+    },
+    "reusedAuthenticatedSession": true,
+    "credentialsPersisted": false
+  },
+  "layout": {
+    "manifest": "evidence/source-layout.json",
+    "check": "evidence/source-layout-check.json",
+    "entryLines": 4,
+    "featureModules": 73,
+    "stageGroups": 22,
+    "controllers": 9
   }
 }

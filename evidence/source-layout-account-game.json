@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-01T07:45:02.158Z",
+  "mode": "source",
+  "diagnosticsStartedAt": "2026-12-01T07:43:00.939Z",
+  "map": 200,
+  "mapLoaded": true,
+  "mapLoading": false,
+  "mapError": null,
+  "websocketFrames": 2977,
+  "websocketReadyState": 1,
+  "errors": [],
+  "panelsOpened": ["inventory", "character", "skills"],
+  "model": {
+    "path": "/assets/models/p0.jxm",
+    "status": 200,
+    "bytes": 15212,
+    "magic": "JXM1",
+    "sha256": "86f1592daedfdf6d3e4b7b9f0804719be40b82689ecbadc17e13288872eb2713"
+  },
+  "display": {
+    "inventory": true,
+    "character": true,
+    "skills": true
+  },
+  "reusedAuthenticatedSession": true,
+  "credentialsPersisted": false
+}

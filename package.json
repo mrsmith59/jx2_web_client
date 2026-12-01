@@ -28,5 +28,8 @@
     "playwright": "^1.57.0",
     "prettier": "^3.7.4",
     "ws": "^8.18.3"
+  },
+  "dependencies": {
+    "three": "0.186.0"
   }
 }

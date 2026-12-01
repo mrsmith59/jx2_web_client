@@ -6,3 +6,4 @@ build/
 test-results/
 recovered-assets/
 .DS_Store
+.commandcode/
