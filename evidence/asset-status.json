@@ -1,0 +1,397 @@
+{
+  "checkedAt": "2026-12-01T04:52:24.674Z",
+  "complete": false,
+  "originalFiles": 216,
+  "additionalFiles": 48549,
+  "additionalBytes": 6490337050,
+  "hashMismatches": [],
+  "binaryFormatFailures": [],
+  "unresolvedAuthenticatedPaths": 1999,
+  "catalogQueueProcessed": true,
+  "supplementalCollection": {
+    "candidates": 7717,
+    "completed": 7717,
+    "downloaded": 6604,
+    "existing": 76,
+    "bytes": 1730416344,
+    "remaining": 0,
+    "stopped": null,
+    "pauseRounds": 0,
+    "done": true
+  },
+  "originGuest": {
+    "origin": "https://webgame.volam2us.com",
+    "loaderError": "Không tải được bản đồ 300: HTTP 403",
+    "blockedAssets": [
+      {
+        "path": "/assets/actiontab.json",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/p0.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/audio.json",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/map-gpu/index.json",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/spr-gpu/index.json",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/effects/index.json",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/skill-words.json",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/blades.json",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/sfx.json",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/anims/MA_STD/0.jxa",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_411.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/p576.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_229.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/p1.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_382.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_257.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/api/map-meta",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/anims/MA_STD/5.jxa",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_227.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_410.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_377.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_215.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_203.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_205.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_401.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_388.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_212.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_221.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_234.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_386.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_429.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_199.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_379.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_206.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_395.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_224.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_209.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_426.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_414.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_218.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_396.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_290.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_389.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_402.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_197.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_424.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_243.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_425.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_233.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_418.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_422.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_265.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_230.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_455.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_295.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_223.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_231.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_964.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_715.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/models/n_515.jxm",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/icons/3c8871e5.webp",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/icons/hd/3c8871e5.webp",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      },
+      {
+        "path": "/assets/icons/large/3c8871e5.webp",
+        "status": 403,
+        "error": "ACCOUNT_FLAGGED"
+      }
+    ]
+  },
+  "authenticatedAccount": {
+    "testedAt": "2026-12-01T04:05:33.957Z",
+    "account": "demo123",
+    "login": {
+      "status": 200,
+      "ok": true,
+      "error": null
+    },
+    "model": {
+      "status": 200,
+      "bytes": 15212,
+      "magic": "JXM1",
+      "cache": "disk"
+    },
+    "game": {
+      "present": true,
+      "stage": true,
+      "mapId": 200,
+      "mapLoaded": true,
+      "loadingHosts": 0,
+      "loaderError": null,
+      "character": "kakaaa\nLv.6\n883\n450/450\n19/19\n0.00%\n100/100\n⋯\nBiện Kinh\n150/179\n−\n+\n☰\n◎\n−\n+\n☰\nTổng hợp\nMật\nHệ thống\n"
+    },
+    "playable": true,
+    "websocket": {
+      "connections": 1,
+      "received": 28374
+    },
+    "collection": {
+      "candidates": 7717,
+      "completed": 7717,
+      "downloaded": 6604,
+      "existing": 76,
+      "bytes": 1730416344,
+      "remaining": 0,
+      "stopped": null,
+      "pauseRounds": 0,
+      "done": true
+    },
+    "initialCollection": {
+      "candidates": 49289,
+      "downloaded": 38750,
+      "existing": 3129,
+      "bytes": 4472717389,
+      "remaining": 6444,
+      "stopped": "ASSET_RATE_LIMIT"
+    }
+  },
+  "catalogs": {
+    "maps": 644,
+    "npcEntries": 2273,
+    "source": "recovered-data/, runtime values supplied to the original guest client"
+  },
+  "blocker": "Origin returned errors for 1999 catalog/fallback URLs; see evidence/missing-assets.json. Authenticated map 200 loads successfully."
+}

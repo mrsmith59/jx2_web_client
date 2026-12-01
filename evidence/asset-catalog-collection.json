@@ -1,0 +1,7 @@
+{
+  "complete": false,
+  "candidates": 22423,
+  "stopped": "SESSION_REQUIRED",
+  "details": "Public catalogue expansion stopped after the origin required a session for new icon paths. A separate normal browser guest check confirmed ACCOUNT_FLAGGED for the same icon representations. Partial successes are indexed in asset-cache.json and asset-events.jsonl; remaining catalogue URLs were not downloaded.",
+  "originBrowserEvidence": "evidence/origin-visible-guest.json"
+}

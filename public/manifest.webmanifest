@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Hiệp Khách Truyền Kỳ",
+  "short_name": "Hiệp Khách",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14110e",
+  "theme_color": "#14110e",
+  "orientation": "landscape",
+  "lang": "vi",
+  "description": "Chơi Hiệp Khách Truyền Kỳ trên điện thoại từ màn hình chính.",
+  "icons": [
+    { "src": "pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

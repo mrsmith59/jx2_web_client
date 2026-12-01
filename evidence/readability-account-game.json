@@ -1,0 +1,159 @@
+{
+  "checkedAt": "2026-12-01T07:16:10.200Z",
+  "url": "http://127.0.0.1:5173",
+  "character": "kakaaa",
+  "map": 200,
+  "mapLoaded": true,
+  "mapLoading": false,
+  "mapError": null,
+  "runtime": {
+    "errors": [],
+    "requests": [
+      {
+        "path": "/api/asset-token",
+        "status": 200
+      },
+      {
+        "path": "/api/skill-pack",
+        "status": 200
+      },
+      {
+        "path": "/api/ngucac/xu",
+        "status": 200
+      },
+      {
+        "path": "/api/uu-dai",
+        "status": 200
+      },
+      {
+        "path": "/api/health",
+        "status": 200
+      },
+      {
+        "path": "/api/map/npcs",
+        "status": 200
+      },
+      {
+        "path": "/api/characters",
+        "status": 200
+      },
+      {
+        "path": "/api/state",
+        "status": 200
+      },
+      {
+        "path": "/api/skilldata",
+        "status": 200
+      },
+      {
+        "path": "/api/commands",
+        "status": 200
+      },
+      {
+        "path": "/api/state",
+        "status": 200
+      },
+      {
+        "path": "/api/map-meta",
+        "status": 200
+      },
+      {
+        "path": "/api/commands",
+        "status": 200
+      },
+      {
+        "path": "/api/state",
+        "status": 200
+      },
+      {
+        "path": "/api/health",
+        "status": 200
+      },
+      {
+        "path": "/api/ladder",
+        "status": 200
+      },
+      {
+        "path": "/api/asset-token",
+        "status": 200
+      },
+      {
+        "path": "/api/asset-token",
+        "status": 200
+      },
+      {
+        "path": "/api/uu-dai",
+        "status": 200
+      },
+      {
+        "path": "/api/asset-token",
+        "status": 200
+      },
+      {
+        "path": "/api/asset-token",
+        "status": 200
+      },
+      {
+        "path": "/assets/models/p0.jxm",
+        "status": 200
+      }
+    ],
+    "socketOpens": 1,
+    "frames": 2844
+  },
+  "sourceModules": [
+    "/src/input/index.js",
+    "/src/input/no-zoom.js",
+    "/src/runtime/require-shim.js",
+    "/src/auth/index.js",
+    "/src/auth/portal.js",
+    "/src/game/main.js",
+    "/src/network/transport.js",
+    "/src/network/state-delta.js",
+    "/src/network/messagepack.js",
+    "/src/input/mouse-bindings.js",
+    "/src/game/hotbar.js",
+    "/src/ui/loading-screen.js",
+    "/src/ui/character-hub.js",
+    "/src/ui/action-menu.js",
+    "/src/data/faction-npc-routes.js",
+    "/src/game/auto-combat.js",
+    "/src/data/daily-activities.js",
+    "/src/game/frame-rate.js",
+    "/src/game/state.js",
+    "/src/data/npc-attachments.js",
+    "/src/ui/item-panels.js",
+    "/src/ui/item-helpers.js",
+    "/src/game/teleport-destinations.js",
+    "/src/engine/assets-renderer.js",
+    "/src/engine/model-loader.js",
+    "/src/network/asset-packs.js",
+    "/src/engine/audio.js",
+    "/src/engine/asset-loader.js",
+    "/src/engine/text-codec.js",
+    "/src/vendor/three-r186.js",
+    "/src/workers/sheet-worker.js",
+    "/src/workers/sheet-worker.js",
+    "/src/workers/sheet-worker.js"
+  ],
+  "model": {
+    "path": "/assets/models/p0.jxm",
+    "status": 200,
+    "source": "disk",
+    "bytes": 15212,
+    "magic": "JXM1",
+    "sha256": "86f1592daedfdf6d3e4b7b9f0804719be40b82689ecbadc17e13288872eb2713"
+  },
+  "panelsOpened": [
+    "inventory",
+    "character",
+    "action-menu"
+  ],
+  "lazyExportsVerified": [
+    "createMeridian",
+    "createLeftPearl",
+    "createFairStar",
+    "createWarSeal"
+  ],
+  "credentialsSaved": false
+}

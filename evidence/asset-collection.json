@@ -1,0 +1,936 @@
+{
+  "collectedAt": "2026-12-01T03:33:43.098Z",
+  "origin": "https://webgame.volam2us.com",
+  "scope": "Concrete static references and observed runtime asset paths; no guessed filename enumeration, no authentication bypass.",
+  "candidates": 257,
+  "downloaded": 59,
+  "existing": 126,
+  "denied": 69,
+  "notFound": 3,
+  "sources": [
+    "src/auth/index.js",
+    "src/auth/portal.js",
+    "src/engine/assets-renderer.js",
+    "src/engine/character-picture.js",
+    "src/game/main.js",
+    "src/index.html",
+    "src/input/index.js",
+    "src/input/no-zoom.js",
+    "src/network/messagepack.js",
+    "src/network/state-delta.js",
+    "src/network/transport.js",
+    "src/runtime/require-shim.js",
+    "src/ui/fair-star.js",
+    "src/ui/item-helpers.js",
+    "src/ui/left-pearl.js",
+    "src/ui/meridian.js",
+    "src/ui/war-seal.js",
+    "src/workers/sheet-worker.js"
+  ],
+  "results": [
+    {
+      "path": "/assets/anims/MA_STD/5.jxa",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:37.434Z"
+    },
+    {
+      "path": "/assets/anims/MA_STD/0.jxa",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:37.436Z"
+    },
+    {
+      "path": "/assets/audio.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:37.452Z"
+    },
+    {
+      "path": "/assets/actiontab.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:37.459Z"
+    },
+    {
+      "path": "/assets/effects/index.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:37.698Z"
+    },
+    {
+      "path": "/assets/blades.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:37.711Z"
+    },
+    {
+      "path": "/assets/effects/item-tooltips.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:37.711Z"
+    },
+    {
+      "path": "/assets/horse-skillanims.json",
+      "status": 404,
+      "error": "NOT_FOUND",
+      "checkedAt": "2026-12-01T03:33:37.715Z"
+    },
+    {
+      "path": "/assets/icons/hd/b6fa1de.webp",
+      "status": 200,
+      "bytes": 10070,
+      "sha256": "c52ff576f7f8070f11b9b7215cdfcd6c8c494523af4821fc7363e70de96b1115",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:37.765Z"
+    },
+    {
+      "path": "/assets/icons/hd/5b210ac5.webp",
+      "status": 200,
+      "bytes": 4548,
+      "sha256": "82cbc24a33a740531fedb6764cf72d65e8c057c32d5d0a116b9997dad278ce3f",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:37.766Z"
+    },
+    {
+      "path": "/assets/icons/hd/e1f70765.webp",
+      "status": 200,
+      "bytes": 13542,
+      "sha256": "7fc198a05a7d3724b169ad5675c06cccdda62fab9d50bfca12a366674029b29c",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:37.773Z"
+    },
+    {
+      "path": "/assets/icons/hd/eedb4a94.webp",
+      "status": 200,
+      "bytes": 7742,
+      "sha256": "5f5a9bd75169fffde8c13265ccc0a1a70194911dc3b2857a2786790083bf439d",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:37.780Z"
+    },
+    {
+      "path": "/assets/map-combos.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:38.026Z"
+    },
+    {
+      "path": "/assets/map-gpu/index.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:38.028Z"
+    },
+    {
+      "path": "/assets/map-resources.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:38.080Z"
+    },
+    {
+      "path": "/assets/maps/100_mm.jpg",
+      "status": 200,
+      "bytes": 96541,
+      "sha256": "c9fcb642318cb9651ceb5e234d45120ab30b3a93b42ea0a4d1764f5c0439eac5",
+      "contentType": "image/jpeg",
+      "downloadedAt": "2026-12-01T03:33:38.120Z"
+    },
+    {
+      "path": "/assets/maps/100_hd8.webp",
+      "status": 200,
+      "bytes": 480122,
+      "sha256": "ccf9dbb4317563a1886cb638d8417c011fdfcc6331b95b87e70a072bfcd12851",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:38.231Z"
+    },
+    {
+      "path": "/assets/maps/300_hd8.webp",
+      "status": 200,
+      "bytes": 574538,
+      "sha256": "c36e215e48a610f11f9e570e4db2e2b64007be7d09154235ceb4c65bd4e05636",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:38.307Z"
+    },
+    {
+      "path": "/assets/maps/300_mm.jpg",
+      "status": 200,
+      "bytes": 140443,
+      "sha256": "66d35621a0a0c2f6171366306eb36bebfc90ac4bc1f01e2b753e8221e31085ac",
+      "contentType": "image/jpeg",
+      "downloadedAt": "2026-12-01T03:33:38.307Z"
+    },
+    {
+      "path": "/assets/maps/100_hd.webp",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:38.448Z"
+    },
+    {
+      "path": "/assets/maps/300_hd.webp",
+      "status": 200,
+      "bytes": 2776624,
+      "sha256": "bf715e60eaf0ce598ee37b021cabd1010cf544d2c2a5e720a7a6ff6a976edbeb",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:38.523Z"
+    },
+    {
+      "path": "/assets/maps/index.json",
+      "status": 404,
+      "error": "NOT_FOUND",
+      "checkedAt": "2026-12-01T03:33:38.547Z"
+    },
+    {
+      "path": "/assets/models/flex.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:38.553Z"
+    },
+    {
+      "path": "/assets/models/index.json",
+      "status": 404,
+      "error": "NOT_FOUND",
+      "checkedAt": "2026-12-01T03:33:38.718Z"
+    },
+    {
+      "path": "/assets/models/n_197.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:38.770Z"
+    },
+    {
+      "path": "/assets/models/n_199.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:38.791Z"
+    },
+    {
+      "path": "/assets/models/n_203.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:38.797Z"
+    },
+    {
+      "path": "/assets/models/n_205.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:38.980Z"
+    },
+    {
+      "path": "/assets/models/n_209.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.052Z"
+    },
+    {
+      "path": "/assets/models/n_212.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.053Z"
+    },
+    {
+      "path": "/assets/models/n_206.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.054Z"
+    },
+    {
+      "path": "/assets/models/n_215.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.247Z"
+    },
+    {
+      "path": "/assets/models/n_218.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.301Z"
+    },
+    {
+      "path": "/assets/models/n_221.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.312Z"
+    },
+    {
+      "path": "/assets/models/n_223.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.313Z"
+    },
+    {
+      "path": "/assets/models/n_224.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.516Z"
+    },
+    {
+      "path": "/assets/models/n_227.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.544Z"
+    },
+    {
+      "path": "/assets/models/n_229.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.555Z"
+    },
+    {
+      "path": "/assets/models/n_230.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.566Z"
+    },
+    {
+      "path": "/assets/models/n_233.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.765Z"
+    },
+    {
+      "path": "/assets/models/n_234.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.783Z"
+    },
+    {
+      "path": "/assets/models/n_243.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.806Z"
+    },
+    {
+      "path": "/assets/models/n_257.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:39.832Z"
+    },
+    {
+      "path": "/assets/models/n_265.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.015Z"
+    },
+    {
+      "path": "/assets/models/n_290.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.034Z"
+    },
+    {
+      "path": "/assets/models/n_295.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.050Z"
+    },
+    {
+      "path": "/assets/models/n_377.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.087Z"
+    },
+    {
+      "path": "/assets/models/n_378.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.272Z"
+    },
+    {
+      "path": "/assets/models/n_379.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.273Z"
+    },
+    {
+      "path": "/assets/models/n_381.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.297Z"
+    },
+    {
+      "path": "/assets/models/n_382.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.352Z"
+    },
+    {
+      "path": "/assets/models/n_388.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.513Z"
+    },
+    {
+      "path": "/assets/models/n_386.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.524Z"
+    },
+    {
+      "path": "/assets/models/n_389.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.541Z"
+    },
+    {
+      "path": "/assets/models/n_395.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.604Z"
+    },
+    {
+      "path": "/assets/models/n_396.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.793Z"
+    },
+    {
+      "path": "/assets/models/n_402.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.795Z"
+    },
+    {
+      "path": "/assets/models/n_401.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.795Z"
+    },
+    {
+      "path": "/assets/models/n_404.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:40.865Z"
+    },
+    {
+      "path": "/assets/models/n_411.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.045Z"
+    },
+    {
+      "path": "/assets/models/n_414.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.049Z"
+    },
+    {
+      "path": "/assets/models/n_410.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.068Z"
+    },
+    {
+      "path": "/assets/models/n_416.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.127Z"
+    },
+    {
+      "path": "/assets/models/n_418.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.293Z"
+    },
+    {
+      "path": "/assets/models/n_422.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.308Z"
+    },
+    {
+      "path": "/assets/models/n_424.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.317Z"
+    },
+    {
+      "path": "/assets/models/n_425.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.391Z"
+    },
+    {
+      "path": "/assets/models/n_426.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.550Z"
+    },
+    {
+      "path": "/assets/models/n_429.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.558Z"
+    },
+    {
+      "path": "/assets/models/n_455.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.585Z"
+    },
+    {
+      "path": "/assets/models/n_456.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.640Z"
+    },
+    {
+      "path": "/assets/models/p0.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.799Z"
+    },
+    {
+      "path": "/assets/models/o1878.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.800Z"
+    },
+    {
+      "path": "/assets/models/p1.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.846Z"
+    },
+    {
+      "path": "/assets/models/p576.jxm",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:41.888Z"
+    },
+    {
+      "path": "/assets/skill/1.webp",
+      "status": 200,
+      "bytes": 13884,
+      "sha256": "afaa468a3acfc06731bffcce7d5277a5e4c1ce2037e5772829de6b284a4cc0cf",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:41.939Z"
+    },
+    {
+      "path": "/assets/ornaments.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:42.045Z"
+    },
+    {
+      "path": "/assets/sfx.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:42.050Z"
+    },
+    {
+      "path": "/assets/tex/shadow.webp",
+      "status": 200,
+      "bytes": 1458,
+      "sha256": "2816aba54a0e0ddac005af230d84a2ab29723c130802c196953a9a5e65a4eb2c",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.091Z"
+    },
+    {
+      "path": "/assets/skill-words.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:42.125Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/dichuyen.webp",
+      "status": 200,
+      "bytes": 29424,
+      "sha256": "cdc41792b48d2c833447763ad98ec5b2b731d4ea60461785b227a67ac83137fa",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.135Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/ngua.webp",
+      "status": 200,
+      "bytes": 32096,
+      "sha256": "38ca141a06e139ab45dfbb6f9da06b76feb99e39150ddf3730a60446375710eb",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.180Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/attack.webp",
+      "status": 200,
+      "bytes": 754,
+      "sha256": "c7923e8fdb09289e99f1668cceb48c910e72cb8b0f0bb5fbf4f7cf74f02065ab",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.192Z"
+    },
+    {
+      "path": "/assets/spr-gpu/index.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:42.200Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/body-target.webp",
+      "status": 200,
+      "bytes": 1978,
+      "sha256": "32ed750cd8219211545920e0134ae0f534ecde0df5695a40b83b7683a9805fed",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.229Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/buy.webp",
+      "status": 200,
+      "bytes": 2198,
+      "sha256": "221c69ee381cff3c063d305b1d73698a2da311f0b28317d6eb16db3b126e7359",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.229Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/follow.webp",
+      "status": 200,
+      "bytes": 2858,
+      "sha256": "7ae69ee286933d11f5e836ebca835ff3c78d2c7d40156b4cd099aec122d45f51",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.245Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/inspect-item.webp",
+      "status": 200,
+      "bytes": 2344,
+      "sha256": "ba67e3ce54489072b619331cb14b5cea8de25675a12448909157cd29b31472ba",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.273Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/friend-request.webp",
+      "status": 200,
+      "bytes": 2456,
+      "sha256": "bd17cec131aba8857a961517c7351c05692be13f69f3b8983c31201d8d7ca94b",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.279Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/inspect-stall.webp",
+      "status": 200,
+      "bytes": 2338,
+      "sha256": "1de3a3d2aa482769bc630459e2b34f1ec9583215f677aee49d19d7383111cd23",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.292Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/lock-item.webp",
+      "status": 200,
+      "bytes": 2104,
+      "sha256": "e09003837622810815489dba702b863670899253499a5a4863120a910717b13a",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.313Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/normal-arrow.webp",
+      "status": 200,
+      "bytes": 1324,
+      "sha256": "a53084b920045c33cd4e15a5021606a49c6ee8652b35d5de54db4517ea1b3836",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.325Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/pick-up.webp",
+      "status": 200,
+      "bytes": 1664,
+      "sha256": "16f23b19ce8ba65adb4961cb55d3ec344d3c84e028c3c07a4e35a70cda360cd6",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.340Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/repair.webp",
+      "status": 200,
+      "bytes": 2196,
+      "sha256": "e3c50469ef695f8429c09aace4a0a9ab656c771f5d2f7850355076c56b679062",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.355Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/sell.webp",
+      "status": 200,
+      "bytes": 2234,
+      "sha256": "48e345cac385ccfc36488eec4d13c186debb1230c0719698802f4d50f1d73599",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.374Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/split-stack.webp",
+      "status": 200,
+      "bytes": 2328,
+      "sha256": "c491893f5b292ee7dd6ed6805d81e5b6adfe1a7387805ddf7fa73050e60dc5ea",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.389Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/stall-price.webp",
+      "status": 200,
+      "bytes": 2290,
+      "sha256": "10ef736abf3fc1b2f411ab8d61bb0d90da41703cc029af2afec3d043273887af",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.394Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/talk.webp",
+      "status": 200,
+      "bytes": 1794,
+      "sha256": "dc4faaa83b7025d6ae33a262d542d10796c75f91a3f3dc0a5f5f5e2da8aa3164",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.424Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/teammate.webp",
+      "status": 200,
+      "bytes": 1494,
+      "sha256": "87d689096533636c1671c94fdddf03e4494635103082396ce1a5ffb4249c0ff2",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.434Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/team-request.webp",
+      "status": 200,
+      "bytes": 2106,
+      "sha256": "50ceb9dcc932c4ed93c2461ae111e53521f5e826ea2ba7396d21136af04400a9",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.434Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/trade-request.webp",
+      "status": 200,
+      "bytes": 1966,
+      "sha256": "45dd807c0323ee9ab7cf68dc2f21865eec24405da2a016a19d63cbcd341944c2",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.469Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/unlock-item.webp",
+      "status": 200,
+      "bytes": 1696,
+      "sha256": "fccdffb9c74dbfafa6e80da929b73558087b1ebefd7ce15c7d11c45ad5e18459",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.472Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/view-equipment.webp",
+      "status": 200,
+      "bytes": 2114,
+      "sha256": "02d0eec32a0dd5e6a8b0d3494967ac1e586cc17f5bae83fd9081d345d1ac7228",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.491Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/character-0.webp",
+      "status": 200,
+      "bytes": 922,
+      "sha256": "cbf9dbbbb9831cbd0e2bf53574d8919a92117463379e1b8258f8072a07def0c0",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.517Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/whisper.webp",
+      "status": 200,
+      "bytes": 2202,
+      "sha256": "6fbbee3175e62e2e837aa661a336d7f79a41aac2e0c8b49d490b5f66f63551d8",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.535Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/emotes-0.webp",
+      "status": 200,
+      "bytes": 820,
+      "sha256": "731a39cce5874ba44baf02d879ad0cc73880e064df9cb7cc6718c0767ab5d093",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.538Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/inventory-0.webp",
+      "status": 200,
+      "bytes": 1296,
+      "sha256": "20793577890afd7902d6a4b962c8df9cbf3e01b5c487214ca6aa474c88514fe1",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.557Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/send-message-0.webp",
+      "status": 200,
+      "bytes": 1384,
+      "sha256": "a48d29c02a75f82d47023087e9c353fb650383c105c0a215040fc1f08f47de0f",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.597Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/menu-systems/fair.webp",
+      "status": 200,
+      "bytes": 3724,
+      "sha256": "933e73850bf401b95bfb45a954df11412dc9fce3fdbe22797ccb7ad59b321065",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.597Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/pk-training-0.webp",
+      "status": 200,
+      "bytes": 602,
+      "sha256": "03c5367a352a9fe8203e92317e37952b1776d1c605b4ed2d9de90b0f5b53f745",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.603Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/menu-systems/meridian.webp",
+      "status": 200,
+      "bytes": 2980,
+      "sha256": "9482c08c5b000bbf59c61a03ef83850de0a702b3cb9b4a01b46a712d40678a25",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.637Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/menu-systems/seal.webp",
+      "status": 200,
+      "bytes": 4438,
+      "sha256": "06858c81d7ea792dc30ee19fc394b4d873378d6935452d733f415fd72c7dcc14",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.649Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/menu-systems/pearl.webp",
+      "status": 200,
+      "bytes": 6594,
+      "sha256": "d5e2853818dc9c68af12d7f305fbf92c96db1c07535a3ee7a4eaec65407d0e21",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.649Z"
+    },
+    {
+      "path": "/assets/tex/shadow.png",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:42.678Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/mm-flag-0.webp",
+      "status": 200,
+      "bytes": 316,
+      "sha256": "56b41f8e27471a64b97be4fcd0d4650391f9e76c98ebd00190ce2b89a5278428",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.678Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/mm-large-0.webp",
+      "status": 200,
+      "bytes": 678,
+      "sha256": "a097269d8141c6cc7b97a354d94dd9de3b5c0e186e36eecfc58ed8416626b193",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.692Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/mm-pos-0.webp",
+      "status": 200,
+      "bytes": 480,
+      "sha256": "8661a36b3b908a6711c23894b4a89d6b594cbcc8732e6fa1c0d091fb7b7dc583",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.713Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/mm-up-0.webp",
+      "status": 200,
+      "bytes": 472,
+      "sha256": "ea66603b1c7b6264e048a2c259f369e30d2bbdf89aeb97855ce95b4ab34f4f6b",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.713Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/mm-world-0.webp",
+      "status": 200,
+      "bytes": 644,
+      "sha256": "28a41e4196dbfe359ef7493864f326d374b4f1a3ea3f03056022742a04c0ba30",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.718Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/nhiemvu/scroll.webp",
+      "status": 200,
+      "bytes": 42012,
+      "sha256": "d453eb00f09961a26eaab8dede28f1cc477e511db0cd19d33d03df678a6350c4",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.750Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/party-routes/route-0-large.webp",
+      "status": 200,
+      "bytes": 17844,
+      "sha256": "905f4d3162f93ca97ea496db1f80e4674a2973cdc422f4ff5672ccebc54a08ea",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.753Z"
+    },
+    {
+      "path": "/assets/ui/orig/cursor/0.png",
+      "status": 200,
+      "bytes": 1191,
+      "sha256": "b82c5adf4db8a408825a5a0a17e47cfa1cfe6bebc57dcc0768f54dd73c642df9",
+      "contentType": "image/png",
+      "downloadedAt": "2026-12-01T03:33:42.762Z"
+    },
+    {
+      "path": "/assets/ui/orig/minimap/flag-0.png",
+      "status": 200,
+      "bytes": 143,
+      "sha256": "4282c02c7cd600d42d7478a4e768aca6a6beb8f59a3ce4cdcab6dfdc2360a8d8",
+      "contentType": "image/png",
+      "downloadedAt": "2026-12-01T03:33:42.801Z"
+    },
+    {
+      "path": "/assets/ui/orig/minimap/arrow-0.png",
+      "status": 200,
+      "bytes": 310,
+      "sha256": "eca539f9857be5ef0112fb307b208f336f2ca5acce30a0d0198839201430b0c1",
+      "contentType": "image/png",
+      "downloadedAt": "2026-12-01T03:33:42.801Z"
+    },
+    {
+      "path": "/assets/ui/loading/snowy-pass.webp",
+      "status": 200,
+      "bytes": 301860,
+      "sha256": "13eabf5df515f7cec6af1ab8c2b33864803aecdcfe58ca3c440de2ef9aea0dae",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T03:33:42.806Z"
+    },
+    {
+      "path": "/assets/ui/orig/minimap/near-0.png",
+      "status": 200,
+      "bytes": 117,
+      "sha256": "2c679a68f2e595df278dc8c64f47fa664f137c4f1788a161a5eac29fd562d00f",
+      "contentType": "image/png",
+      "downloadedAt": "2026-12-01T03:33:42.808Z"
+    },
+    {
+      "path": "/assets/ui/orig/minimap/red-0.png",
+      "status": 200,
+      "bytes": 278,
+      "sha256": "f59e2eb1293b12c42e9b111fdc559ba09fabaeaa7dddd940e7df7cd5f7e50603",
+      "contentType": "image/png",
+      "downloadedAt": "2026-12-01T03:33:42.835Z"
+    },
+    {
+      "path": "/assets/ui/orig/minimap/npc-0.png",
+      "status": 200,
+      "bytes": 177,
+      "sha256": "aa7168070d8995b439d7ea910c7540ccc2da1f13d82b0f7464038e8ca6fb3bd9",
+      "contentType": "image/png",
+      "downloadedAt": "2026-12-01T03:33:42.850Z"
+    },
+    {
+      "path": "/assets/ui/orig/minimap/yellow-0.png",
+      "status": 200,
+      "bytes": 259,
+      "sha256": "2cb8c9d1d8153bfced498207896dd6ebaafd032471af88a6e06833d48dcc0f86",
+      "contentType": "image/png",
+      "downloadedAt": "2026-12-01T03:33:42.856Z"
+    },
+    {
+      "path": "/assets/ui/orig/minimap/self-0.png",
+      "status": 200,
+      "bytes": 173,
+      "sha256": "7bc41eaeca3f6f3e045f6c5fe86b97d3f095da6405d714a3020364e42a6a2cfc",
+      "contentType": "image/png",
+      "downloadedAt": "2026-12-01T03:33:42.863Z"
+    },
+    {
+      "path": "/assets/weaponfx.json",
+      "status": 401,
+      "error": "SESSION_REQUIRED",
+      "checkedAt": "2026-12-01T03:33:43.096Z"
+    }
+  ]
+}

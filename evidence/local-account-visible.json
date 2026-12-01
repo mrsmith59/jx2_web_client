@@ -1,0 +1,107 @@
+{
+  "testedAt": "2026-12-01T04:55:10.867Z",
+  "client": "http://127.0.0.1:5173",
+  "account": "demo123",
+  "normalLoginFormUsed": true,
+  "game": {
+    "character": "kakaaa",
+    "mapId": 200,
+    "mapLoaded": true,
+    "mapLoading": false,
+    "mapError": null
+  },
+  "model": {
+    "path": "/assets/models/p0.jxm",
+    "status": 200,
+    "bytes": 15212,
+    "magic": "JXM1",
+    "cache": "disk"
+  },
+  "api": [
+    {
+      "path": "/api/session",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/account/login",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/session",
+      "status": 200
+    },
+    {
+      "path": "/api/characters",
+      "status": 200
+    },
+    {
+      "path": "/api/world-pack",
+      "status": 200
+    },
+    {
+      "path": "/api/skill-pack",
+      "status": 200
+    },
+    {
+      "path": "/api/ngucac/xu",
+      "status": 200
+    },
+    {
+      "path": "/api/uu-dai",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/map/npcs",
+      "status": 200
+    },
+    {
+      "path": "/api/characters",
+      "status": 200
+    },
+    {
+      "path": "/api/skilldata",
+      "status": 200
+    },
+    {
+      "path": "/api/state",
+      "status": 200
+    },
+    {
+      "path": "/api/commands",
+      "status": 200
+    },
+    {
+      "path": "/api/map-meta",
+      "status": 200
+    },
+    {
+      "path": "/api/state",
+      "status": 200
+    },
+    {
+      "path": "/api/commands",
+      "status": 200
+    },
+    {
+      "path": "/api/state",
+      "status": 200
+    }
+  ],
+  "nonemptyPasswordFields": 0
+}

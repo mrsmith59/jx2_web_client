@@ -1,0 +1,2172 @@
+{
+  "cycleEdges": [],
+  "modules": [
+    {
+      "file": "input/combat-input.js",
+      "lines": 442,
+      "bindings": [
+        "canAttackTarget",
+        "resolveCastAction",
+        "installSecondaryPointer",
+        "na",
+        "_3",
+        "ju",
+        "Eu",
+        "D3",
+        "Hu",
+        "fl",
+        "qu",
+        "installGameCursors",
+        "bp",
+        "yp",
+        "W0",
+        "W3",
+        "Ru"
+      ]
+    },
+    {
+      "file": "game/teleport-routes.js",
+      "lines": 86,
+      "bindings": [
+        "I3",
+        "O0",
+        "us",
+        "Ra",
+        "z0",
+        "_u"
+      ]
+    },
+    {
+      "file": "automation/combat-movement.js",
+      "lines": 120,
+      "bindings": [
+        "F0",
+        "c$",
+        "xs",
+        "K0",
+        "kp",
+        "$p",
+        "G0",
+        "Tp",
+        "Cp",
+        "Du"
+      ]
+    },
+    {
+      "file": "runtime/wake-lock.js",
+      "lines": 96,
+      "bindings": [
+        "Wu"
+      ]
+    },
+    {
+      "file": "runtime/dom-updates.js",
+      "lines": 49,
+      "bindings": [
+        "Iu"
+      ]
+    },
+    {
+      "file": "engine/text-sprites.js",
+      "lines": 117,
+      "bindings": [
+        "TextSpriteCache",
+        "Mp",
+        "O3"
+      ]
+    },
+    {
+      "file": "ui/equipment-summary.js",
+      "lines": 67,
+      "bindings": [
+        "Fu"
+      ]
+    },
+    {
+      "file": "ui/chat-faces.js",
+      "lines": 286,
+      "bindings": [
+        "Di",
+        "wl",
+        "gs",
+        "zu",
+        "Ku",
+        "X0",
+        "Gu",
+        "Ou",
+        "U0",
+        "Vu"
+      ]
+    },
+    {
+      "file": "ui/npc-dialog.js",
+      "lines": 468,
+      "bindings": [
+        "Xu",
+        "z3",
+        "K3",
+        "gr",
+        "G3",
+        "V3",
+        "Uu",
+        "X3",
+        "U3",
+        "Qu",
+        "Yu",
+        "Q3",
+        "Ju",
+        "Sp",
+        "Zu",
+        "Y3",
+        "tg",
+        "ng",
+        "J3"
+      ]
+    },
+    {
+      "file": "ui/daily-activities.js",
+      "lines": 148,
+      "bindings": [
+        "eg",
+        "Z3",
+        "t5",
+        "n5",
+        "e5",
+        "i5",
+        "o5",
+        "a5",
+        "ig"
+      ]
+    },
+    {
+      "file": "ui/tournament.js",
+      "lines": 448,
+      "bindings": [
+        "Ap",
+        "Bp",
+        "Lp",
+        "r5",
+        "s5",
+        "l5",
+        "d5",
+        "Xe",
+        "c5",
+        "og",
+        "p5",
+        "h5"
+      ]
+    },
+    {
+      "file": "game/navigation.js",
+      "lines": 221,
+      "bindings": [
+        "ag",
+        "x5",
+        "rg"
+      ]
+    },
+    {
+      "file": "engine/texture-frames.js",
+      "lines": 548,
+      "bindings": [
+        "sg",
+        "lg",
+        "dg",
+        "cg",
+        "pg",
+        "Wo",
+        "ms",
+        "mr",
+        "hg",
+        "Np",
+        "td",
+        "xg",
+        "ug",
+        "u5",
+        "Do",
+        "Y0",
+        "gg",
+        "fs",
+        "mg",
+        "fg",
+        "bg",
+        "yg",
+        "vg",
+        "wg",
+        "jp",
+        "Ep",
+        "kg",
+        "$g",
+        "Hp",
+        "Tg",
+        "$o",
+        "g5"
+      ]
+    },
+    {
+      "file": "engine/astc-textures.js",
+      "lines": 250,
+      "bindings": [
+        "Ag",
+        "qp",
+        "m5",
+        "Lg",
+        "ti",
+        "f5",
+        "b5",
+        "y5",
+        "v5",
+        "Cg",
+        "$l",
+        "bs",
+        "Ng",
+        "w5",
+        "Mg"
+      ]
+    },
+    {
+      "file": "engine/map-batching.js",
+      "lines": 285,
+      "bindings": [
+        "Bg"
+      ]
+    },
+    {
+      "file": "engine/map-texture-cache.js",
+      "lines": 808,
+      "bindings": [
+        "jg",
+        "k5",
+        "$5"
+      ]
+    },
+    {
+      "file": "engine/sheet-crops.js",
+      "lines": 155,
+      "bindings": [
+        "Eg"
+      ]
+    },
+    {
+      "file": "engine/effect-batching.js",
+      "lines": 797,
+      "bindings": [
+        "Hg",
+        "qg",
+        "Sg",
+        "T5",
+        "Pg",
+        "C5"
+      ]
+    },
+    {
+      "file": "engine/stage-overlays.js",
+      "lines": 631,
+      "bindings": [
+        "Rg",
+        "M5",
+        "_g",
+        "Dg",
+        "Wg",
+        "S5",
+        "A5",
+        "Ig",
+        "Fg",
+        "Og",
+        "ed",
+        "Tl",
+        "zg",
+        "B5",
+        "L5",
+        "Kg",
+        "Gg",
+        "Vg",
+        "N5",
+        "Xg",
+        "j5",
+        "E5",
+        "H5",
+        "q5",
+        "P5",
+        "R5",
+        "_5",
+        "D5",
+        "W5",
+        "I5"
+      ]
+    },
+    {
+      "file": "engine/character-batching.js",
+      "lines": 1535,
+      "bindings": [
+        "Yg",
+        "F5",
+        "O5",
+        "Pp",
+        "Ug",
+        "z5",
+        "Rp",
+        "Jg",
+        "Qg",
+        "id",
+        "Zg",
+        "K5"
+      ]
+    },
+    {
+      "file": "engine/combat-effects.js",
+      "lines": 2828,
+      "bindings": [
+        "tm",
+        "_p",
+        "G5",
+        "Cl",
+        "nm",
+        "em",
+        "sd",
+        "V5",
+        "X5",
+        "U5",
+        "im",
+        "rd",
+        "Q5",
+        "Y5",
+        "Ml",
+        "J5",
+        "Z5",
+        "t4",
+        "n4",
+        "e4",
+        "i4",
+        "om",
+        "ld",
+        "dd",
+        "cd",
+        "F$",
+        "Dp",
+        "pd",
+        "Wp",
+        "Sl",
+        "Ip",
+        "o4",
+        "Fp",
+        "hm",
+        "xm",
+        "md",
+        "um",
+        "fd",
+        "v4",
+        "w4",
+        "ga",
+        "k4",
+        "gm",
+        "Vp",
+        "Xp",
+        "$4",
+        "T4",
+        "mm",
+        "bd",
+        "fm",
+        "C4",
+        "yd",
+        "vd",
+        "bm",
+        "M4",
+        "ym",
+        "vm",
+        "Fn",
+        "aT",
+        "ni",
+        "He",
+        "rT",
+        "km",
+        "Up",
+        "S4",
+        "Ll",
+        "A4",
+        "wd",
+        "Qp",
+        "Yp",
+        "vs",
+        "Jp",
+        "wm",
+        "$m",
+        "Tm",
+        "Cm",
+        "B4",
+        "Zp",
+        "L4",
+        "nh",
+        "N4",
+        "jl",
+        "th",
+        "El",
+        "Rr",
+        "eh",
+        "Mm",
+        "$d",
+        "Ad",
+        "Md",
+        "_l",
+        "j4",
+        "E4",
+        "H4",
+        "Rl",
+        "Wa",
+        "q4",
+        "Hl",
+        "P4",
+        "R4",
+        "Um",
+        "textDecoder",
+        "Sm",
+        "_4",
+        "D4",
+        "Am",
+        "W4",
+        "ia",
+        "oh",
+        "I4",
+        "F4",
+        "Td",
+        "O4",
+        "Qm",
+        "z4",
+        "Bm",
+        "K4",
+        "G4",
+        "V4",
+        "Lm",
+        "X4",
+        "lh",
+        "dh",
+        "Nm",
+        "U4",
+        "ch",
+        "Q4",
+        "jm",
+        "Em",
+        "Hm",
+        "qm",
+        "Y4",
+        "br",
+        "Pm",
+        "Rm",
+        "J4",
+        "Z4",
+        "_m",
+        "tv",
+        "Dm",
+        "Wm",
+        "Im",
+        "ah",
+        "yr",
+        "Fm",
+        "nv",
+        "rh",
+        "ev",
+        "iv",
+        "ov",
+        "av",
+        "rv",
+        "sv",
+        "lv",
+        "Cd",
+        "dv",
+        "cv",
+        "Om",
+        "zm",
+        "_r",
+        "pv",
+        "hv",
+        "xv",
+        "ql",
+        "Km",
+        "uv",
+        "sh",
+        "Pl",
+        "Gm",
+        "gv",
+        "mv"
+      ]
+    },
+    {
+      "file": "engine/game-stage.js",
+      "lines": 8530,
+      "bindings": [
+        "GameStage"
+      ]
+    },
+    {
+      "file": "engine/bow-animation.js",
+      "lines": 379,
+      "bindings": [
+        "Ym",
+        "fv",
+        "Vm",
+        "bv",
+        "Xm",
+        "Jm",
+        "yv",
+        "hh",
+        "Wr",
+        "vv",
+        "Zm",
+        "wv",
+        "kv",
+        "$v",
+        "Tv"
+      ]
+    },
+    {
+      "file": "ui/hud-shell.js",
+      "lines": 503,
+      "bindings": [
+        "t1"
+      ]
+    },
+    {
+      "file": "ui/area-map.js",
+      "lines": 641,
+      "bindings": [
+        "Cv",
+        "n1",
+        "e1",
+        "a1",
+        "i1",
+        "Mv",
+        "Nd",
+        "Bd",
+        "Wl",
+        "xh",
+        "Ld",
+        "o1",
+        "Sv"
+      ]
+    },
+    {
+      "file": "ui/minimap.js",
+      "lines": 887,
+      "bindings": [
+        "r1",
+        "Ti",
+        "s1",
+        "c1",
+        "to",
+        "escapeHtml",
+        "AUTO_ACTIONS"
+      ]
+    },
+    {
+      "file": "input/keymap.js",
+      "lines": 1131,
+      "bindings": [
+        "KEYBOARD_ACTIONS",
+        "Lv",
+        "x1",
+        "Nv",
+        "jv",
+        "l1",
+        "Ed",
+        "u1",
+        "Ev",
+        "Hv",
+        "g1",
+        "Ir",
+        "qv",
+        "Ms",
+        "m1",
+        "f1",
+        "qd"
+      ]
+    },
+    {
+      "file": "ui/hud.js",
+      "lines": 1447,
+      "bindings": [
+        "b1",
+        "mh",
+        "y1",
+        "yh",
+        "Pv",
+        "bh",
+        "Rv",
+        "Pd",
+        "ma",
+        "w1",
+        "fh",
+        "_v",
+        "Dv",
+        "k1",
+        "Ia",
+        "Wv",
+        "v1",
+        "Iv",
+        "fa",
+        "Fv"
+      ]
+    },
+    {
+      "file": "ui/combat-mode.js",
+      "lines": 105,
+      "bindings": [
+        "$1",
+        "C1",
+        "Rd"
+      ]
+    },
+    {
+      "file": "ui/skill-tooltips.js",
+      "lines": 639,
+      "bindings": [
+        "M1",
+        "zv",
+        "Kv",
+        "Gv",
+        "Vv",
+        "A1",
+        "B1",
+        "_d",
+        "Fr",
+        "Dd",
+        "kh",
+        "N1",
+        "Fa",
+        "L1",
+        "$h",
+        "Th",
+        "j1",
+        "Fl",
+        "E1",
+        "H1",
+        "Wd",
+        "Xv",
+        "Uv",
+        "Ze",
+        "Id",
+        "q1",
+        "Qv",
+        "_1",
+        "Yv",
+        "Jv",
+        "P1",
+        "R1",
+        "Zv",
+        "tw",
+        "D1",
+        "nw",
+        "ew",
+        "iw",
+        "ow",
+        "aw",
+        "W1",
+        "rw",
+        "Ch",
+        "sw",
+        "lw"
+      ]
+    },
+    {
+      "file": "ui/skill-aim.js",
+      "lines": 686,
+      "bindings": [
+        "I1",
+        "dw",
+        "cw"
+      ]
+    },
+    {
+      "file": "ui/target-frame.js",
+      "lines": 410,
+      "bindings": [
+        "O1",
+        "z1",
+        "To",
+        "pw",
+        "zl",
+        "Ol"
+      ]
+    },
+    {
+      "file": "game/skill-rules.js",
+      "lines": 684,
+      "bindings": [
+        "hw",
+        "xw",
+        "K1",
+        "uw",
+        "gw",
+        "mw",
+        "Kl",
+        "no",
+        "Od",
+        "G1",
+        "fw",
+        "zd",
+        "bw",
+        "yw",
+        "vw",
+        "V1",
+        "ww"
+      ]
+    },
+    {
+      "file": "ui/skill-progress.js",
+      "lines": 227,
+      "bindings": [
+        "X1",
+        "kw",
+        "$w"
+      ]
+    },
+    {
+      "file": "input/touch-controls.js",
+      "lines": 840,
+      "bindings": [
+        "U1",
+        "Tw",
+        "Mh",
+        "Q1",
+        "Cw",
+        "Y1",
+        "J1",
+        "Mw",
+        "Z1",
+        "Sh",
+        "tf",
+        "Sw",
+        "Aw",
+        "Bw",
+        "nf",
+        "Lw",
+        "ef"
+      ]
+    },
+    {
+      "file": "ui/control-settings.js",
+      "lines": 1439,
+      "bindings": [
+        "of",
+        "Ah",
+        "Bh",
+        "rf",
+        "sf",
+        "Nw",
+        "Kd",
+        "jw",
+        "af",
+        "lf",
+        "Gd",
+        "Ew",
+        "df",
+        "Vd",
+        "Ls",
+        "cf",
+        "Hw",
+        "qw",
+        "Bs",
+        "Pw",
+        "Rw",
+        "pf",
+        "mf",
+        "Iw",
+        "Fw",
+        "Ow",
+        "ff",
+        "yf",
+        "zw",
+        "vf",
+        "Kw",
+        "Gw",
+        "Vw",
+        "Xw",
+        "Uw"
+      ]
+    },
+    {
+      "file": "ui/system-settings.js",
+      "lines": 748,
+      "bindings": [
+        "Qw",
+        "kf",
+        "Tf",
+        "Oi",
+        "l6"
+      ]
+    },
+    {
+      "file": "ui/tester-tools.js",
+      "lines": 1249,
+      "bindings": [
+        "Af",
+        "d6",
+        "Bf",
+        "c6",
+        "p6",
+        "Lf",
+        "Nf",
+        "jf",
+        "h6",
+        "Ef"
+      ]
+    },
+    {
+      "file": "game/status-effects.js",
+      "lines": 812,
+      "bindings": [
+        "Es",
+        "nk",
+        "xb",
+        "ub",
+        "Oh",
+        "nc",
+        "n0",
+        "bb",
+        "Fh",
+        "yb",
+        "ek",
+        "ik",
+        "ok",
+        "ak",
+        "Jl",
+        "gb",
+        "rk",
+        "Zd",
+        "lk",
+        "tc",
+        "fb",
+        "dk",
+        "Zl",
+        "ck",
+        "pk",
+        "hk",
+        "wb",
+        "Hb"
+      ]
+    },
+    {
+      "file": "ui/world-map.js",
+      "lines": 1030,
+      "bindings": [
+        "eo",
+        "Pk",
+        "Kh",
+        "Rk",
+        "_k",
+        "va",
+        "ic",
+        "e0",
+        "Rb",
+        "Dk"
+      ]
+    },
+    {
+      "file": "automation/entitlements.js",
+      "lines": 211,
+      "bindings": [
+        "_b",
+        "$r",
+        "Ib",
+        "qs",
+        "Db",
+        "i0",
+        "o0",
+        "oc",
+        "Wk",
+        "Wb"
+      ]
+    },
+    {
+      "file": "automation/tree-farming.js",
+      "lines": 387,
+      "bindings": [
+        "Fb",
+        "Ob",
+        "zr",
+        "Gh",
+        "Ik",
+        "Tr"
+      ]
+    },
+    {
+      "file": "automation/faction-joining.js",
+      "lines": 399,
+      "bindings": [
+        "zo",
+        "ac",
+        "Vh",
+        "Xh"
+      ]
+    },
+    {
+      "file": "automation/combat-policy.js",
+      "lines": 475,
+      "bindings": [
+        "seedNmk",
+        "normalizeNmkBuff",
+        "nmkBuffAllowed",
+        "startQuota",
+        "observeQuota",
+        "quotaLimit",
+        "LowHealthRetreat",
+        "v5Glyph",
+        "addonEntitlement",
+        "auto9yinCondition",
+        "resolveAuto9yinSkill",
+        "Auto9yinSequence"
+      ]
+    },
+    {
+      "file": "ui/automation-panel.js",
+      "lines": 7761,
+      "bindings": [
+        "Xk",
+        "Uk",
+        "Ub",
+        "l2",
+        "Qk",
+        "Qb",
+        "Yb",
+        "s0",
+        "tx",
+        "nx",
+        "za",
+        "l0",
+        "wa",
+        "Jb",
+        "sc",
+        "Yk",
+        "Jk",
+        "Zb",
+        "Zk",
+        "t8",
+        "ri",
+        "n8",
+        "e8",
+        "i8",
+        "t2",
+        "Uh",
+        "o8",
+        "n2",
+        "a8",
+        "r8",
+        "lc",
+        "e2",
+        "dc",
+        "cc",
+        "d0",
+        "ex",
+        "Qh",
+        "s8",
+        "i2",
+        "l8",
+        "d8",
+        "c8",
+        "p8",
+        "hc",
+        "Cr",
+        "Yh",
+        "Jh",
+        "Rs",
+        "o2",
+        "a2",
+        "h8",
+        "x8",
+        "r2",
+        "u8",
+        "s2",
+        "g8",
+        "a0",
+        "pc",
+        "Kr",
+        "m8",
+        "f8",
+        "b8",
+        "r0",
+        "Qi",
+        "y8",
+        "v8",
+        "Zh",
+        "w8",
+        "k8",
+        "$8",
+        "d2"
+      ]
+    },
+    {
+      "file": "ui/desktop-layout.js",
+      "lines": 176,
+      "bindings": [
+        "T8",
+        "c2",
+        "loadingScreen",
+        "x2",
+        "mi",
+        "A8"
+      ]
+    },
+    {
+      "file": "ui/login-extras.js",
+      "lines": 388,
+      "bindings": [
+        "u2",
+        "c0",
+        "g2",
+        "m2",
+        "B8",
+        "f2",
+        "S2",
+        "Ds"
+      ]
+    },
+    {
+      "file": "runtime/performance.js",
+      "lines": 133,
+      "bindings": [
+        "A2"
+      ]
+    },
+    {
+      "file": "quests/pack-reader.js",
+      "lines": 1587,
+      "bindings": [
+        "mc",
+        "B2",
+        "fc",
+        "bc",
+        "Ws",
+        "q8",
+        "Mo",
+        "L2",
+        "P8",
+        "R8",
+        "_8",
+        "D8",
+        "N2",
+        "W8",
+        "I8",
+        "xi",
+        "yc",
+        "F8",
+        "O8",
+        "ax",
+        "j2",
+        "E2",
+        "z8",
+        "vc",
+        "Mr",
+        "Ga",
+        "Oe"
+      ]
+    },
+    {
+      "file": "quests/story-chapters.js",
+      "lines": 209,
+      "bindings": [
+        "K8",
+        "Vi",
+        "ux",
+        "rx",
+        "H2"
+      ]
+    },
+    {
+      "file": "quests/chapters/fengdu.js",
+      "lines": 165,
+      "bindings": [
+        "G8",
+        "Fs",
+        "q2"
+      ]
+    },
+    {
+      "file": "quests/chapters/fan-zhongyan.js",
+      "lines": 169,
+      "bindings": [
+        "V8"
+      ]
+    },
+    {
+      "file": "quests/chapters/biankinh.js",
+      "lines": 211,
+      "bindings": [
+        "X8",
+        "P2",
+        "U8"
+      ]
+    },
+    {
+      "file": "quests/chapters/quanzhou.js",
+      "lines": 247,
+      "bindings": [
+        "Q8",
+        "R2",
+        "wc"
+      ]
+    },
+    {
+      "file": "quests/chapters/letter-delivery.js",
+      "lines": 100,
+      "bindings": [
+        "Y8"
+      ]
+    },
+    {
+      "file": "quests/chapters/yangzhou.js",
+      "lines": 412,
+      "bindings": [
+        "J8",
+        "ra",
+        "xx",
+        "kc",
+        "sx",
+        "$c",
+        "Z8",
+        "t9",
+        "Vr"
+      ]
+    },
+    {
+      "file": "quests/chapters/wudang.js",
+      "lines": 597,
+      "bindings": [
+        "n9",
+        "Is",
+        "e9",
+        "lx"
+      ]
+    },
+    {
+      "file": "quests/chapters/chengdu-refugees.js",
+      "lines": 472,
+      "bindings": [
+        "i9"
+      ]
+    },
+    {
+      "file": "quests/chapters/tangmen.js",
+      "lines": 494,
+      "bindings": [
+        "o9",
+        "a9",
+        "r9",
+        "uo",
+        "jo",
+        "Tc",
+        "p0",
+        "F2",
+        "_2",
+        "s9"
+      ]
+    },
+    {
+      "file": "quests/chapters/dali.js",
+      "lines": 955,
+      "bindings": [
+        "zs",
+        "l9",
+        "dx",
+        "yo",
+        "sa",
+        "Os",
+        "Cc",
+        "Mc",
+        "io"
+      ]
+    },
+    {
+      "file": "quests/chapters/changge.js",
+      "lines": 524,
+      "bindings": [
+        "d9",
+        "cx",
+        "c9",
+        "p9",
+        "h9",
+        "x9",
+        "Ka",
+        "Sc",
+        "D2"
+      ]
+    },
+    {
+      "file": "quests/chapters/kunlun.js",
+      "lines": 221,
+      "bindings": [
+        "u9",
+        "W2",
+        "g9",
+        "Ac",
+        "I2",
+        "Bc",
+        "px",
+        "hx"
+      ]
+    },
+    {
+      "file": "quests/chapters/mingjiao.js",
+      "lines": 1342,
+      "bindings": [
+        "m9",
+        "la",
+        "Lc",
+        "gx",
+        "Ks",
+        "A",
+        "SERIF",
+        "GOLD",
+        "PILL",
+        "Eo",
+        "y9",
+        "v9",
+        "w9",
+        "k9",
+        "$9",
+        "T9",
+        "O2",
+        "z2",
+        "Hc",
+        "C9",
+        "M9",
+        "ka",
+        "Gs",
+        "V2",
+        "Ec",
+        "fx",
+        "X2",
+        "S9",
+        "K2",
+        "A9",
+        "B9",
+        "bx",
+        "L9",
+        "U2",
+        "Q2",
+        "N9",
+        "h0",
+        "j9",
+        "E9",
+        "jc",
+        "Xr",
+        "mx",
+        "H9",
+        "q9",
+        "P9",
+        "en",
+        "R9",
+        "G2",
+        "Y2",
+        "J2",
+        "Z2"
+      ]
+    },
+    {
+      "file": "ui/quest-journal.js",
+      "lines": 714,
+      "bindings": [
+        "ty",
+        "_9",
+        "ey",
+        "yx",
+        "ny",
+        "iy",
+        "D9"
+      ]
+    },
+    {
+      "file": "data/chat-emotes.js",
+      "lines": 880,
+      "bindings": [
+        "Xa"
+      ]
+    },
+    {
+      "file": "ui/chat.js",
+      "lines": 989,
+      "bindings": [
+        "Ko",
+        "W9",
+        "I9",
+        "oy",
+        "F9",
+        "O9",
+        "ry",
+        "sy",
+        "ly",
+        "dy",
+        "ay",
+        "z9",
+        "cy",
+        "maxLines",
+        "K9",
+        "G9",
+        "Ua",
+        "hy",
+        "vx",
+        "V9",
+        "X9",
+        "U9",
+        "Q9",
+        "xy",
+        "Y9",
+        "uy",
+        "J9",
+        "Z9",
+        "gy"
+      ]
+    },
+    {
+      "file": "ui/guild.js",
+      "lines": 220,
+      "bindings": [
+        "my",
+        "fy"
+      ]
+    },
+    {
+      "file": "ui/social.js",
+      "lines": 1103,
+      "bindings": [
+        "by",
+        "t7",
+        "n7",
+        "wx",
+        "e7",
+        "wy",
+        "se",
+        "qc",
+        "i7",
+        "yy",
+        "Vs",
+        "vy",
+        "o7"
+      ]
+    },
+    {
+      "file": "ui/master-apprentice.js",
+      "lines": 520,
+      "bindings": [
+        "ky",
+        "a7",
+        "r7",
+        "s7"
+      ]
+    },
+    {
+      "file": "ui/battle-score.js",
+      "lines": 178,
+      "bindings": [
+        "$y"
+      ]
+    },
+    {
+      "file": "automation/newbie-guide.js",
+      "lines": 2708,
+      "bindings": [
+        "kx",
+        "Pc",
+        "Ty",
+        "Ay",
+        "By",
+        "Mx",
+        "Cy",
+        "l7",
+        "Xs",
+        "d7",
+        "c7",
+        "$x",
+        "My",
+        "Go",
+        "x0",
+        "Tx",
+        "p7",
+        "h7",
+        "x7",
+        "_c",
+        "u7",
+        "g7",
+        "m7",
+        "Sy",
+        "f7",
+        "b7",
+        "Rc",
+        "Ly",
+        "Ny",
+        "Cx",
+        "y7",
+        "jy",
+        "Sx",
+        "Ys"
+      ]
+    },
+    {
+      "file": "app/text-helpers.js",
+      "lines": 25,
+      "bindings": [
+        "cn",
+        "Ue",
+        "Re",
+        "Pe"
+      ]
+    },
+    {
+      "file": "app/session.js",
+      "lines": 5648,
+      "bindings": [
+        "Wc",
+        "Vo",
+        "Kc",
+        "Zy",
+        "csrfToken",
+        "Ic",
+        "Ta",
+        "Ax",
+        "activeGame",
+        "activeStage",
+        "currentState",
+        "Ey",
+        "Ye",
+        "oo",
+        "w0",
+        "t3",
+        "n3",
+        "w7",
+        "Hy",
+        "qy",
+        "Py",
+        "or",
+        "Ry",
+        "ts",
+        "Js",
+        "Za",
+        "Lr",
+        "nr",
+        "ca",
+        "$e",
+        "Sa",
+        "Px",
+        "fi",
+        "Gc",
+        "_y",
+        "m0",
+        "Dy",
+        "Ur",
+        "Qr",
+        "k7",
+        "Zs",
+        "Bx",
+        "k0",
+        "authPortal",
+        "characterHub",
+        "Ma",
+        "nl",
+        "e3",
+        "Sr",
+        "il",
+        "i3",
+        "f0",
+        "$7",
+        "$0",
+        "T7",
+        "C7",
+        "rr",
+        "ao",
+        "M7",
+        "b0",
+        "Ri",
+        "Jn",
+        "apiRequest",
+        "Qe",
+        "ol",
+        "Rx",
+        "_x",
+        "Wy",
+        "Iy",
+        "S7",
+        "Lx",
+        "A7",
+        "Nx",
+        "Fy",
+        "jx",
+        "$n",
+        "Fc",
+        "B7",
+        "L7",
+        "N7",
+        "j7",
+        "ui",
+        "E7",
+        "T0",
+        "H7",
+        "Oy",
+        "j0",
+        "zx",
+        "zy",
+        "Ky",
+        "q7",
+        "Kx",
+        "vo",
+        "o3",
+        "y0",
+        "Gy",
+        "el",
+        "tp",
+        "Vc",
+        "Xc",
+        "a3",
+        "Jr",
+        "Vy",
+        "Ex",
+        "u0",
+        "Dc",
+        "Uc",
+        "Qc",
+        "Dx",
+        "da",
+        "Us",
+        "bi",
+        "Yc",
+        "E0",
+        "Gx",
+        "Qs",
+        "Aa",
+        "r3",
+        "s3",
+        "Vx",
+        "P7",
+        "R7",
+        "l3",
+        "si",
+        "_7",
+        "D7",
+        "Br",
+        "C0",
+        "d3",
+        "Xx",
+        "W7",
+        "Wx",
+        "I7",
+        "Ya",
+        "c3",
+        "F7",
+        "So",
+        "Oc",
+        "v0",
+        "tr",
+        "M0",
+        "er",
+        "Ix",
+        "S0",
+        "Ja",
+        "O7",
+        "z7",
+        "Xy",
+        "Fx",
+        "zc",
+        "A0",
+        "K7",
+        "B0",
+        "p3",
+        "Qa",
+        "G7",
+        "V7",
+        "characters",
+        "maxCharacters",
+        "h3",
+        "es",
+        "Jc",
+        "Ox",
+        "Ux",
+        "L0",
+        "tl",
+        "N0",
+        "X7",
+        "U7",
+        "Q7",
+        "Uy",
+        "x3",
+        "Qy",
+        "Y7",
+        "Zr",
+        "g0",
+        "$a",
+        "H0",
+        "Hx",
+        "Zc",
+        "al",
+        "J7",
+        "qx",
+        "u3",
+        "Z7",
+        "t$",
+        "Yy",
+        "n$",
+        "e$",
+        "g3",
+        "Xo",
+        "ir",
+        "Qx",
+        "Ar",
+        "rl",
+        "ns",
+        "Jy",
+        "i$",
+        "o$",
+        "a$"
+      ]
+    }
+  ],
+  "cycles": [],
+  "renames": [
+    {
+      "before": "F0",
+      "after": "CombatStepPlanner",
+      "line": 638,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Wu",
+      "after": "createWakeLock",
+      "line": 758,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Iu",
+      "after": "installQuietDomUpdates",
+      "line": 854,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Fu",
+      "after": "renderEquipmentSummary",
+      "line": 1020,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Di",
+      "after": "CHAT_FACES",
+      "line": 1087,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Xu",
+      "after": "renderNpcDialog",
+      "line": 1373,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "U3",
+      "after": "installNpcDialogStyles",
+      "line": 1588,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "eg",
+      "after": "createDailyActivities",
+      "line": 1841,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "og",
+      "after": "createTournamentPanel",
+      "line": 2136,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "rg",
+      "after": "createNavigationIndicator",
+      "line": 2457,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "pg",
+      "after": "createTextureFrameRenderer",
+      "line": 2692,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Bg",
+      "after": "createMapBatchRenderer",
+      "line": 3207,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Lg",
+      "after": "uploadAstcTexture",
+      "line": 3494,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "jg",
+      "after": "createMapTextureCache",
+      "line": 3741,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Eg",
+      "after": "collectSheetCrops",
+      "line": 4549,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Hg",
+      "after": "createEffectBatchRenderer",
+      "line": 4704,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Rg",
+      "after": "showMapLoading",
+      "line": 5501,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Wg",
+      "after": "renderCharacterPreviewCanvas",
+      "line": 5681,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Yg",
+      "after": "createCharacterBatchRenderer",
+      "line": 6132,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "K5",
+      "after": "prepareCharacterMesh",
+      "line": 7374,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "ld",
+      "after": "SkillWordSprites",
+      "line": 7831,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Sl",
+      "after": "SkillEffectRenderer",
+      "line": 8134,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "bd",
+      "after": "ImpactParticles",
+      "line": 8898,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "yd",
+      "after": "CombatTextRenderer",
+      "line": 9011,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "t1",
+      "after": "createHudShell",
+      "line": 19404,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "a1",
+      "after": "createAreaMap",
+      "line": 20039,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "r1",
+      "after": "createMinimap",
+      "line": 20548,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "g1",
+      "after": "createKeymap",
+      "line": 21693,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "k1",
+      "after": "createHud",
+      "line": 22774,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "$1",
+      "after": "createCombatModeMenu",
+      "line": 24013,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "M1",
+      "after": "describeSkill",
+      "line": 24118,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "B1",
+      "after": "installSkillTooltips",
+      "line": 24358,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "I1",
+      "after": "createSkillAim",
+      "line": 24757,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "O1",
+      "after": "createTargetFrame",
+      "line": 25443,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "K1",
+      "after": "calculateSkillTiming",
+      "line": 26091,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "X1",
+      "after": "createSkillProgress",
+      "line": 26537,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "U1",
+      "after": "createTouchMovement",
+      "line": 26764,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Y1",
+      "after": "createPhoneCombatControls",
+      "line": 26937,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "nf",
+      "after": "createMobileTargetLock",
+      "line": 27370,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "df",
+      "after": "createControlSettings",
+      "line": 28183,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Qw",
+      "after": "createMobileSystemMenu",
+      "line": 29043,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "kf",
+      "after": "createSystemSettings",
+      "line": 29283,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Af",
+      "after": "createTesterCharacterPanel",
+      "line": 29791,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Ef",
+      "after": "createTesterTools",
+      "line": 30196,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "wb",
+      "after": "createStatusBar",
+      "line": 31747,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Rb",
+      "after": "createWorldMap",
+      "line": 32101,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Fb",
+      "after": "createTreeFarming",
+      "line": 33093,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "zo",
+      "after": "factionJoinPlan",
+      "line": 33480,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "d2",
+      "after": "createAutomationPanel",
+      "line": 36573,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "u2",
+      "after": "createBetaNotice",
+      "line": 42291,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "g2",
+      "after": "installWorldEntryRecovery",
+      "line": 42390,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "f2",
+      "after": "createLoginMusic",
+      "line": 42521,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "A2",
+      "after": "createPerformanceMonitor",
+      "line": 42679,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "ty",
+      "after": "createQuestJournal",
+      "line": 50517,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "iy",
+      "after": "createQuestTracker",
+      "line": 50876,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Xa",
+      "after": "CHAT_EMOTES",
+      "line": 51231,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "xy",
+      "after": "createChat",
+      "line": 52454,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "uy",
+      "after": "createChatWindow",
+      "line": 52783,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "gy",
+      "after": "createDiceWindow",
+      "line": 53017,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "my",
+      "after": "createGuildPanel",
+      "line": 53100,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "by",
+      "after": "createSocialPanels",
+      "line": 53320,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "ky",
+      "after": "createMasterApprenticePanel",
+      "line": 54423,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "$y",
+      "after": "createBattleScore",
+      "line": 54943,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "jy",
+      "after": "createNewbieGuide",
+      "line": 56102,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "cn",
+      "after": "queryElement",
+      "line": 57829,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Ue",
+      "after": "readableText",
+      "line": 57830,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Re",
+      "after": "escapeUiHtml",
+      "line": 57834,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Pe",
+      "after": "plainUiText",
+      "line": 57846,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "a$",
+      "after": "startWorld",
+      "line": 61747,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "t$",
+      "after": "installHudEvents",
+      "line": 60648,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Gy",
+      "after": "renderHud",
+      "line": 58607,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "da",
+      "after": "castSkill",
+      "line": 59307,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "$n",
+      "after": "sendCommand",
+      "line": 58231,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "Qa",
+      "after": "handleGameAction",
+      "line": 60070,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "tl",
+      "after": "applyServerState",
+      "line": 60396,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "t3",
+      "after": "startAssetHeartbeat",
+      "line": 57869,
+      "reason": "inspected call sites / exported symbol"
+    },
+    {
+      "before": "pt",
+      "after": "hp",
+      "line": 37117,
+      "reason": "object destructuring key"
+    },
+    {
+      "before": "Ht",
+      "after": "mp",
+      "line": 37117,
+      "reason": "object destructuring key"
+    },
+    {
+      "before": "Yo",
+      "after": "combatStepPlanner",
+      "line": 37999,
+      "reason": "constructor result"
+    }
+  ],
+  "generatedFiles": [
+    "/src/input/combat-input.js",
+    "/src/game/teleport-routes.js",
+    "/src/automation/combat-movement.js",
+    "/src/runtime/wake-lock.js",
+    "/src/runtime/dom-updates.js",
+    "/src/engine/text-sprites.js",
+    "/src/ui/equipment-summary.js",
+    "/src/ui/chat-faces.js",
+    "/src/ui/npc-dialog.js",
+    "/src/ui/daily-activities.js",
+    "/src/ui/tournament.js",
+    "/src/game/navigation.js",
+    "/src/engine/texture-frames.js",
+    "/src/engine/astc-textures.js",
+    "/src/engine/map-batching.js",
+    "/src/engine/map-texture-cache.js",
+    "/src/engine/sheet-crops.js",
+    "/src/engine/effect-batching.js",
+    "/src/engine/stage-overlays.js",
+    "/src/engine/character-batching.js",
+    "/src/engine/combat-effects.js",
+    "/src/engine/game-stage.js",
+    "/src/engine/bow-animation.js",
+    "/src/ui/hud-shell.js",
+    "/src/ui/area-map.js",
+    "/src/ui/minimap.js",
+    "/src/input/keymap.js",
+    "/src/ui/hud.js",
+    "/src/ui/combat-mode.js",
+    "/src/ui/skill-tooltips.js",
+    "/src/ui/skill-aim.js",
+    "/src/ui/target-frame.js",
+    "/src/game/skill-rules.js",
+    "/src/ui/skill-progress.js",
+    "/src/input/touch-controls.js",
+    "/src/ui/control-settings.js",
+    "/src/ui/system-settings.js",
+    "/src/ui/tester-tools.js",
+    "/src/game/status-effects.js",
+    "/src/ui/world-map.js",
+    "/src/automation/entitlements.js",
+    "/src/automation/tree-farming.js",
+    "/src/automation/faction-joining.js",
+    "/src/automation/combat-policy.js",
+    "/src/ui/automation-panel.js",
+    "/src/ui/desktop-layout.js",
+    "/src/ui/login-extras.js",
+    "/src/runtime/performance.js",
+    "/src/quests/pack-reader.js",
+    "/src/quests/story-chapters.js",
+    "/src/quests/chapters/fengdu.js",
+    "/src/quests/chapters/fan-zhongyan.js",
+    "/src/quests/chapters/biankinh.js",
+    "/src/quests/chapters/quanzhou.js",
+    "/src/quests/chapters/letter-delivery.js",
+    "/src/quests/chapters/yangzhou.js",
+    "/src/quests/chapters/wudang.js",
+    "/src/quests/chapters/chengdu-refugees.js",
+    "/src/quests/chapters/tangmen.js",
+    "/src/quests/chapters/dali.js",
+    "/src/quests/chapters/changge.js",
+    "/src/quests/chapters/kunlun.js",
+    "/src/quests/chapters/mingjiao.js",
+    "/src/ui/quest-journal.js",
+    "/src/data/chat-emotes.js",
+    "/src/ui/chat.js",
+    "/src/ui/guild.js",
+    "/src/ui/social.js",
+    "/src/ui/master-apprentice.js",
+    "/src/ui/battle-score.js",
+    "/src/automation/newbie-guide.js",
+    "/src/app/text-helpers.js",
+    "/src/app/session.js"
+  ],
+  "entry": "src/game/main.js"
+}

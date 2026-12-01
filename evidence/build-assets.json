@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-01T04:56:50.577Z",
+  "files": 48549,
+  "byteCount": 6490337050,
+  "failures": [],
+  "samples": [
+    {
+      "path": "/assets/models/p0.jxm",
+      "status": 200,
+      "bytes": 15212,
+      "contentType": "application/octet-stream",
+      "sha256": "86f1592daedfdf6d3e4b7b9f0804719be40b82689ecbadc17e13288872eb2713"
+    },
+    {
+      "path": "/assets/spr/4010375104.png",
+      "status": 200,
+      "bytes": 44456,
+      "contentType": "image/webp",
+      "sha256": "0140c2fd3fab8b28123d3f56b079448e089d2d105db3e365944aa5bafc68cdc4"
+    },
+    {
+      "path": "/dist/qjc-c96aaf059f.json",
+      "status": 200,
+      "bytes": 419641,
+      "contentType": "application/json",
+      "sha256": "c96aaf059fff45f2674d40d9fd527b8ee79b5d4d5a3cd2c7c55e48aff740f27d"
+    }
+  ]
+}

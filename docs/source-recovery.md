@@ -1,0 +1,89 @@
+# Source JavaScript phục dựng
+
+Source bắt đầu từ các bundle nguyên byte trong `public/dist`. `npm run recover`
+chạy lại toàn bộ bước giải chuỗi, đổi tên theo binding, bung cú pháp nén và tách module.
+Các sửa đổi ở `src` sẽ bị ghi đè; sửa quy tắc trong `tools` để tái tạo được kết quả.
+Bản source trước lượt này được sao lưu tại
+`evidence/source-backups/before-readable-pass.tgz`.
+
+## Chỗ sửa theo chức năng
+
+| Chức năng                                              | Source                                           |
+| ------------------------------------------------------ | ------------------------------------------------ |
+| Đăng nhập, request API, timeout, boot                  | `src/auth/portal.js`                             |
+| Chọn / vào / xóa / khôi phục nhân vật                  | `src/ui/character-hub.js`                        |
+| WebSocket, reconnect, command / reply                  | `src/network/transport.js`                       |
+| MessagePack, entity delta                              | `src/network/messagepack.js`, `state-delta.js`   |
+| Session asset key, world / map / skill pack            | `src/network/asset-packs.js`                     |
+| State nhân vật, NPC, item rơi, listener                | `src/game/state.js`                              |
+| Auto chiến đấu, tìm vị trí bắn, thoát kẹt              | `src/game/auto-combat.js`                        |
+| Hotbar, skill / item tại từng ô                        | `src/game/hotbar.js`                             |
+| Bản đồ, scene, render nhân vật và preview              | `src/engine/assets-renderer.js`                  |
+| JXM / JXA, bone matrix, skin, attachment               | `src/engine/model-loader.js`                     |
+| Fetch asset, gzip, đường dẫn WebP                      | `src/engine/asset-loader.js`                     |
+| Chuyển mã chữ legacy / GBK                             | `src/engine/text-codec.js`                       |
+| Âm thanh và thiết lập âm lượng                         | `src/engine/audio.js`                            |
+| Giao diện hành trang và item                           | `src/ui/item-panels.js`                          |
+| Màn hình tải, menu thao tác                            | `src/ui/loading-screen.js`, `action-menu.js`     |
+| Đích dịch chuyển và catalog tĩnh                       | `src/game/teleport-destinations.js`, `src/data/` |
+| Three.js r186 phát hành kèm game                       | `src/vendor/three-r186.js`                       |
+| Điều phối thế giới, HUD và subsystem còn trong closure | `src/game/main.js`                               |
+
+Đã giải **11.289 lời gọi chuỗi**, bỏ **760 alias decoder** và khôi phục hơn
+**3.600 binding** có tên mô tả; source hiện có **36 module ESM**.
+
+## Cách phục dựng
+
+- Giải tĩnh cả bảng chuỗi thường và bảng RC4 / Base64 riêng của artifact; xử lý
+  cả chỉ số có nhánh điều kiện. Không chạy bootstrap của game trong pipeline.
+- Chỉ bỏ decoder, vòng xoay bảng và alias khi không còn tham chiếu động bên ngoài.
+- Dùng bảng namespace còn trong bundle để lấy tên public của Three.js. Tên game,
+  tham số và biến khác được suy ra từ export, destructuring, DOM selector,
+  constructor, member assignment và call site đã kiểm tra.
+- Đổi tên theo lexical binding, giữ nguyên object keys, nhãn `break` / `continue`,
+  thứ tự đánh giá và cách gọi hàm không gắn `this` của wrapper.
+- Bung biểu thức dấu phẩy, điều kiện có tác dụng phụ, boolean minify và phép tính
+  literal. Biểu thức động không đủ căn cứ vẫn được giữ.
+- Tách subsystem theo phụ thuộc đọc **và ghi**, giữ hàm ghi cùng mutable state.
+  Import / export ESM dùng tên có nghĩa; public API vốn có được giữ tên.
+- Kiểm tra source không phát sinh tên biến tự do mới so với artifact trước khi
+  công nhận lượt phục dựng hoàn tất.
+
+`evidence/recovery.json` lưu hash bundle gốc, số chuỗi đã giải, các tên đổi và lý do,
+module tách ra và kết quả audit. Dữ liệu REA được tái sử dụng từ Evidence
+`ev_9f30aaf3b53b888fdb7d656a93957dc3e95133e30f87769cdc753b325a30f01e`;
+semantic graph của hai bundle lớn có coverage partial do giới hạn bộ nhớ.
+
+## Kiểm chứng
+
+```sh
+npm test
+npm run inventory
+npm run build
+npm run test:browser
+npm run test:readability
+```
+
+Khi đã có full build và chỉ đổi source JS, dùng
+`npm run build -- --code-only` để cập nhật code + source map mà không chép lại
+bộ asset 6,49 GB. Lệnh này yêu cầu full build có sẵn.
+
+`test:readability` đối chiếu engine phát hành và engine phục dựng trong cùng
+trình duyệt: chuyển mã chữ, XOR pack với nhiều kích thước, pack ChaCha20 + raw
+DEFLATE tổng hợp, công thức kỹ năng và model p0 đã tải. Không đăng nhập hay tạo
+khách mới. Unit test đối chiếu riêng toàn bộ 537 chuỗi RC4 với decoder gốc trong
+VM giới hạn thời gian; đây là bước kiểm chứng runtime, khác với pipeline tĩnh.
+Kết quả được ghi tại `evidence/readability-check.json`.
+
+Source vẫn có biến local chưa suy ra được tên và closure điều phối lớn. Không có
+source map gốc nên không thể xác nhận tên private, comment, TypeScript types hay
+cấu trúc repository trước build. Đây là source phục dựng có thể sửa và build lại,
+không phải bản sao xác minh của repository chưa phát hành. API, login và WebSocket
+vẫn sử dụng dịch vụ gốc thông qua proxy hiện có.
+
+Lượt kiểm chứng sau phục dựng: 22 bài test qua, 91 phép đối chiếu engine khớp,
+36 module build với source map. Đã đăng nhập tài khoản test, vào Biện Kinh (map
+200), mở Hành trang / Bản thân, xác minh 4 export UI tải động và nhận 2.844
+frame WebSocket trong khoảng theo dõi; không ghi nhận JS error. Model p0 trả
+200 từ đĩa, đúng 15.212 byte và hash gốc. Chi tiết:
+`evidence/readability-account-game.json`, `evidence/readability-status.json`.

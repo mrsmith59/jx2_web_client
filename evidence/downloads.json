@@ -1,0 +1,1697 @@
+{
+  "origin": "https://webgame.volam2us.com",
+  "coverage": "Public literal static references only; dynamic/protected assets are fetched on demand with the user session by the dev proxy.",
+  "files": [
+    {
+      "path": "/assets/action-speed.json",
+      "url": "https://webgame.volam2us.com/assets/action-speed.json",
+      "status": 200,
+      "bytes": 1327,
+      "sha256": "b795999a424b63e90471ee06adf37efec2a6317eb3297f4859ff77327b05c07b"
+    },
+    {
+      "path": "/assets/actiontab.json",
+      "url": "https://webgame.volam2us.com/assets/actiontab.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/audio.json",
+      "url": "https://webgame.volam2us.com/assets/audio.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/audio/login-cb2-bamboo-guzheng.mp3",
+      "url": "https://webgame.volam2us.com/assets/audio/login-cb2-bamboo-guzheng.mp3",
+      "status": 200,
+      "bytes": 6487562,
+      "sha256": "5bde9f65faf8533a06476f75aceb24966b94e1ca93b81bfbd44d7c8cfb07bc25"
+    },
+    {
+      "path": "/assets/blades.json",
+      "url": "https://webgame.volam2us.com/assets/blades.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/effects/index.json",
+      "url": "https://webgame.volam2us.com/assets/effects/index.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/effects/item-tooltips.json",
+      "url": "https://webgame.volam2us.com/assets/effects/item-tooltips.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/horse-skillanims.json",
+      "url": "https://webgame.volam2us.com/assets/horse-skillanims.json",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/icons.json",
+      "url": "https://webgame.volam2us.com/assets/icons.json",
+      "status": 200,
+      "bytes": 639743,
+      "sha256": "13c65dc173473d2978e127acc79edd76244c50605f0960e3bedc800358e86cad"
+    },
+    {
+      "path": "/assets/map-combos.json",
+      "url": "https://webgame.volam2us.com/assets/map-combos.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/map-gpu/index.json",
+      "url": "https://webgame.volam2us.com/assets/map-gpu/index.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/map-resources.json",
+      "url": "https://webgame.volam2us.com/assets/map-resources.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/maps/index.json",
+      "url": "https://webgame.volam2us.com/assets/maps/index.json",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/models/flex.json",
+      "url": "https://webgame.volam2us.com/assets/models/flex.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/models/index.json",
+      "url": "https://webgame.volam2us.com/assets/models/index.json",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/ornaments.json",
+      "url": "https://webgame.volam2us.com/assets/ornaments.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/pack.json",
+      "url": "https://webgame.volam2us.com/assets/pack.json",
+      "status": 200,
+      "bytes": 25,
+      "sha256": "de5a84f5c9d6c46f3d465f359ca5398159b15f701ddb329eb4fc6219a12e5090"
+    },
+    {
+      "path": "/assets/sfx.json",
+      "url": "https://webgame.volam2us.com/assets/sfx.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/skill-words.json",
+      "url": "https://webgame.volam2us.com/assets/skill-words.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/skill/20.webp",
+      "url": "https://webgame.volam2us.com/assets/skill/20.webp",
+      "status": 200,
+      "bytes": 11680,
+      "sha256": "8ba56190d0e80d3434079bcf32fa5964d1660c90ebbefc17ec972af97e00fcc6"
+    },
+    {
+      "path": "/assets/spr-gpu/index.json",
+      "url": "https://webgame.volam2us.com/assets/spr-gpu/index.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/tex/shadow.png",
+      "url": "https://webgame.volam2us.com/assets/tex/shadow.png",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/assets/ui/addon-auto-v5-20261119/quest.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/addon-auto-v5-20261119/quest.webp",
+      "status": 200,
+      "bytes": 13476,
+      "sha256": "92d331b5ffc5edc4261edac57f2a933d28227ba2ee2a7ee08c5a922078a0b9f3"
+    },
+    {
+      "path": "/assets/ui/addon-sidebar-v5-20261119/skills-hud.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/addon-sidebar-v5-20261119/skills-hud.webp",
+      "status": 200,
+      "bytes": 14426,
+      "sha256": "519fe068d7f00381f548cd6fd7828a117ac8a3de8641de39db19816f72d6d6a4"
+    },
+    {
+      "path": "/assets/ui/auth-bg.jpg",
+      "url": "https://webgame.volam2us.com/assets/ui/auth-bg.jpg",
+      "status": 200,
+      "bytes": 942176,
+      "sha256": "a5fd47a9a92b969aa6ade8f450642e4003828ddd464f41c3e96cd946bfc71f84"
+    },
+    {
+      "path": "/assets/ui/brand/hiep-khach-truyen-ky-small.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/brand/hiep-khach-truyen-ky-small.webp",
+      "status": 200,
+      "bytes": 53572,
+      "sha256": "7fc993ecc177e6bfeb28866117cc0c0c882d4cffe7810f1f08e2445aa143cec2"
+    },
+    {
+      "path": "/assets/ui/brand/hiep-khach-truyen-ky.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/brand/hiep-khach-truyen-ky.webp",
+      "status": 200,
+      "bytes": 178154,
+      "sha256": "e2064401ea8e21d693468bd37074d8528be84f78cf555fd4f9bd0effc6afe202"
+    },
+    {
+      "path": "/assets/ui/brand/hiep-khach-us-v4-180.png",
+      "url": "https://webgame.volam2us.com/assets/ui/brand/hiep-khach-us-v4-180.png",
+      "status": 200,
+      "bytes": 63733,
+      "sha256": "998b211c40b6eef8dd27bb9671a9ee7a4e0a58e2d48579fe9c81e127c37709d5"
+    },
+    {
+      "path": "/assets/ui/brand/hiep-khach-us-v4-32.png",
+      "url": "https://webgame.volam2us.com/assets/ui/brand/hiep-khach-us-v4-32.png",
+      "status": 200,
+      "bytes": 2867,
+      "sha256": "461c1756ddc6a52da4c97d6deec157c438f81fd10f022527d4d1579d45fcdec4"
+    },
+    {
+      "path": "/assets/ui/daily/1.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/1.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/daily/10.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/10.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/11.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/11.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/daily/12.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/12.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/12345.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/12345.png",
+      "status": 200,
+      "bytes": 2629,
+      "sha256": "b7746bc0779cceea488cd32c734038b7c2de0d73f237267bfd94543b3c68b237"
+    },
+    {
+      "path": "/assets/ui/daily/13.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/13.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/daily/14.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/14.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/15.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/15.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/daily/16.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/16.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/17.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/17.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/daily/18.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/18.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/19.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/19.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/daily/2.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/2.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/20.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/20.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/21.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/21.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/daily/22.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/22.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/23.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/23.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/daily/24.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/24.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/25.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/25.png",
+      "status": 200,
+      "bytes": 4688,
+      "sha256": "bc11d8c5178d6eb5c56306d2c2248075d64eed070c0fc079702626de1a54ab54"
+    },
+    {
+      "path": "/assets/ui/daily/26.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/26.png",
+      "status": 200,
+      "bytes": 2884,
+      "sha256": "164739e46452adf781a7d87343af84318cfd692c622c8ab8168720d961e4b7c6"
+    },
+    {
+      "path": "/assets/ui/daily/27.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/27.png",
+      "status": 200,
+      "bytes": 13876,
+      "sha256": "6456e87ecb6e8c41f3844ee6aab49d311ebb76ec4eea8c35aed1ab5513bec5af"
+    },
+    {
+      "path": "/assets/ui/daily/28.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/28.png",
+      "status": 200,
+      "bytes": 7236,
+      "sha256": "67f2c33a9121a0bacbab762f1eadfd28e0485c47e0344d9455ec618e1f0c4640"
+    },
+    {
+      "path": "/assets/ui/daily/29.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/29.png",
+      "status": 200,
+      "bytes": 13142,
+      "sha256": "aa2bcaf310ff009644902313872d5d52b870f5b2ddab7a4cff4cae07efa90e8a"
+    },
+    {
+      "path": "/assets/ui/daily/3.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/3.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/daily/30.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/30.png",
+      "status": 200,
+      "bytes": 17485,
+      "sha256": "ec6120dfc1e846e04f1cd2c34ce105fd2e3719efeffed6be5f729d972b45668b"
+    },
+    {
+      "path": "/assets/ui/daily/31.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/31.png",
+      "status": 200,
+      "bytes": 13695,
+      "sha256": "2c96224a5b3345387422ddfeb072760b15030f9f05db577b4f8bae61d4fc77d7"
+    },
+    {
+      "path": "/assets/ui/daily/32.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/32.png",
+      "status": 200,
+      "bytes": 17642,
+      "sha256": "f47571b9818ee7a379a8c25a87a0bae935e370fc80ef5ec542fab64e45135c7e"
+    },
+    {
+      "path": "/assets/ui/daily/33.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/33.png",
+      "status": 200,
+      "bytes": 14775,
+      "sha256": "9e10f18e2b948000aadef66b2913a955368e3d95e01d7cd9f0f120a96b7ad862"
+    },
+    {
+      "path": "/assets/ui/daily/34.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/34.png",
+      "status": 200,
+      "bytes": 6005,
+      "sha256": "859b8321dbabd8928c11586309551ea26241194873816c7a843e36436b28e225"
+    },
+    {
+      "path": "/assets/ui/daily/35.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/35.png",
+      "status": 200,
+      "bytes": 10320,
+      "sha256": "a9f36bbe365e92e080f36b66551101ce0a8e91fd3b00fa8bb864b338cfc59778"
+    },
+    {
+      "path": "/assets/ui/daily/37.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/37.png",
+      "status": 200,
+      "bytes": 17057,
+      "sha256": "cb08be007601f473505ee7eb2403f2d86c8aa7d733ce0e0ba8c34080de297ef2"
+    },
+    {
+      "path": "/assets/ui/daily/38.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/38.png",
+      "status": 200,
+      "bytes": 7618,
+      "sha256": "7f0878333106105aefa1b6aac1a6000afec90320fcb55b9113b8c17609323118"
+    },
+    {
+      "path": "/assets/ui/daily/39.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/39.png",
+      "status": 200,
+      "bytes": 4933,
+      "sha256": "5bdd563bb7570b625f826abccfd103d4bed1933ee3067440dac18837d710d925"
+    },
+    {
+      "path": "/assets/ui/daily/4.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/4.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/40.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/40.png",
+      "status": 200,
+      "bytes": 4426,
+      "sha256": "84d7392ffc1e53f4945c8333c23c1b151be41dceef9c8d2d00c4140b5b99481c"
+    },
+    {
+      "path": "/assets/ui/daily/41.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/41.png",
+      "status": 200,
+      "bytes": 7708,
+      "sha256": "95393b77aced549f4a265949187bd5344b815ebce639f752c8db9cd3b4f2e2a9"
+    },
+    {
+      "path": "/assets/ui/daily/42.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/42.png",
+      "status": 200,
+      "bytes": 6229,
+      "sha256": "a173102067a8dcd873f7d53f6cfb2904ede9393287741f197f90de3150c2b402"
+    },
+    {
+      "path": "/assets/ui/daily/43.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/43.png",
+      "status": 200,
+      "bytes": 5716,
+      "sha256": "c8b512e3e50847c6e7311a022dc6043420aab577e6918c858915691da19cd533"
+    },
+    {
+      "path": "/assets/ui/daily/44.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/44.png",
+      "status": 200,
+      "bytes": 8038,
+      "sha256": "51c00f5ca79120cd1c26f49b770d14af423240e950bbe23ce980e6b5247aaf32"
+    },
+    {
+      "path": "/assets/ui/daily/45.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/45.png",
+      "status": 200,
+      "bytes": 6938,
+      "sha256": "8de9df73df6e05ccf178db05323192064bcd3a723f620255a752dc06d32efbed"
+    },
+    {
+      "path": "/assets/ui/daily/46.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/46.png",
+      "status": 200,
+      "bytes": 4384,
+      "sha256": "e7864f9e183d3823243037fb906d73e12cb850e2770cda0a1f34cf0b4dca7a71"
+    },
+    {
+      "path": "/assets/ui/daily/47.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/47.png",
+      "status": 200,
+      "bytes": 8721,
+      "sha256": "f554904a20ffd12229d580f64927109191145ad3df2f751c4d1b900bdeefe17d"
+    },
+    {
+      "path": "/assets/ui/daily/48.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/48.png",
+      "status": 200,
+      "bytes": 18234,
+      "sha256": "c82fb477705416314eed5d6f83b0ad2520a3d85329f661d377c79b80aa16dc49"
+    },
+    {
+      "path": "/assets/ui/daily/49.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/49.png",
+      "status": 200,
+      "bytes": 5108,
+      "sha256": "e15c72977c91f2233fc8f7f266f6370d05c4f15343376b17461b559ae31460a2"
+    },
+    {
+      "path": "/assets/ui/daily/5.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/5.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/daily/50.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/50.png",
+      "status": 200,
+      "bytes": 7961,
+      "sha256": "7d857964a79583a60a2061f09afcdcde44b8e60c25c0b15a485ebce503833d9a"
+    },
+    {
+      "path": "/assets/ui/daily/51.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/51.png",
+      "status": 200,
+      "bytes": 7131,
+      "sha256": "085807dcf73ca7ff221d38e449e282a6ff2bea07f14fc2f2584975592e36e94d"
+    },
+    {
+      "path": "/assets/ui/daily/52.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/52.png",
+      "status": 200,
+      "bytes": 6031,
+      "sha256": "05fbad6f38f8c6009384c00fce0f7f413c1d45245aaf1b9942d31ef635ffc72c"
+    },
+    {
+      "path": "/assets/ui/daily/53.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/53.png",
+      "status": 200,
+      "bytes": 8329,
+      "sha256": "b15dca36109710c36956273bb8557703eb083cb253c5537ad16d69be2a4c49eb"
+    },
+    {
+      "path": "/assets/ui/daily/54.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/54.png",
+      "status": 200,
+      "bytes": 12275,
+      "sha256": "beb3237d9db6571d0a37095752af82eeb9322ace2ba28533f581ac9609b9ecb5"
+    },
+    {
+      "path": "/assets/ui/daily/55.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/55.png",
+      "status": 200,
+      "bytes": 19380,
+      "sha256": "917fd06080c3ad14a016cdc9ab8b2a642ecd873fe4e7902cfe88b528598d7bc5"
+    },
+    {
+      "path": "/assets/ui/daily/56.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/56.png",
+      "status": 200,
+      "bytes": 5728,
+      "sha256": "114119e4ebbad18bf73317cd7f64b186ffec9de2f4697368dcace3c8f753fa8c"
+    },
+    {
+      "path": "/assets/ui/daily/57.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/57.png",
+      "status": 200,
+      "bytes": 8333,
+      "sha256": "98d1f828412d5e5bf251f7f0b2e52588258df0a91b3814ede010565508ab7acd"
+    },
+    {
+      "path": "/assets/ui/daily/58.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/58.png",
+      "status": 200,
+      "bytes": 4302,
+      "sha256": "6eea37bae4996a4a40a4f98137989094e432bf6444f92badc1932b593882b7b8"
+    },
+    {
+      "path": "/assets/ui/daily/59.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/59.png",
+      "status": 200,
+      "bytes": 5932,
+      "sha256": "f9d449158685cfc86275ec9059e7b44bf55923b06799129eece85a6a099692ff"
+    },
+    {
+      "path": "/assets/ui/daily/6.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/6.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/60.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/60.png",
+      "status": 200,
+      "bytes": 6045,
+      "sha256": "0c5a52da4da49fbeb911e9f609b8a59be5399403a4331c89dc3ed1ec6fc36b96"
+    },
+    {
+      "path": "/assets/ui/daily/61.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/61.png",
+      "status": 200,
+      "bytes": 6499,
+      "sha256": "a7e359151f58dbe2d9581e64a147cea4a0c528bd51ba94ab42fd7caeafa263b4"
+    },
+    {
+      "path": "/assets/ui/daily/62.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/62.png",
+      "status": 200,
+      "bytes": 6485,
+      "sha256": "2c7ab0728ac031a253d48ed6c88fc57b8417d0eae256ca3be5afa12f3fc5f0c1"
+    },
+    {
+      "path": "/assets/ui/daily/63.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/63.png",
+      "status": 200,
+      "bytes": 6150,
+      "sha256": "0940f1aa243d20a5ada6205a3b2cde5e7b15cfad4fdccf32fd6732c1aa369db1"
+    },
+    {
+      "path": "/assets/ui/daily/64.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/64.png",
+      "status": 200,
+      "bytes": 6449,
+      "sha256": "84f479c270a069c5deb94d1b48bd5529bf168af05c4e9ea8bafc21a2a3ba8334"
+    },
+    {
+      "path": "/assets/ui/daily/65.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/65.png",
+      "status": 200,
+      "bytes": 4550,
+      "sha256": "53dd4cb2daf24b8af2aa718f4a8a85d8303f170118c4e462b8ade86b907b8143"
+    },
+    {
+      "path": "/assets/ui/daily/66.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/66.png",
+      "status": 200,
+      "bytes": 4395,
+      "sha256": "0d554a470eea6176b9ce7c72dd6c22cac566d5296fb0dbe9c4eedf4c50aeff6b"
+    },
+    {
+      "path": "/assets/ui/daily/67.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/67.png",
+      "status": 200,
+      "bytes": 4742,
+      "sha256": "e3bde851a541886f4b802ee0c1571cf5d2694b56a2b0ff8d32f1242ec9aced0c"
+    },
+    {
+      "path": "/assets/ui/daily/68.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/68.png",
+      "status": 200,
+      "bytes": 24924,
+      "sha256": "d8b4b1aa9034c192d3e48b9ed754dff39d703a320d2ddddce911008507e64287"
+    },
+    {
+      "path": "/assets/ui/daily/69.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/69.png",
+      "status": 200,
+      "bytes": 24953,
+      "sha256": "40336a4c597250e5da966ef7556b475e82aeba49047cf349410e4705afbc2911"
+    },
+    {
+      "path": "/assets/ui/daily/7.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/7.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/daily/70.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/70.png",
+      "status": 200,
+      "bytes": 4532,
+      "sha256": "1de70160baf351cc52685258c9fc8491b2b494ed6ca6fe154852504634657b12"
+    },
+    {
+      "path": "/assets/ui/daily/71.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/71.png",
+      "status": 200,
+      "bytes": 16918,
+      "sha256": "095cd6d2122d9b5007fb7653b3581168c6b4bcfe80c80ecb05474ebcbeffff6f"
+    },
+    {
+      "path": "/assets/ui/daily/72.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/72.png",
+      "status": 200,
+      "bytes": 6332,
+      "sha256": "0ec7b466f3c295074c0f6aedde9cd4f22e3ccdebdceeaf7a7cdbfae5fb43df96"
+    },
+    {
+      "path": "/assets/ui/daily/73.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/73.png",
+      "status": 200,
+      "bytes": 5513,
+      "sha256": "2fa098eabe4b020d072a1b0d5a17ccc0798505144c24ee7a176c66fd4b8d4252"
+    },
+    {
+      "path": "/assets/ui/daily/74.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/74.png",
+      "status": 200,
+      "bytes": 6812,
+      "sha256": "90fbc2c011b1b96f389c099e23561bd3cbc4a78d724f32cf72b9f18804245c4b"
+    },
+    {
+      "path": "/assets/ui/daily/75.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/75.png",
+      "status": 200,
+      "bytes": 11008,
+      "sha256": "bec8d2533262e97aa1e3fa23b8dac5540359960e75c96da95022b02b3ef961dc"
+    },
+    {
+      "path": "/assets/ui/daily/76.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/76.png",
+      "status": 200,
+      "bytes": 14273,
+      "sha256": "9f96e5125deac66d35bcb8e7d83c5a442afa308039180e9ab2f8ec18c80feb39"
+    },
+    {
+      "path": "/assets/ui/daily/8.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/8.png",
+      "status": 200,
+      "bytes": 10769,
+      "sha256": "d1a7b5d466779f7dee05b2f83bbe362c0fc97c0164b217396665e42573d133bc"
+    },
+    {
+      "path": "/assets/ui/daily/9.png",
+      "url": "https://webgame.volam2us.com/assets/ui/daily/9.png",
+      "status": 200,
+      "bytes": 2827,
+      "sha256": "7a2e3242213baa18462deb6a1b5ed296717855612afb5e5d0612b6a39586aaf8"
+    },
+    {
+      "path": "/assets/ui/dlg-big.png",
+      "url": "https://webgame.volam2us.com/assets/ui/dlg-big.png",
+      "status": 200,
+      "bytes": 7697,
+      "sha256": "0854d243d87ce007660a70dc85175497c8a03455dfd4a325b7dd90d66b84ec52"
+    },
+    {
+      "path": "/assets/ui/dlg-say.png",
+      "url": "https://webgame.volam2us.com/assets/ui/dlg-say.png",
+      "status": 200,
+      "bytes": 7517,
+      "sha256": "e52abcd872ad3f00ce769dc460345c96ec145103186212c449c9843c8848fc95"
+    },
+    {
+      "path": "/assets/ui/dlg-xl.png",
+      "url": "https://webgame.volam2us.com/assets/ui/dlg-xl.png",
+      "status": 200,
+      "bytes": 7785,
+      "sha256": "2c90016f8ef8e472aabc1c3bc7161de280c435e8e97e023f93f6732e11d75346"
+    },
+    {
+      "path": "/assets/ui/frame-target0.png",
+      "url": "https://webgame.volam2us.com/assets/ui/frame-target0.png",
+      "status": 200,
+      "bytes": 5308,
+      "sha256": "6faa98c96fef2328f864a26ce98cf203345d894387339ebd254111df01dffff0"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/bag/button-frame.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/bag/button-frame.webp",
+      "status": 200,
+      "bytes": 982,
+      "sha256": "442ce1baa6996507a3302d10701eb0fe1761aa8d9e6428a91cd82790bc26e9f5"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/bag/button-frame@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/bag/button-frame@2x.webp",
+      "status": 200,
+      "bytes": 2862,
+      "sha256": "4f8297ca9b088955132442b5c20fb2fdfdbe2e8197fe50b36f3d5ccd9aaea6c1"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/auto-v4.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/auto-v4.webp",
+      "status": 200,
+      "bytes": 48170,
+      "sha256": "dd7cae9062ba14972656c6c799000eee51eda704249f103a2e8d51b6249d897a"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/buff-v3.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/buff-v3.webp",
+      "status": 200,
+      "bytes": 54920,
+      "sha256": "cd33143b468ac75551569e3d8593a3354acce05821c31b5939c18377e65b5dac"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/chat.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/chat.webp",
+      "status": 200,
+      "bytes": 27912,
+      "sha256": "c030ce2b6b0f95c492f28ae01000af812b2d7049a88c32635f403305e4692efc"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/chest-lock-v2-closed.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/chest-lock-v2-closed.webp",
+      "status": 200,
+      "bytes": 55268,
+      "sha256": "37e905e38c2228df33cfebfb210a406be07117c4750978f0ec3bfab987040d4d"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/chest-lock-v2-closed@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/chest-lock-v2-closed@2x.webp",
+      "status": 200,
+      "bytes": 187386,
+      "sha256": "cef8b7d3088d3c25d0d86c9d66f900204becfbd5b96e00478c1ca8e5c9aa7cc5"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/chest-lock-v2-open.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/chest-lock-v2-open.webp",
+      "status": 200,
+      "bytes": 56554,
+      "sha256": "ae32e3c505afb258ce707e988a7aa2cbba7ce11a6c64401081398fcc8da9ff37"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/chest-lock-v2-open@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/chest-lock-v2-open@2x.webp",
+      "status": 200,
+      "bytes": 193546,
+      "sha256": "df907417b4c987298e1d3032d10eaeac702428e6fed3e9399727d2403c8d9950"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/gear-swap.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/gear-swap.webp",
+      "status": 200,
+      "bytes": 13166,
+      "sha256": "42a03539fa0d5845bd58559a1a6687bacb5366ff01e6d573aaeb214444ba5768"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/hanhtrang.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/hanhtrang.webp",
+      "status": 200,
+      "bytes": 30624,
+      "sha256": "f4da87700c6b232e8bbde920b52ac9ab23f6193b30d1ec6e46c0263f1304558e"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/menu-grid.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/menu-grid.webp",
+      "status": 200,
+      "bytes": 31150,
+      "sha256": "f6f79d7df7fd4dad891c4782ee40c7cd0646de37d9dc1a6f340b0b6c60ab5a09"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/ngucac.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/ngucac.webp",
+      "status": 200,
+      "bytes": 42632,
+      "sha256": "04dded071beb184246a867ff9b2b34e07acb809bfd785e81e96b0745584c9d24"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/uudai.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/btn/uudai.webp",
+      "status": 200,
+      "bytes": 31864,
+      "sha256": "de12b3972e76eea8a3a87784f7a5603c5289bc7bddae70d694fa86ba9efe19ed"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/daily-guide-0.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/daily-guide-0.webp",
+      "status": 200,
+      "bytes": 1258,
+      "sha256": "1814101d90ac5a5c8539f76196771a9dee8a3fed4142230b3f0ff780f80fcf7d"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/daily-guide-0@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/daily-guide-0@2x.webp",
+      "status": 200,
+      "bytes": 3970,
+      "sha256": "05f038ef7fb94174786095f0915cdb452769f54f4115ba48365e8ef67fda35e9"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/daily-guide-1.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/daily-guide-1.webp",
+      "status": 200,
+      "bytes": 1118,
+      "sha256": "04a64ba0f0de2da5b65fc47a4d15c507e47330a771210bea340c418be5bb3ce2"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/daily-guide-1@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/daily-guide-1@2x.webp",
+      "status": 200,
+      "bytes": 3408,
+      "sha256": "390efe5d65635da3886b0b84a43025ef34efd41ae278c33595ed5cd8260b251b"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/daily-guide-2.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/daily-guide-2.webp",
+      "status": 200,
+      "bytes": 1182,
+      "sha256": "d8de618eaf5efa187efe4c5ae3f87b121e1be6135931a39c1418804ab0b9144f"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/daily-guide-2@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/daily-guide-2@2x.webp",
+      "status": 200,
+      "bytes": 3584,
+      "sha256": "8f662ceb98ebe3f73e539c03fc37eb1f74012657dafd3170ec38bf42c38d2a2e"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/daily-guide-bare-0.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/daily-guide-bare-0.webp",
+      "status": 200,
+      "bytes": 2004,
+      "sha256": "004d3f30e3b587f21e46b3288799a17d8b7d26ed97621d50f878a162e22e7b77"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/daily-guide-bare-0@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/daily-guide-bare-0@2x.webp",
+      "status": 200,
+      "bytes": 6228,
+      "sha256": "7773b09255033f2984336e2c082b9d91c11d71abd23f9e42c5ef0d578ee76e53"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/daily-guide-bare-0@3x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/daily-guide-bare-0@3x.webp",
+      "status": 200,
+      "bytes": 11172,
+      "sha256": "d677207da7674750cbbc71aa361d2469361952b38d0bf103b0c6c7b5e0011592"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/interact/bar.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/interact/bar.webp",
+      "status": 200,
+      "bytes": 6194,
+      "sha256": "aadf1bd7927786fa4409bc5d1622374601d889a6a9d45c2232f8c9beec964c06"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/invite/icon-0.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/invite/icon-0.webp",
+      "status": 200,
+      "bytes": 2900,
+      "sha256": "e09ec7008b19f900d0c5ec7b39802f7ec3fc16d39bb4a3b900dfd04eb2ddf46f"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/invite/icon-1.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/invite/icon-1.webp",
+      "status": 200,
+      "bytes": 2536,
+      "sha256": "166c4fca5e9930fcc128e69f7f51a2e74b11545b2045b8ee5fc113d0a3033fbc"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/invite/icon-2.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/invite/icon-2.webp",
+      "status": 200,
+      "bytes": 2676,
+      "sha256": "ad101c3857b9ae1e171b140c8ef497974f8c59f0cf27723f16c31d75904e03b9"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/invite/icon-3.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/invite/icon-3.webp",
+      "status": 200,
+      "bytes": 2900,
+      "sha256": "e09ec7008b19f900d0c5ec7b39802f7ec3fc16d39bb4a3b900dfd04eb2ddf46f"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/character-0@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/character-0@2x.webp",
+      "status": 200,
+      "bytes": 3122,
+      "sha256": "aec839322d3d1efff2cfa737ddf279b97244bc332c4becd48128cb4500faa7c8"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/character-actions-0.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/character-actions-0.webp",
+      "status": 200,
+      "bytes": 494,
+      "sha256": "3a2bb08c1ad72ce6ad061603b6fcea625fa3a1ac6a0b1a4a673512a356da3f17"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/character-actions-0@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/character-actions-0@2x.webp",
+      "status": 200,
+      "bytes": 1556,
+      "sha256": "00a3960f332758abb8597765c2761f397e49ed40f9231b22c702b4f4ec47f549"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/character-actions-1.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/character-actions-1.webp",
+      "status": 200,
+      "bytes": 454,
+      "sha256": "15e9788f7b999c3e5a424dda5f241f113d781c8b30e81008a8c98c9c40033f69"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/character-actions-1@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/character-actions-1@2x.webp",
+      "status": 200,
+      "bytes": 1366,
+      "sha256": "7eb271d3258021d7b4ee9e84f468b2eda8720bde6d7392dcaacb0758cdb2f9d8"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/gm-0@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/gm-0@2x.webp",
+      "status": 200,
+      "bytes": 2402,
+      "sha256": "d869ad24d40e3b62a977e93d5e699fa7694dd77a321dce9341ebfeb1701de112"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/guild-0@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/guild-0@2x.webp",
+      "status": 200,
+      "bytes": 2796,
+      "sha256": "8552580292f4267343d20efea35366e1a96fb7d80b08fe237b00459b88c61927"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/network-speed-0.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/network-speed-0.webp",
+      "status": 200,
+      "bytes": 756,
+      "sha256": "25032df0045935aeb90cd596ed57188b72583a3b3cc1e83ba62df78fa8b39030"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/network-speed-0@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/network-speed-0@2x.webp",
+      "status": 200,
+      "bytes": 2070,
+      "sha256": "a1d135f3b7499efa6b0b7467dc4a6806fc390f46b2a0c031c8f00fdfe0267694"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/network-speed-1.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/network-speed-1.webp",
+      "status": 200,
+      "bytes": 668,
+      "sha256": "cfca572616ff2919483a6533f30b03369a1cd1dc8208beb0a251d01e05a759f5"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/network-speed-1@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/network-speed-1@2x.webp",
+      "status": 200,
+      "bytes": 2630,
+      "sha256": "c420efcb05feb6887f64a0923f5bc331ce26fd295f6d277e56242fc4fdb62654"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/network-speed-2.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/network-speed-2.webp",
+      "status": 200,
+      "bytes": 658,
+      "sha256": "a48b4441be39fbb5a0a62cce89a5b7cc76a57473926a85578a1b183b3c4191c1"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/network-speed-2@2x.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/main-bar/network-speed-2@2x.webp",
+      "status": 200,
+      "bytes": 2780,
+      "sha256": "f6538e23adf3a1b9e8e4ae8c1bdd3121c095506dd41148bc1a8909a398b39aba"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/quest/newbie.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/quest/newbie.webp",
+      "status": 200,
+      "bytes": 6528,
+      "sha256": "81cf49979b48f3241258ba48b449da8dacce4faafb6e99d3ba9f398c6233adec"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/quest/recommend.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/quest/recommend.webp",
+      "status": 200,
+      "bytes": 5720,
+      "sha256": "e9b2df912eefbce03f228708f5833012fcdb12350e57b5acafc8850769bb68cf"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/quest/track.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/hud-redraw/quest/track.webp",
+      "status": 200,
+      "bytes": 6032,
+      "sha256": "f2be1c7dbe713dbbbbaff3619b6f2036c74f5a6867026ed92668db60586109b1"
+    },
+    {
+      "path": "/assets/ui/loading-bg.jpg",
+      "url": "https://webgame.volam2us.com/assets/ui/loading-bg.jpg",
+      "status": 200,
+      "bytes": 219236,
+      "sha256": "109a98f7c9678b6f77b741903a49b5daef2ff0613e13333a8423e56116508f81"
+    },
+    {
+      "path": "/assets/ui/mobile-v2/pickup.png",
+      "url": "https://webgame.volam2us.com/assets/ui/mobile-v2/pickup.png",
+      "status": 200,
+      "bytes": 37853,
+      "sha256": "fe19681e22db23d505bfe8c2d95cce1c0187e72a97f729a1b2b49b11cd382e9c"
+    },
+    {
+      "path": "/assets/ui/mobile-v2/skill-ring.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/mobile-v2/skill-ring.webp",
+      "status": 200,
+      "bytes": 8260,
+      "sha256": "031aa5b83604c4205fc434bc538df7f30acd2fc4ae3d4e6bb939d6699e8e3f84"
+    },
+    {
+      "path": "/assets/ui/mobile-v2/target-lock.png",
+      "url": "https://webgame.volam2us.com/assets/ui/mobile-v2/target-lock.png",
+      "status": 200,
+      "bytes": 45702,
+      "sha256": "00338af295590229f825af029517490544d95538706fbf3617fdb921fc9ca58a"
+    },
+    {
+      "path": "/assets/ui/orig/coin-copper.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/coin-copper.png",
+      "status": 200,
+      "bytes": 543,
+      "sha256": "bfb94255d00b8f5af3edca1922641ccd4fe9a9bd5b9dfdf0041241aa4c7eb15d"
+    },
+    {
+      "path": "/assets/ui/orig/coin-gold.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/coin-gold.png",
+      "status": 200,
+      "bytes": 608,
+      "sha256": "ac05113c7bb96853f5e81406a68c8503fc4b9e53aa0ff02bdf0c69efef2ae50e"
+    },
+    {
+      "path": "/assets/ui/orig/coin-silver.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/coin-silver.png",
+      "status": 200,
+      "bytes": 476,
+      "sha256": "eed94e86e7dd53ceaa69627f3f826e4b5fcf72ee1bd05b9103b14b053e840ec2"
+    },
+    {
+      "path": "/assets/ui/orig/daily-guide-0.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/daily-guide-0.png",
+      "status": 200,
+      "bytes": 891,
+      "sha256": "4c7cf8447e699f138fa077145d272d5bfcd440e7bfd89a40d5a914cce26bee90"
+    },
+    {
+      "path": "/assets/ui/orig/itemtip/back.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/itemtip/back.png",
+      "status": 200,
+      "bytes": 1704,
+      "sha256": "119160a3768e3e415a50883b6be431986f6be0860798b57a364eaced234e27d9"
+    },
+    {
+      "path": "/assets/ui/orig/itemtip/frame.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/itemtip/frame.png",
+      "status": 200,
+      "bytes": 163,
+      "sha256": "616e7a884b392b459141a957fdfcb71fbf8b483556b34443c3663c432ecea1d4"
+    },
+    {
+      "path": "/assets/ui/orig/mm-panel-0.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/mm-panel-0.png",
+      "status": 200,
+      "bytes": 5322,
+      "sha256": "6e42ba6b3ff8e4a0ca41b206c7823a7e6638f42fae1bad512323a8c94328575b"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/0.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/0.png",
+      "status": 200,
+      "bytes": 348,
+      "sha256": "b154d66442761c2799eb2593b293d2be058a6f83d521e21e9e3456983fdc4d6e"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/1.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/1.png",
+      "status": 200,
+      "bytes": 623,
+      "sha256": "04160f4404d276a9d9ca4729b96685667b15fa956ea8266a9270a1fc5a83fa55"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/10.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/10.png",
+      "status": 200,
+      "bytes": 141674,
+      "sha256": "1ae60cbc0e211397bd06e27f1924b8ede3bddd365a9d0c69dac1bc673dd85325"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/11.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/11.png",
+      "status": 200,
+      "bytes": 21754,
+      "sha256": "18493f0fdfeb8b094ff8be315c9c8133dcbd9708e727efd4d20860857ad3f7bf"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/12.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/12.png",
+      "status": 200,
+      "bytes": 24115,
+      "sha256": "902a803df37996dd45588833e3aca138f2639c5d027847dfa59449bfb1014f9f"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/13.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/13.png",
+      "status": 200,
+      "bytes": 25080,
+      "sha256": "595a63c49a62db631e109d74072b91d9a112535af2012d9dd3d5cbe294e5efd3"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/14.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/14.png",
+      "status": 200,
+      "bytes": 79340,
+      "sha256": "6475c39fe4d73fa72a89606a28b31d42ecab205f179fce96eb12891a201ca0fe"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/15.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/15.png",
+      "status": 200,
+      "bytes": 63942,
+      "sha256": "876dbb40598bafeeac076fc0435da810f63c8e84f0d58d87a259cbae157fc56a"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/16.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/16.png",
+      "status": 200,
+      "bytes": 61454,
+      "sha256": "96c9d9595211da9959650e4467ab6b7ed12f58dfb88aa93810aef85f6e41b8f8"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/17.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/17.png",
+      "status": 200,
+      "bytes": 48575,
+      "sha256": "cb4d46a3389786e72eefb2b34190268c212b32d2f3d2c63f047d5d42ef09f43c"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/18.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/18.png",
+      "status": 200,
+      "bytes": 200751,
+      "sha256": "9ee997adc5c8bc09e1d7ed1d0082d52d07d732286e34eca4720eecee5a088bd7"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/19.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/19.png",
+      "status": 200,
+      "bytes": 232278,
+      "sha256": "d9ea321044e2d787a3b8e05a655147fb2b20c7408918e22d900c79f7adeb2330"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/2.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/2.png",
+      "status": 200,
+      "bytes": 628,
+      "sha256": "89b1b456a2899f132d72dc4e579cc1f547e2b7c2a8079477d9ca664ecf8ad9ab"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/20.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/20.png",
+      "status": 200,
+      "bytes": 24193,
+      "sha256": "0b21fbb8c5c4a731e9af8aa4616cca7071702d7d4b45606d4a815297328ebdcf"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/21.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/21.png",
+      "status": 200,
+      "bytes": 66695,
+      "sha256": "fd9856889b9cc2cce77e86b60d73ea5e731114c84fb85a10608ddd3744d98fc7"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/22.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/22.png",
+      "status": 200,
+      "bytes": 64438,
+      "sha256": "4677ce3526072f83a10905e49d797a8e39894485a0ee7aed33430aefc88b46f5"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/23.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/23.png",
+      "status": 200,
+      "bytes": 90486,
+      "sha256": "892f9d5a6a6e033a25e03b44e5c2ec6da0eb6739b0ba791cf8a1c79fb68fcd17"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/24.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/24.png",
+      "status": 200,
+      "bytes": 108194,
+      "sha256": "65fbf3dfdae9adc82722f2ec77def06ad1066443f1bb15b5cb3a44f417ffe116"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/25.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/25.png",
+      "status": 200,
+      "bytes": 143315,
+      "sha256": "8010a4463b054e47ab0cdb10875dff90780743dc88de1ef4d28b604284ec1c29"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/26.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/26.png",
+      "status": 200,
+      "bytes": 155229,
+      "sha256": "e984d09e2a27c2248f4aebbac8d8a41a99ae82dd07d7c3f478f24a78bec032b3"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/27.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/27.png",
+      "status": 200,
+      "bytes": 195889,
+      "sha256": "064c62d0ceb5f3a6de63965e9313bcda169784c512a64f83b3e0f2fde3ceb750"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/28.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/28.png",
+      "status": 200,
+      "bytes": 195490,
+      "sha256": "095d18a1c74bb726d0e829687ebd47f0679edf5046468a137f1caffd815111a2"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/29.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/29.png",
+      "status": 200,
+      "bytes": 190555,
+      "sha256": "84341be8a18f29429e70379b95c0fda4c14fecfda2d368291616dcfe165a905e"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/3.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/3.png",
+      "status": 200,
+      "bytes": 626,
+      "sha256": "386b134a600eb0c37310e3b9464910375475d7339af090973ea1aee8f2e48bae"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/30.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/30.png",
+      "status": 200,
+      "bytes": 193249,
+      "sha256": "b1c48021acf3614b04934916bcae3e342cd2d187577dadc3e0aceaabd58455f2"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/4.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/4.png",
+      "status": 200,
+      "bytes": 628,
+      "sha256": "778a623c281dd40bb898a9a6037d14fa332a9d29f855a6c61e7ce1bfc88180fe"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/5.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/5.png",
+      "status": 200,
+      "bytes": 75493,
+      "sha256": "7ed691284a505b722ac5ae1a27e41633e7066add954012a053edf86b615a927f"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/6.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/6.png",
+      "status": 200,
+      "bytes": 86306,
+      "sha256": "79319a7863bdc57ea05a174d7426b5784e3356458b6624a1da7c663b321b5487"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/7.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/7.png",
+      "status": 200,
+      "bytes": 128787,
+      "sha256": "f52bfde02d5d22491dbddc0bdaefb6870ee2fd7d2f14e50c945d66a4905c2ae1"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/8.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/8.png",
+      "status": 200,
+      "bytes": 122440,
+      "sha256": "419f1a17eac3b9768b8a2340214b80970295ca172516bacfb88e915688fd49aa"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/9.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/9.png",
+      "status": 200,
+      "bytes": 204713,
+      "sha256": "170d24c71898a0ab6ab84ae0d1ddeea85e17b1dc12bfc32f52c152f0d63b1106"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/index.json",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/index.json",
+      "status": 200,
+      "bytes": 2420,
+      "sha256": "495d0a300e39d05bf0ac7ecc43bb4adb3a891cd1ee180198c482206fe76a38a4"
+    },
+    {
+      "path": "/assets/ui/orig/nametag/tong.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/nametag/tong.png",
+      "status": 200,
+      "bytes": 281,
+      "sha256": "73d5b51b7601340461220834eef7a965b4e62c0bcb85659d696d455ee63d9b77"
+    },
+    {
+      "path": "/assets/ui/orig/overweight.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/overweight.png",
+      "status": 200,
+      "bytes": 1855,
+      "sha256": "f1ca83c465b0f41cc74c28338d995ca3fcf7a4dce626d848540029c0e9c6d0bf"
+    },
+    {
+      "path": "/assets/ui/orig/progress-0.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/progress-0.png",
+      "status": 200,
+      "bytes": 460,
+      "sha256": "4879b9584500a747e489861c680cbfb391d0ce1c1b6202012bf24183bc2073ad"
+    },
+    {
+      "path": "/assets/ui/orig/team/flag.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/team/flag.png",
+      "status": 200,
+      "bytes": 293,
+      "sha256": "bbd69e426abda3c9939f7431bcd9d88672af2b075e751c0cd5c8386d959a548e"
+    },
+    {
+      "path": "/assets/ui/orig/team/row.png",
+      "url": "https://webgame.volam2us.com/assets/ui/orig/team/row.png",
+      "status": 200,
+      "bytes": 676,
+      "sha256": "d7d21d9f4a3f368dc875969ca656ed7c893efc50b8e7b2c325dcd7d4264cca89"
+    },
+    {
+      "path": "/assets/ui/page3/hc/starmap.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/page3/hc/starmap.webp",
+      "status": 200,
+      "bytes": 9884,
+      "sha256": "8c3db09ddc750a550a4c032ae5c6197eb58f290efdc8de8e7592244bedba6bca"
+    },
+    {
+      "path": "/assets/ui/world-map.jpg",
+      "url": "https://webgame.volam2us.com/assets/ui/world-map.jpg",
+      "status": 200,
+      "bytes": 645882,
+      "sha256": "da0eb81fc8fef972d281883663a4b9ef78f1e76581386daab151e07ff997f9c4"
+    },
+    {
+      "path": "/assets/ui/world-map/world-map-hd.webp",
+      "url": "https://webgame.volam2us.com/assets/ui/world-map/world-map-hd.webp",
+      "status": 200,
+      "bytes": 705140,
+      "sha256": "16f841d611d72cd74a1dbd9e6748eb90356c9f7b41d6ac7f1802ed9117a47afb"
+    },
+    {
+      "path": "/assets/weaponfx.json",
+      "url": "https://webgame.volam2us.com/assets/weaponfx.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/client/generated/quest-journal-chains.json",
+      "url": "https://webgame.volam2us.com/client/generated/quest-journal-chains.json",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/client/generated/quest-journal.json",
+      "url": "https://webgame.volam2us.com/client/generated/quest-journal.json",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/client/jx-windows.js",
+      "url": "https://webgame.volam2us.com/client/jx-windows.js",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/client/liquid-glass.css",
+      "url": "https://webgame.volam2us.com/client/liquid-glass.css",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/client/sheet-worker.js",
+      "url": "https://webgame.volam2us.com/client/sheet-worker.js",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/client/social.css",
+      "url": "https://webgame.volam2us.com/client/social.css",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/client/social.js",
+      "url": "https://webgame.volam2us.com/client/social.js",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/client/uu-dai.js",
+      "url": "https://webgame.volam2us.com/client/uu-dai.js",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/dist/b-ODF73A75.js",
+      "url": "https://webgame.volam2us.com/dist/b-ODF73A75.js",
+      "status": 200,
+      "bytes": 310,
+      "sha256": "9ebb914320559fe8400d47ba2da7537f6acdcf980eeee2bf0521afcfe9ba6dff"
+    },
+    {
+      "path": "/dist/b-RVVZJ4ZO.js",
+      "url": "https://webgame.volam2us.com/dist/b-RVVZJ4ZO.js",
+      "status": 200,
+      "bytes": 152,
+      "sha256": "d895779944bf114ed7e770664506f46f5e98603b8451f7f6d3fb2d40c201109d"
+    },
+    {
+      "path": "/dist/c-32CGVG73.js",
+      "url": "https://webgame.volam2us.com/dist/c-32CGVG73.js",
+      "status": 200,
+      "bytes": 22050,
+      "sha256": "4058ccca39a5dee28dff225c9cc97a0d547d7e6b6b3262fba3c20901e85632e6"
+    },
+    {
+      "path": "/dist/c-36VOQWEI.js",
+      "url": "https://webgame.volam2us.com/dist/c-36VOQWEI.js",
+      "status": 200,
+      "bytes": 1725,
+      "sha256": "95d6827908cd93e14b74605d20a09b959d9116321b9adfdd0da0daaef4c46c23"
+    },
+    {
+      "path": "/dist/c-3QCT66S4.js",
+      "url": "https://webgame.volam2us.com/dist/c-3QCT66S4.js",
+      "status": 200,
+      "bytes": 40717,
+      "sha256": "6e85ddd336ef246c2088ea0e62789aa450db3e81b2ced13090b80c22bb40df53"
+    },
+    {
+      "path": "/dist/c-6OF5DI3C.js",
+      "url": "https://webgame.volam2us.com/dist/c-6OF5DI3C.js",
+      "status": 200,
+      "bytes": 2707,
+      "sha256": "ae36a532f93fe6f946f2b3152396343fdc63b23e23bdc9393b957c9a77ee4f96"
+    },
+    {
+      "path": "/dist/c-ALHBFZHC.js",
+      "url": "https://webgame.volam2us.com/dist/c-ALHBFZHC.js",
+      "status": 200,
+      "bytes": 143,
+      "sha256": "fb25def4995ade2684c57f896dc877d9eca9ad24ed5de8f9620ee8ef664c50d5"
+    },
+    {
+      "path": "/dist/c-EQ4BIASA.js",
+      "url": "https://webgame.volam2us.com/dist/c-EQ4BIASA.js",
+      "status": 200,
+      "bytes": 854455,
+      "sha256": "d570805daa0f25064f485a56d3375e85fe45ef83351fbec66fc469f45d910a15"
+    },
+    {
+      "path": "/dist/c-G6TRXGOS.js",
+      "url": "https://webgame.volam2us.com/dist/c-G6TRXGOS.js",
+      "status": 200,
+      "bytes": 74399,
+      "sha256": "8018329f35b8164dc18ce87bec96fb1714e3f79d9806d76356f7095d524145d7"
+    },
+    {
+      "path": "/dist/c-H7GKB7JN.js",
+      "url": "https://webgame.volam2us.com/dist/c-H7GKB7JN.js",
+      "status": 200,
+      "bytes": 2356335,
+      "sha256": "b78c531ef139c12329b65eacdd6325a9de6a78e1ca75e272d22fa9bf2f6b05b8"
+    },
+    {
+      "path": "/dist/c-KRBFJWXH.js",
+      "url": "https://webgame.volam2us.com/dist/c-KRBFJWXH.js",
+      "status": 200,
+      "bytes": 317,
+      "sha256": "28965eb34e6f860f4598d2976aa1a9e3c19c7d95c8d133ecf5fef3530d20659a"
+    },
+    {
+      "path": "/dist/c-OE4OPAO2.js",
+      "url": "https://webgame.volam2us.com/dist/c-OE4OPAO2.js",
+      "status": 200,
+      "bytes": 22443,
+      "sha256": "73bd4e7955341b3131f7cdda643a4b58bd72879e848bf57979c6920394012f97"
+    },
+    {
+      "path": "/dist/c-PL5B7AFL.js",
+      "url": "https://webgame.volam2us.com/dist/c-PL5B7AFL.js",
+      "status": 200,
+      "bytes": 34907,
+      "sha256": "b903ba37bb9389f3da0d7011447d88ec5d346db5166a34cbdd0bbe434d301ccc"
+    },
+    {
+      "path": "/dist/du-31d36b8c35.css",
+      "url": "https://webgame.volam2us.com/dist/du-31d36b8c35.css",
+      "status": 200,
+      "bytes": 285283,
+      "sha256": "31d36b8c35a208af0c88be1f7b9c3cca5080f4e1c5ccde568f7977d86d164030"
+    },
+    {
+      "path": "/dist/hr-6c75656297.css",
+      "url": "https://webgame.volam2us.com/dist/hr-6c75656297.css",
+      "status": 200,
+      "bytes": 119516,
+      "sha256": "6c75656297141dc299a7a2de76e2986db8e7664aa8b7c285c23ccee5d451b89c"
+    },
+    {
+      "path": "/dist/hud-0be9624a04.css",
+      "url": "https://webgame.volam2us.com/dist/hud-0be9624a04.css",
+      "status": 200,
+      "bytes": 195583,
+      "sha256": "0be9624a04fd9ddb574cc6462086e5dffedca3389582a79c77310d9708144dde"
+    },
+    {
+      "path": "/dist/lg-9ae32d7b07.css",
+      "url": "https://webgame.volam2us.com/dist/lg-9ae32d7b07.css",
+      "status": 200,
+      "bytes": 49392,
+      "sha256": "9ae32d7b077f170beb1fb6be83e0f9827e683536eceaa54a52900ce8a3636b18"
+    },
+    {
+      "path": "/dist/qj-a042d13bde.json",
+      "url": "https://webgame.volam2us.com/dist/qj-a042d13bde.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/dist/qjc-c96aaf059f.json",
+      "url": "https://webgame.volam2us.com/dist/qjc-c96aaf059f.json",
+      "status": 401,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/dist/soc-bfa8cd5fe6.css",
+      "url": "https://webgame.volam2us.com/dist/soc-bfa8cd5fe6.css",
+      "status": 200,
+      "bytes": 18161,
+      "sha256": "bfa8cd5fe65af749c209ad003643db17335da03de584ad9eae6b8b49cac19844"
+    },
+    {
+      "path": "/dist/w-37497d98a1.js",
+      "url": "https://webgame.volam2us.com/dist/w-37497d98a1.js",
+      "status": 200,
+      "bytes": 5926,
+      "sha256": "37497d98a1e0b687172351d67c84abcf4fed4f8501370985b9ffa5003ea9e910"
+    },
+    {
+      "path": "/hud-skin.css",
+      "url": "https://webgame.volam2us.com/hud-skin.css",
+      "status": 200,
+      "bytes": 17103,
+      "sha256": "9ce5c4976a30945e4539a41d89ee89be70fa5ec4c3314c46844e1f5d7485ff03"
+    },
+    {
+      "path": "/index.html",
+      "url": "https://webgame.volam2us.com/",
+      "bytes": 13451,
+      "sha256": "eeea464bc32ed16be0a668817cac7ac5741d105345740541835c5804d481468d"
+    },
+    {
+      "path": "/main.js",
+      "url": "https://webgame.volam2us.com/main.js",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/manifest.webmanifest",
+      "url": "https://webgame.volam2us.com/manifest.webmanifest",
+      "status": 200,
+      "bytes": 577,
+      "sha256": "738916d05a1b7e05f4a20d3a57cde0baf86f318d788a2c2453853dc68448c7b8"
+    },
+    {
+      "path": "/mobile-camera.css",
+      "url": "https://webgame.volam2us.com/mobile-camera.css",
+      "status": 200,
+      "bytes": 631,
+      "sha256": "dacf6261049d9a1bb56579c3b35993a3a76539eb2559e8cc1b6c97a8e665343b"
+    },
+    {
+      "path": "/mobile-camera.js",
+      "url": "https://webgame.volam2us.com/mobile-camera.js",
+      "status": 200,
+      "bytes": 2757,
+      "sha256": "1273e0d5b9b129f7bc32a868850125b0727dda09745cfbe7c5cc2d5f0b8a963b"
+    },
+    {
+      "path": "/mobile-menu.css",
+      "url": "https://webgame.volam2us.com/mobile-menu.css",
+      "status": 200,
+      "bytes": 4390,
+      "sha256": "4089a60ff3b14b576de2fdd7f6f60b6d7393de158b3b6095dffe33888a1aa438"
+    },
+    {
+      "path": "/npc-face.js",
+      "url": "https://webgame.volam2us.com/npc-face.js",
+      "status": 200,
+      "bytes": 884,
+      "sha256": "cbd4c07a4096bdf42ca0de4f134434e41c4536cd257d856a44051f6a0b59e9b9"
+    },
+    {
+      "path": "/pwa.js",
+      "url": "https://webgame.volam2us.com/pwa.js",
+      "status": 200,
+      "bytes": 411,
+      "sha256": "1a1163d618d14a530d328e4b06578cae3708111aeb5c6761c96fd42cf8e84484"
+    },
+    {
+      "path": "/server/level-cap.json",
+      "url": "https://webgame.volam2us.com/server/level-cap.json",
+      "status": 404,
+      "error": "Unavailable without an authenticated asset session, or inactive literal/fallback reference"
+    },
+    {
+      "path": "/style.css",
+      "url": "https://webgame.volam2us.com/style.css",
+      "status": 200,
+      "bytes": 75628,
+      "sha256": "6c02c5bf6eb8aaba195a1b54eac4eb6ec9ebf8e2afcfc36357ba2c11a2abfb21"
+    },
+    {
+      "path": "/sw.js",
+      "url": "https://webgame.volam2us.com/sw.js",
+      "status": 200,
+      "bytes": 6894,
+      "sha256": "4a627e6af8d5167ec0723a2d38e8d542b0a030b00dad284b88df3abcc5e7a34e"
+    }
+  ]
+}

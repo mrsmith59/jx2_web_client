@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <!-- Install zoom protection independently of the large game module graph, including during login/loading. -->
+    <script type="module" src="/src/input/index.js"></script>
+    <meta name="theme-color" content="#14110e" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Hiệp Khách Truyền Kỳ" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/ui/brand/hiep-khach-us-v4-180.png"
+    />
+    <script src="pwa.js" defer></script>
+    <title>Hiệp Khách Truyền Kỳ</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/ui/brand/hiep-khach-us-v4-32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="hud-skin.css" />
+    <link rel="stylesheet" href="mobile-camera.css" />
+    <link rel="stylesheet" href="mobile-menu.css" />
+    <script>
+      /* ?embded=zalo (or ?embed=zalo): the page sits in an iframe with a host button over its bottom-right corner -> keep the UI 60px clear of the bottom */ try {
+        var q = new URLSearchParams(location.search);
+        if (q.get("embded") === "zalo" || q.get("embed") === "zalo")
+          document.documentElement.classList.add("embed-zalo");
+      } catch (e) {}
+    </script>
+    <script>
+      /* Boot watchdog (Thinh 2026-11-12, iPhone stuck at "Đang tải dữ liệu…" with an empty bar): main.js and its ~100
+     imported files open the login in a few seconds. When one of them fails to load or parse, Safari refuses the whole
+     module graph and main.js never runs; a boot request can hang too. The page then stayed on the loader for good,
+     with the boot steps hidden. Now a failed client file, or main.js not started after 20 s, reloads the page once
+     (at most every 2 min); otherwise the steps, what went wrong and the Thử lại button show. */
+      (function () {
+        var errs = [],
+          KEY = "jx2_boot_retry",
+          $ = function (id) {
+            return document.getElementById(id);
+          };
+        var stuck = function () {
+          var l = $("loader");
+          return Boolean(l && !l.hidden);
+        };
+        var started = function () {
+          var v = document.querySelector('#boot-steps [data-step="version"]');
+          return Boolean(v && v.className !== "wait");
+        };
+        var again = function () {
+          try {
+            if (
+              Date.now() - (Number(sessionStorage.getItem(KEY)) || 0) <
+              120000
+            )
+              return false;
+            sessionStorage.setItem(KEY, String(Date.now()));
+          } catch (e) {
+            return false;
+          }
+          location.reload();
+          return true;
+        };
+        addEventListener(
+          "error",
+          function (e) {
+            var t = e.target,
+              u = t && t !== window && (t.src || t.href);
+            if (!stuck()) return;
+            errs.push(
+              u
+                ? "Không tải được " + String(u).replace(location.origin, "")
+                : (e.message || "Lỗi") +
+                    (e.filename
+                      ? " (" +
+                        e.filename.replace(location.origin, "") +
+                        ":" +
+                        e.lineno +
+                        ")"
+                      : ""),
+            );
+            if (u && /\/client\//.test(u) && !started())
+              setTimeout(function () {
+                if (stuck() && !started()) again();
+              }, 1500);
+          },
+          true,
+        );
+        addEventListener("unhandledrejection", function (e) {
+          if (stuck())
+            errs.push(String((e.reason && e.reason.message) || e.reason));
+        });
+        setTimeout(function () {
+          var f = $("boot-fail");
+          if (!stuck() || !f || !f.hidden) return;
+          if (!started() && again()) return;
+          var files = 0;
+          try {
+            files = performance
+              .getEntriesByType("resource")
+              .filter(function (r) {
+                return /\/client\/.*\.js/.test(r.name);
+              }).length;
+          } catch (e) {}
+          var steps = [].map.call(
+            document.querySelectorAll("#boot-steps li"),
+            function (li) {
+              return (
+                li.querySelector("span").textContent +
+                ": " +
+                li.querySelector("b").textContent
+              );
+            },
+          );
+          $("loader-msg").textContent = "Khởi động bị kẹt";
+          f.querySelector("p").textContent = started()
+            ? "Máy chủ trả lời chậm. Bấm Thử lại; nếu vẫn kẹt, chụp màn hình này gửi quản trị."
+            : "Không tải đủ mã trò chơi. Bấm Thử lại; nếu vẫn kẹt, chụp màn hình này gửi quản trị.";
+          $("boot-retry").onclick = function () {
+            location.reload();
+          };
+          f.hidden = false;
+          $("loader-log").textContent = errs
+            .concat(steps, ["Tệp mã đã tải: " + files, navigator.userAgent])
+            .join("\n");
+          var done = setInterval(function () {
+            if (stuck()) return;
+            clearInterval(done);
+            f.hidden = true;
+            $("loader-log").textContent = "";
+          }, 1000);
+        }, 20000);
+      })();
+    </script>
+    <script>
+      (() => {
+        let t;
+        try {
+          t = sessionStorage.getItem("jx2_tab");
+        } catch {}
+        const live = (id) => "jx2_tab_live_" + id;
+        const renew = () => {
+          t = [...crypto.getRandomValues(new Uint8Array(8))]
+            .map((b) => b.toString(16).padStart(2, "0"))
+            .join("");
+          try {
+            sessionStorage.setItem("jx2_tab", t);
+          } catch {}
+        };
+        let marked = false;
+        try {
+          marked = Boolean(t && localStorage.getItem(live(t)));
+        } catch {}
+        if (!/^[a-f0-9]{16}$/.test(t || "")) {
+          renew();
+          marked = false;
+        }
+        let bc = null;
+        try {
+          bc = new BroadcastChannel("jx2_tab");
+        } catch {}
+        const me = Math.random().toString(36).slice(2);
+        let ready = null;
+        if (marked && !bc) renew();
+        else if (marked)
+          ready = new Promise((res) => {
+            const asked = t,
+              end = () => {
+                bc.removeEventListener("message", on);
+                ready = null;
+                res();
+              };
+            const on = (e) => {
+              const d = e.data || {};
+              if (d.have === asked && d.to === me) {
+                if (t === asked) renew();
+                end();
+              }
+            };
+            bc.addEventListener("message", on);
+            bc.postMessage({ ask: asked, from: me });
+            setTimeout(end, 250);
+          });
+        if (bc)
+          bc.addEventListener("message", (e) => {
+            const d = e.data || {};
+            if (d.ask && d.ask === t && d.from !== me && !ready)
+              bc.postMessage({ have: t, to: d.from });
+          });
+        const hold = () => {
+          try {
+            localStorage.setItem(live(t), "1");
+          } catch {}
+        };
+        if (ready) ready.then(hold);
+        else hold();
+        addEventListener("pagehide", () => {
+          try {
+            localStorage.removeItem(live(t));
+          } catch {}
+        });
+        addEventListener("pageshow", (e) => {
+          if (e.persisted) hold();
+        });
+        const f = window.fetch.bind(window);
+        window.fetch = (input, init = {}) => {
+          const u = new URL(
+            input instanceof Request ? input.url : input,
+            location.href,
+          );
+          if (u.origin !== location.origin || !u.pathname.startsWith("/api/"))
+            return f(input, init);
+          const go = () => {
+            const h = new Headers(
+              init.headers ||
+                (input instanceof Request ? input.headers : undefined),
+            );
+            h.set("X-JX2-Tab", t);
+            return f(input, { ...init, headers: h });
+          };
+          return ready ? ready.then(go) : go();
+        };
+      })();
+    </script>
+    <script>
+      window.__JX2_DIST = {
+        worker: "/src/workers/sheet-worker.js",
+        socialCss: "/dist/soc-bfa8cd5fe6.css",
+        journal: "/dist/qj-a042d13bde.json",
+        chains: "/dist/qjc-c96aaf059f.json",
+      };
+    </script>
+    <link rel="stylesheet" href="/dist/hud-0be9624a04.css" />
+    <link rel="stylesheet" id="liquid-glass" href="/dist/lg-9ae32d7b07.css" />
+    <link rel="stylesheet" id="hud-responsive" href="/dist/hr-6c75656297.css" />
+    <link rel="stylesheet" id="design-ui" href="/dist/du-31d36b8c35.css" />
+    <script>
+      document.documentElement.classList.add("lg", "hudr");
+    </script>
+  </head>
+
+  <body>
+    <div id="loader">
+      <div class="ld-card">
+        <div class="ld-logo">
+          <img
+            class="game-wordmark"
+            src="/assets/ui/brand/hiep-khach-truyen-ky-small.webp"
+            width="480"
+            height="208"
+            alt="Hiệp Khách Truyền Kỳ"
+            draggable="false"
+            fetchpriority="high"
+          />
+        </div>
+        <h1>Hiệp Khách Truyền Kỳ</h1>
+        <div class="bar">
+          <div id="bar-fill"></div>
+        </div>
+        <p id="loader-msg">Đang tải dữ liệu…</p>
+        <ol id="boot-steps" aria-label="Các bước khởi động">
+          <li data-step="connect" class="active">
+            <i></i><span>Kết nối máy chủ</span><b>Đang kết nối</b>
+          </li>
+          <li data-step="version" class="wait">
+            <i></i><span>Kiểm tra phiên bản</span><b>Chờ</b>
+          </li>
+          <li data-step="assets" class="wait">
+            <i></i><span>Kiểm tra tài nguyên</span><b>Chờ</b>
+          </li>
+          <li data-step="portal" class="wait">
+            <i></i><span>Mở cổng đăng nhập</span><b>Chờ</b>
+          </li>
+        </ol>
+        <div id="boot-fail" hidden role="alert">
+          <p></p>
+          <div><button type="button" id="boot-retry">Thử lại</button></div>
+        </div>
+        <form id="entry" autocomplete="on" novalidate hidden>
+          <label for="ent-user">Tên đăng nhập</label>
+          <input
+            id="ent-user"
+            name="username"
+            autocomplete="username"
+            autocapitalize="none"
+            spellcheck="false"
+            maxlength="24"
+            placeholder="vd: tlq123"
+          />
+          <label for="ent-name">Tên nhân vật</label>
+          <input
+            id="ent-name"
+            name="character"
+            autocomplete="off"
+            spellcheck="false"
+            maxlength="16"
+            placeholder="vd: Lãng Tử Vô Danh"
+          />
+          <p id="ent-note" class="ent-note"></p>
+          <p id="ent-err" class="ent-err" role="alert"></p>
+          <button id="ent-go" type="submit">Vào</button>
+          <small class="ent-fine"
+            >Nhân vật được lưu trên server. Trình duyệt này giữ phiên truy
+            cập.</small
+          >
+        </form>
+        <pre id="loader-log"></pre>
+      </div>
+    </div>
+    <div id="app" hidden>
+      <header>
+        <div class="brand">Hiệp Khách Truyền Kỳ</div>
+        <div id="hud"></div>
+        <nav>
+          <span id="audio-ctl"
+            ><button id="a-mus" title="Nhạc nền (bật/tắt)">Nhạc nền</button
+            ><input
+              id="a-mv"
+              type="range"
+              min="0"
+              max="1"
+              step="0.05"
+              title="Âm lượng nhạc" /><button
+              id="a-sfx"
+              title="Âm thanh (bật/tắt)"
+            >
+              Hiệu ứng</button
+            ><input
+              id="a-sv"
+              type="range"
+              min="0"
+              max="1"
+              step="0.05"
+              title="Âm lượng hiệu ứng"
+          /></span>
+          <select
+            id="user-select"
+            title="Nhân vật / tài khoản (mỗi ID một bản lưu riêng)"
+          ></select>
+          <button data-win="inv">Hành trang · Ngoại trang</button>
+          <button data-win="quest">Nhiệm vụ</button>
+          <button data-win="equip">Nhân vật · Thuộc tính</button>
+          <button data-win="gm" hidden style="display: none !important">
+            GM
+          </button>
+          <button id="btn-switch-char" title="Sảnh chọn nhân vật">
+            Đổi nhân vật
+          </button>
+          <button id="btn-logout" title="Đăng xuất khỏi tài khoản">
+            Đăng xuất
+          </button>
+          <button id="btn-share" title="Sao chép liên kết chia sẻ">
+            Chia sẻ liên kết
+          </button>
+          <!-- <button data-panel="console">Console</button>
+        <button data-panel="coverage">API</button> -->
+          <!-- <button id="btn-save">Lưu</button>
+        <button id="btn-reset">Xoá save</button> -->
+        </nav>
+      </header>
+      <main>
+        <section id="world">
+          <div class="toolbar" id="dock">
+            <label class="mapsel"
+              >🗺
+              <select id="map-select"></select
+            ></label>
+            <div class="npcsearch">
+              <input
+                id="npc-filter"
+                placeholder="🔍 Tìm NPC…"
+                autocomplete="off"
+              /><button id="npc-toggle" title="Danh sách NPC">☰</button>
+              <ul id="npc-list"></ul>
+            </div>
+            <span id="npc-card" hidden></span>
+            <span id="map-info"></span>
+          </div>
+          <div class="split">
+            <div id="stage" hidden>
+              <button
+                id="skills-fab"
+                data-win="skills"
+                title="Kỹ năng"
+                aria-label="Mở bảng kỹ năng"
+              >
+                <i>⚔</i>Kỹ năng
+              </button>
+            </div>
+            <canvas id="map" width="760" height="520"></canvas>
+          </div>
+        </section>
+        <section id="side">
+          <button id="chat-toggle" title="Ẩn/hiện chat">💬</button>
+          <div id="chat"></div>
+          <div id="chat-in">
+            <select id="chat-ch">
+              <option value="near">Gần</option>
+              <option value="world">Thế giới</option></select
+            ><input
+              id="chat-text"
+              maxlength="120"
+              placeholder="Enter để chat…"
+              autocomplete="off"
+            />
+          </div>
+          <div id="panel" hidden></div>
+        </section>
+      </main>
+    </div>
+    <div id="dialog" class="dlg-dock" hidden>
+      <div class="npc-dlg" role="dialog" aria-live="polite" data-kind="say">
+        <button
+          type="button"
+          data-dialog-close
+          aria-label="Đóng hội thoại"
+          title="Đóng (Esc)"
+        >
+          ×
+        </button>
+        <div id="dlg-npc"></div>
+        <div id="dlg-msg"></div>
+        <div id="dlg-opts"></div>
+      </div>
+    </div>
+    <div id="prompt" class="modal" hidden>
+      <form class="box" id="prompt-form" novalidate>
+        <div id="prompt-title"></div>
+        <input
+          id="prompt-input"
+          autocomplete="off"
+          aria-labelledby="prompt-title"
+          aria-describedby="prompt-help prompt-error"
+        />
+        <p id="prompt-help" hidden></p>
+        <p id="prompt-error" role="alert" hidden></p>
+        <div class="row">
+          <button type="submit">OK</button
+          ><button type="button" id="prompt-cancel">Huỷ</button>
+        </div>
+      </form>
+    </div>
+    <div
+      id="net-lock"
+      class="modal"
+      hidden
+      role="alertdialog"
+      aria-modal="true"
+      aria-labelledby="net-lock-title"
+    >
+      <div class="box">
+        <div id="net-lock-title">Mất kết nối với máy chủ</div>
+        <p id="net-lock-sub">Đang kết nối lại…</p>
+        <div class="row" id="net-lock-more" hidden>
+          <button type="button" id="net-lock-reload">Tải lại trang</button>
+        </div>
+      </div>
+    </div>
+    <div id="shop" class="modal" hidden>
+      <div class="box wide">
+        <div class="shop-head">
+          <b id="shop-title"></b><span>Ngân lượng: <b id="shop-cash"></b></span
+          ><button id="shop-close">Đóng</button>
+        </div>
+        <div id="shop-list"></div>
+      </div>
+    </div>
+    <div id="win" class="modal" hidden>
+      <div class="box win">
+        <div class="win-head">
+          <b id="win-title"></b><button id="win-close">✕</button>
+        </div>
+        <div id="win-body"></div>
+      </div>
+    </div>
+    <div id="fchar" class="fwin jx" hidden>
+      <div class="win-head"><b>Nhân vật</b><button data-close>✕</button></div>
+      <div class="fbody"></div>
+    </div>
+    <div id="fbag" class="fwin jx" hidden>
+      <div class="win-head"><b>Hành Trang</b><button data-close>✕</button></div>
+      <div class="fbody"></div>
+    </div>
+    <div id="toast"></div>
+    <div id="gain"></div>
+    <script type="module">
+      import { bootPortal } from "/src/auth/index.js";
+      bootPortal();
+    </script>
+
+    <script src="npc-face.js" defer></script>
+    <script src="mobile-camera.js" defer></script>
+  </body>
+</html>

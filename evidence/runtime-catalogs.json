@@ -1,0 +1,17 @@
+{
+  "origin": "https://webgame.volam2us.com/",
+  "browser": "Paseo browser guest session",
+  "evidenceType": "Runtime JSON values already loaded by the original client, exported from stage.index and stage.mapIndex. These are not byte-exact server responses and contain no session keys.",
+  "files": [
+    {
+      "path": "recovered-data/world-catalog.json",
+      "bytes": 1038261,
+      "sha256": "5445ff7273a5cf8625db7d8e2d54e34fc845b2a4f540e7dada5004f0d018483f"
+    },
+    {
+      "path": "recovered-data/map-catalog.json",
+      "bytes": 290695,
+      "sha256": "35ded76f5bde5fd19fc42e9edf5acfc8317b1edef02449458f855caf6a49c2b4"
+    }
+  ]
+}

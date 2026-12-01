@@ -1,0 +1,169 @@
+{
+  "checkedAt": "2026-12-01T07:10:14.905Z",
+  "mode": "recovered ESM source",
+  "modules": 36,
+  "decodedStrings": 11289,
+  "tables": [
+    {
+      "decoder": "J0",
+      "factory": "Z0",
+      "offset": 360,
+      "solved": true,
+      "encoding": "plain",
+      "replaced": 95
+    },
+    {
+      "decoder": "fr",
+      "factory": "nd",
+      "offset": 120,
+      "solved": true,
+      "encoding": "plain",
+      "replaced": 1206
+    },
+    {
+      "decoder": "ad",
+      "factory": "od",
+      "offset": 166,
+      "solved": true,
+      "encoding": "plain",
+      "replaced": 725
+    },
+    {
+      "decoder": "Nl",
+      "factory": "kd",
+      "offset": 180,
+      "solved": true,
+      "encoding": "plain",
+      "replaced": 46
+    },
+    {
+      "decoder": "ks",
+      "factory": "Sd",
+      "offset": 148,
+      "solved": true,
+      "encoding": "plain",
+      "replaced": 5947
+    },
+    {
+      "decoder": "Gi",
+      "factory": "Fd",
+      "offset": 180,
+      "solved": true,
+      "encoding": "rc4-custom-base64",
+      "replaced": 537
+    },
+    {
+      "decoder": "yr",
+      "factory": "Vo",
+      "offset": 274,
+      "solved": true,
+      "encoding": "plain",
+      "replaced": 2547
+    },
+    {
+      "decoder": "xl",
+      "factory": "gl",
+      "offset": 162,
+      "solved": true,
+      "encoding": "plain",
+      "replaced": 78
+    },
+    {
+      "decoder": "_jwb",
+      "factory": "_jwa",
+      "offset": 190,
+      "solved": true,
+      "encoding": "plain",
+      "replaced": 108
+    }
+  ],
+  "removedDecoderAliases": 760,
+  "descriptiveBindingRenames": 3638,
+  "subsystems": [
+    "src/game/teleport-destinations.js",
+    "src/game/state.js",
+    "src/game/frame-rate.js",
+    "src/game/auto-combat.js",
+    "src/data/npc-attachments.js",
+    "src/data/daily-activities.js",
+    "src/data/faction-npc-routes.js",
+    "src/ui/character-hub.js",
+    "src/ui/loading-screen.js",
+    "src/ui/action-menu.js",
+    "src/game/hotbar.js",
+    "src/ui/item-panels.js",
+    "src/input/mouse-bindings.js",
+    "src/vendor/three-r186.js",
+    "src/engine/text-codec.js",
+    "src/engine/asset-loader.js",
+    "src/network/asset-packs.js",
+    "src/engine/model-loader.js",
+    "src/engine/audio.js"
+  ],
+  "unboundIdentifiers": [],
+  "unitTests": {
+    "passed": 22,
+    "failed": 0
+  },
+  "differential": {
+    "comparisons": 91,
+    "failed": 0,
+    "errors": []
+  },
+  "browserModes": [
+    {
+      "mode": "snapshot",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "source",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "build",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "errors": [],
+      "failed": []
+    }
+  ],
+  "originalSnapshotUnchanged": true,
+  "limits": [
+    "Original private names, comments, TypeScript types and repository layout cannot be verified without original source maps.",
+    "Main orchestration and some local variables remain bundled/minified."
+  ],
+  "accountGame": {
+    "checkedAt": "2026-12-01T07:16:10.200Z",
+    "map": 200,
+    "mapLoaded": true,
+    "mapLoading": false,
+    "mapError": null,
+    "model": {
+      "path": "/assets/models/p0.jxm",
+      "status": 200,
+      "source": "disk",
+      "bytes": 15212,
+      "magic": "JXM1",
+      "sha256": "86f1592daedfdf6d3e4b7b9f0804719be40b82689ecbadc17e13288872eb2713"
+    },
+    "panelsOpened": [
+      "inventory",
+      "character",
+      "action-menu"
+    ],
+    "lazyExportsVerified": [
+      "createMeridian",
+      "createLeftPearl",
+      "createFairStar",
+      "createWarSeal"
+    ],
+    "errors": [],
+    "websocketFrames": 2844
+  }
+}

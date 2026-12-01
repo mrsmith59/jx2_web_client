@@ -1,0 +1,372 @@
+{
+  "testedAt": "2026-12-01T07:07:16.495Z",
+  "credentialsUsed": false,
+  "accountOrCharacterCreated": false,
+  "comparisons": [
+    {
+      "name": "decodeLegacyText: ASCII",
+      "equal": true
+    },
+    {
+      "name": "decodeLegacyText: Võ Lâm Truyền Kỳ",
+      "equal": true
+    },
+    {
+      "name": "decodeLegacyText: BiÖn Kinh",
+      "equal": true
+    },
+    {
+      "name": "decodeLegacyText: N÷ gîi c¶m",
+      "equal": true
+    },
+    {
+      "name": "decodeLegacyText: ThiÕu L©m",
+      "equal": true
+    },
+    {
+      "name": "decodeLegacyText: Đăng nhập",
+      "equal": true
+    },
+    {
+      "name": "decodeLegacyText: 中文",
+      "equal": true
+    },
+    {
+      "name": "decodeLegacyText: ",
+      "equal": true
+    },
+    {
+      "name": "encodeLegacyText: ASCII",
+      "equal": true
+    },
+    {
+      "name": "encodeLegacyText: Võ Lâm Truyền Kỳ",
+      "equal": true
+    },
+    {
+      "name": "encodeLegacyText: BiÖn Kinh",
+      "equal": true
+    },
+    {
+      "name": "encodeLegacyText: N÷ gîi c¶m",
+      "equal": true
+    },
+    {
+      "name": "encodeLegacyText: ThiÕu L©m",
+      "equal": true
+    },
+    {
+      "name": "encodeLegacyText: Đăng nhập",
+      "equal": true
+    },
+    {
+      "name": "encodeLegacyText: 中文",
+      "equal": true
+    },
+    {
+      "name": "encodeLegacyText: ",
+      "equal": true
+    },
+    {
+      "name": "decodeGbk: ASCII",
+      "equal": true
+    },
+    {
+      "name": "decodeGbk: Võ Lâm Truyền Kỳ",
+      "equal": true
+    },
+    {
+      "name": "decodeGbk: BiÖn Kinh",
+      "equal": true
+    },
+    {
+      "name": "decodeGbk: N÷ gîi c¶m",
+      "equal": true
+    },
+    {
+      "name": "decodeGbk: ThiÕu L©m",
+      "equal": true
+    },
+    {
+      "name": "decodeGbk: Đăng nhập",
+      "equal": true
+    },
+    {
+      "name": "decodeGbk: 中文",
+      "equal": true
+    },
+    {
+      "name": "decodeGbk: ",
+      "equal": true
+    },
+    {
+      "name": "sealed pack: original / recovered",
+      "equal": true
+    },
+    {
+      "name": "sealed pack: ChaCha20 + raw deflate fixture",
+      "equal": true
+    },
+    {
+      "name": "sealed xor 0 bytes",
+      "equal": true
+    },
+    {
+      "name": "sealed xor 1 bytes",
+      "equal": true
+    },
+    {
+      "name": "sealed xor 63 bytes",
+      "equal": true
+    },
+    {
+      "name": "sealed xor 64 bytes",
+      "equal": true
+    },
+    {
+      "name": "sealed xor 65 bytes",
+      "equal": true
+    },
+    {
+      "name": "sealed xor 4096 bytes",
+      "equal": true
+    },
+    {
+      "name": "sealed xor 80000 bytes",
+      "equal": true
+    },
+    {
+      "name": "skill curve [] @ -1",
+      "equal": true
+    },
+    {
+      "name": "skill curve [] @ 0",
+      "equal": true
+    },
+    {
+      "name": "skill curve [] @ 1",
+      "equal": true
+    },
+    {
+      "name": "skill curve [] @ 5",
+      "equal": true
+    },
+    {
+      "name": "skill curve [] @ 10",
+      "equal": true
+    },
+    {
+      "name": "skill curve [] @ 12",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,3]] @ -1",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,3]] @ 0",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,3]] @ 1",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,3]] @ 5",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,3]] @ 10",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,3]] @ 12",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[10,100]] @ -1",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[10,100]] @ 0",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[10,100]] @ 1",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[10,100]] @ 5",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[10,100]] @ 10",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[10,100]] @ 12",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[3,10],[10,5]] @ -1",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[3,10],[10,5]] @ 0",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[3,10],[10,5]] @ 1",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[3,10],[10,5]] @ 5",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[3,10],[10,5]] @ 10",
+      "equal": true
+    },
+    {
+      "name": "skill curve [[0,0],[3,10],[10,5]] @ 12",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/1/0",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/1/1",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/1/3",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/1/8",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/12/0",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/12/1",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/12/3",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/12/8",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/40/0",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/40/1",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/40/3",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/40/8",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/100/0",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/100/1",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/100/3",
+      "equal": true
+    },
+    {
+      "name": "skill frames true/100/8",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/1/0",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/1/1",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/1/3",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/1/8",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/12/0",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/12/1",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/12/3",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/12/8",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/40/0",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/40/1",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/40/3",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/40/8",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/100/0",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/100/1",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/100/3",
+      "equal": true
+    },
+    {
+      "name": "skill frames false/100/8",
+      "equal": true
+    },
+    {
+      "name": "p0 JXM metadata and every typed array",
+      "equal": true
+    },
+    {
+      "name": "Three Vector3 + Matrix4",
+      "equal": true
+    }
+  ],
+  "errors": []
+}

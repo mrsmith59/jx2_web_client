@@ -1,0 +1,974 @@
+{
+  "generatedAt": "2026-12-01T07:07:19.913Z",
+  "evidenceType": "Static source observations; endpoint listings do not establish authorization or runtime reachability.",
+  "modules": [
+    {
+      "file": "src/auth/index.js",
+      "bytes": 628,
+      "imports": [
+        "/src/auth/portal.js",
+        "/src/runtime/require-shim.js"
+      ],
+      "exports": [
+        "ACCOUNT_ERRORS",
+        "AuthPortal",
+        "BODY_TYPES",
+        "ICONS",
+        "LOOKS_DATA",
+        "apiRequest",
+        "bootPortal",
+        "claimModuleReload",
+        "isClientModuleError",
+        "lookPicture"
+      ]
+    },
+    {
+      "file": "src/auth/portal.js",
+      "bytes": 28064,
+      "imports": [],
+      "exports": [
+        "apiRequest",
+        "isClientModuleError",
+        "claimModuleReload",
+        "bootPortal",
+        "ACCOUNT_ERRORS",
+        "BODY_TYPES",
+        "ICONS",
+        "LOOKS_DATA",
+        "lookPicture",
+        "AuthPortal"
+      ]
+    },
+    {
+      "file": "src/data/daily-activities.js",
+      "bytes": 91425,
+      "imports": [],
+      "exports": [
+        "DAILY_ACTIVITIES"
+      ]
+    },
+    {
+      "file": "src/data/faction-npc-routes.js",
+      "bytes": 33620,
+      "imports": [],
+      "exports": [
+        "FACTION_NPC_ROUTES"
+      ]
+    },
+    {
+      "file": "src/data/npc-attachments.js",
+      "bytes": 116108,
+      "imports": [],
+      "exports": [
+        "NPC_WEAPON_ATTACHMENTS"
+      ]
+    },
+    {
+      "file": "src/engine/asset-loader.js",
+      "bytes": 1102,
+      "imports": [],
+      "exports": [
+        "assetImageUrl",
+        "fetchAssetBuffer",
+        "fetchAssetJson"
+      ]
+    },
+    {
+      "file": "src/engine/assets-renderer.js",
+      "bytes": 107417,
+      "imports": [
+        "/src/engine/audio.js",
+        "/src/engine/model-loader.js",
+        "/src/network/asset-packs.js",
+        "/src/engine/asset-loader.js",
+        "/src/engine/text-codec.js",
+        "/src/vendor/three-r186.js",
+        "/src/runtime/require-shim.js"
+      ],
+      "exports": [
+        "decodeLegacyText",
+        "DoubleSide",
+        "Texture",
+        "WebGLRenderTarget",
+        "Scene",
+        "BufferAttribute",
+        "BufferGeometry",
+        "MeshBasicMaterial",
+        "Mesh",
+        "DataTexture",
+        "CompressedTexture",
+        "ShaderMaterial",
+        "OrthographicCamera",
+        "ShaderChunk",
+        "WORLD_SCALE",
+        "MAP_CELL_SIZE",
+        "WorldMap",
+        "WorldRenderer",
+        "GameAudio",
+        "createAudioSettings",
+        "requireSkillWasm",
+        "evaluateSkillCurve",
+        "calculateSkillFrames",
+        "loadSkillData",
+        "loadSkillPack",
+        "setAssetKey",
+        "loadWorldPack",
+        "loadMapMeta",
+        "loadMapChunk",
+        "gloveModelKey",
+        "characterPicture"
+      ]
+    },
+    {
+      "file": "src/engine/audio.js",
+      "bytes": 26936,
+      "imports": [
+        "/src/engine/asset-loader.js",
+        "/src/engine/text-codec.js"
+      ],
+      "exports": [
+        "GameAudio",
+        "createAudioSettings"
+      ]
+    },
+    {
+      "file": "src/engine/character-picture.js",
+      "bytes": 333,
+      "imports": [
+        "/src/engine/assets-renderer.js",
+        "/src/runtime/require-shim.js"
+      ],
+      "exports": [
+        "characterPicture"
+      ]
+    },
+    {
+      "file": "src/engine/model-loader.js",
+      "bytes": 16907,
+      "imports": [
+        "/src/engine/asset-loader.js",
+        "/src/vendor/three-r186.js"
+      ],
+      "exports": [
+        "characterPitch",
+        "setCharacterPitch",
+        "setAttachmentScale",
+        "setAttachmentTransform",
+        "setClawTransform",
+        "CharacterModel"
+      ]
+    },
+    {
+      "file": "src/engine/text-codec.js",
+      "bytes": 6883,
+      "imports": [],
+      "exports": [
+        "decodeLegacyText",
+        "encodeLegacyText",
+        "decodeGbk"
+      ]
+    },
+    {
+      "file": "src/game/auto-combat.js",
+      "bytes": 8597,
+      "imports": [],
+      "exports": [
+        "AutoCombatController",
+        "AttackRecovery",
+        "hasClearShot",
+        "reflectedTargetPoint",
+        "isReflectedTargetSkill",
+        "mountActionForRoute"
+      ]
+    },
+    {
+      "file": "src/game/frame-rate.js",
+      "bytes": 1046,
+      "imports": [],
+      "exports": [
+        "FrameRateLimiter"
+      ]
+    },
+    {
+      "file": "src/game/hotbar.js",
+      "bytes": 3881,
+      "imports": [],
+      "exports": [
+        "availableBookSkills",
+        "findAvailableSkill",
+        "itemHotbarKey",
+        "hotbarSkillLevel",
+        "resolveHotbarSlot",
+        "activateHotbarSlot"
+      ]
+    },
+    {
+      "file": "src/game/main.js",
+      "bytes": 1971588,
+      "imports": [
+        "/src/network/transport.js",
+        "/src/network/state-delta.js",
+        "/src/network/messagepack.js",
+        "/src/input/mouse-bindings.js",
+        "/src/ui/item-panels.js",
+        "/src/game/hotbar.js",
+        "/src/ui/action-menu.js",
+        "/src/ui/loading-screen.js",
+        "/src/ui/character-hub.js",
+        "/src/data/faction-npc-routes.js",
+        "/src/data/daily-activities.js",
+        "/src/data/npc-attachments.js",
+        "/src/game/auto-combat.js",
+        "/src/game/frame-rate.js",
+        "/src/game/state.js",
+        "/src/game/teleport-destinations.js",
+        "/src/auth/portal.js",
+        "/src/input/no-zoom.js",
+        "/src/engine/assets-renderer.js",
+        "/src/ui/item-helpers.js",
+        "/src/runtime/require-shim.js"
+      ],
+      "exports": []
+    },
+    {
+      "file": "src/game/state.js",
+      "bytes": 4746,
+      "imports": [],
+      "exports": [
+        "GameState"
+      ]
+    },
+    {
+      "file": "src/game/teleport-destinations.js",
+      "bytes": 13595,
+      "imports": [],
+      "exports": [
+        "TELEPORT_DESTINATIONS"
+      ]
+    },
+    {
+      "file": "src/input/index.js",
+      "bytes": 340,
+      "imports": [
+        "/src/input/no-zoom.js",
+        "/src/runtime/require-shim.js"
+      ],
+      "exports": [
+        "installNoZoom",
+        "isZoomKey"
+      ]
+    },
+    {
+      "file": "src/input/mouse-bindings.js",
+      "bytes": 937,
+      "imports": [],
+      "exports": [
+        "resolveMouseAction"
+      ]
+    },
+    {
+      "file": "src/input/no-zoom.js",
+      "bytes": 3008,
+      "imports": [],
+      "exports": [
+        "isZoomKey",
+        "installNoZoom"
+      ]
+    },
+    {
+      "file": "src/network/asset-packs.js",
+      "bytes": 10453,
+      "imports": [],
+      "exports": [
+        "requireSkillWasm",
+        "evaluateSkillCurve",
+        "calculateSkillFrames",
+        "loadSkillData",
+        "loadSkillPack",
+        "setAssetKey",
+        "getAssetKey",
+        "loadWorldPack",
+        "loadMapMeta",
+        "loadMapChunk"
+      ]
+    },
+    {
+      "file": "src/network/messagepack.js",
+      "bytes": 5994,
+      "imports": [],
+      "exports": [
+        "decodeMessagePack",
+        "encodeMessagePack"
+      ]
+    },
+    {
+      "file": "src/network/state-delta.js",
+      "bytes": 775,
+      "imports": [],
+      "exports": [
+        "DELTA_KEYS",
+        "mergeEntityDelta",
+        "mergeTupleDelta"
+      ]
+    },
+    {
+      "file": "src/network/transport.js",
+      "bytes": 5838,
+      "imports": [
+        "./messagepack.js"
+      ],
+      "exports": [
+        "websocketOrigins",
+        "GameTransport"
+      ]
+    },
+    {
+      "file": "src/runtime/require-shim.js",
+      "bytes": 593,
+      "imports": [],
+      "exports": [
+        "d"
+      ]
+    },
+    {
+      "file": "src/ui/action-menu.js",
+      "bytes": 33903,
+      "imports": [],
+      "exports": [
+        "createActionMenu"
+      ]
+    },
+    {
+      "file": "src/ui/character-hub.js",
+      "bytes": 23075,
+      "imports": [
+        "/src/auth/portal.js",
+        "/src/engine/assets-renderer.js"
+      ],
+      "exports": [
+        "CharacterHub"
+      ]
+    },
+    {
+      "file": "src/ui/fair-star.js",
+      "bytes": 25765,
+      "imports": [
+        "/src/runtime/require-shim.js"
+      ],
+      "exports": [
+        "createFairStar"
+      ]
+    },
+    {
+      "file": "src/ui/item-helpers.js",
+      "bytes": 3839,
+      "imports": [],
+      "exports": [
+        "formatMoneyText",
+        "renderMoneyTag",
+        "renderMoney",
+        "renderMoneyInputs",
+        "readMoneyInputs",
+        "installMoneyStyles"
+      ]
+    },
+    {
+      "file": "src/ui/item-panels.js",
+      "bytes": 715367,
+      "imports": [
+        "/src/ui/item-helpers.js",
+        "/src/game/hotbar.js",
+        "/src/engine/assets-renderer.js"
+      ],
+      "exports": [
+        "ys",
+        "Da",
+        "Pi",
+        "d1",
+        "vr",
+        "Fo",
+        "Cs",
+        "Fi",
+        "oa",
+        "Ss",
+        "ba",
+        "createCharacterInventory",
+        "updateOrnamentEffects",
+        "Nb",
+        "jb",
+        "Eb",
+        "createItemPanels"
+      ]
+    },
+    {
+      "file": "src/ui/left-pearl.js",
+      "bytes": 94031,
+      "imports": [
+        "/src/runtime/require-shim.js"
+      ],
+      "exports": [
+        "createLeftPearl"
+      ]
+    },
+    {
+      "file": "src/ui/loading-screen.js",
+      "bytes": 13789,
+      "imports": [],
+      "exports": [
+        "LoadingScreen"
+      ]
+    },
+    {
+      "file": "src/ui/meridian.js",
+      "bytes": 54662,
+      "imports": [
+        "/src/runtime/require-shim.js"
+      ],
+      "exports": [
+        "createMeridian"
+      ]
+    },
+    {
+      "file": "src/ui/war-seal.js",
+      "bytes": 42205,
+      "imports": [
+        "/src/ui/item-helpers.js",
+        "/src/runtime/require-shim.js"
+      ],
+      "exports": [
+        "createWarSeal"
+      ]
+    },
+    {
+      "file": "src/vendor/three-r186.js",
+      "bytes": 1139639,
+      "imports": [],
+      "exports": [
+        "THREE",
+        "DoubleSide",
+        "LessDepth",
+        "RepeatWrapping",
+        "LinearFilter",
+        "SRGBColorSpace",
+        "Vector3",
+        "Texture",
+        "WebGLRenderTarget",
+        "Matrix4",
+        "Euler",
+        "Group",
+        "Color",
+        "Scene",
+        "BufferAttribute",
+        "BufferGeometry",
+        "MeshBasicMaterial",
+        "Mesh",
+        "SkinnedMesh",
+        "Bone",
+        "DataTexture",
+        "Skeleton",
+        "CompressedTexture",
+        "CanvasTexture",
+        "ShaderMaterial",
+        "MeshLambertMaterial",
+        "TextureLoader",
+        "OrthographicCamera",
+        "ImageBitmapLoader",
+        "ShaderChunk"
+      ]
+    },
+    {
+      "file": "src/workers/sheet-worker.js",
+      "bytes": 8119,
+      "imports": [],
+      "exports": []
+    }
+  ],
+  "endpoints": [
+    {
+      "path": "/api/account/login",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/auth/portal.js",
+          "line": 633
+        }
+      ]
+    },
+    {
+      "path": "/api/account/logout",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 60804
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 61373
+        },
+        {
+          "file": "src/ui/character-hub.js",
+          "line": 633
+        }
+      ]
+    },
+    {
+      "path": "/api/account/register",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/auth/portal.js",
+          "line": 705
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 61430
+        }
+      ]
+    },
+    {
+      "path": "/api/addon/auto",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 32978
+        }
+      ]
+    },
+    {
+      "path": "/api/asset-token",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 57978
+        }
+      ]
+    },
+    {
+      "path": "/api/bug-report",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 62406
+        }
+      ]
+    },
+    {
+      "path": "/api/characters",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 60503
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 63538
+        },
+        {
+          "file": "src/ui/character-hub.js",
+          "line": 407
+        },
+        {
+          "file": "src/ui/character-hub.js",
+          "line": 520
+        },
+        {
+          "file": "src/ui/character-hub.js",
+          "line": 562
+        }
+      ]
+    },
+    {
+      "path": "/api/commands",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 58435
+        }
+      ]
+    },
+    {
+      "path": "/api/dua-top/gm",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 30842
+        }
+      ]
+    },
+    {
+      "path": "/api/dua-top/gm?event={expression}",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 30782
+        }
+      ]
+    },
+    {
+      "path": "/api/equipshop",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 9149
+        }
+      ]
+    },
+    {
+      "path": "/api/equipshop/exchange",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 9173
+        }
+      ]
+    },
+    {
+      "path": "/api/gm/login",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 61467
+        }
+      ]
+    },
+    {
+      "path": "/api/health",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/auth/portal.js",
+          "line": 494
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 60620
+        }
+      ]
+    },
+    {
+      "path": "/api/ladder",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 2210
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 54240
+        },
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 11609
+        },
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 11805
+        }
+      ]
+    },
+    {
+      "path": "/api/map-chunk?m={expression}{expression}{expression}{expression}{expression}{expression}{expression}",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/network/asset-packs.js",
+          "line": 243
+        }
+      ]
+    },
+    {
+      "path": "/api/map-meta?m={expression}",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/network/asset-packs.js",
+          "line": 228
+        }
+      ]
+    },
+    {
+      "path": "/api/map/npcs",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 20306
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 50501
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 56317
+        }
+      ]
+    },
+    {
+      "path": "/api/nap-xu/gm",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 30922
+        }
+      ]
+    },
+    {
+      "path": "/api/nap-xu/gm?{expression}",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 30878
+        }
+      ]
+    },
+    {
+      "path": "/api/ngucac",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 8804
+        }
+      ]
+    },
+    {
+      "path": "/api/ngucac/buy",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 8827
+        }
+      ]
+    },
+    {
+      "path": "/api/ngucac/xu",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 8914
+        }
+      ]
+    },
+    {
+      "path": "/api/session",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/auth/portal.js",
+          "line": 85
+        },
+        {
+          "file": "src/auth/portal.js",
+          "line": 695
+        },
+        {
+          "file": "src/auth/portal.js",
+          "line": 744
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 63313
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 63430
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 63454
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 63507
+        }
+      ]
+    },
+    {
+      "path": "/api/skill-pack",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/network/asset-packs.js",
+          "line": 194
+        }
+      ]
+    },
+    {
+      "path": "/api/skilldata",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/network/asset-packs.js",
+          "line": 182
+        }
+      ]
+    },
+    {
+      "path": "/api/state?since={expression}",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 63381
+        }
+      ]
+    },
+    {
+      "path": "/api/uu-dai",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 641
+        }
+      ]
+    },
+    {
+      "path": "/api/uu-dai?dot=1",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 757
+        }
+      ]
+    },
+    {
+      "path": "/api/uu-dai/giftcode",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 568
+        }
+      ]
+    },
+    {
+      "path": "/api/uu-dai/gm/giftcode",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/game/main.js",
+          "line": 30738
+        },
+        {
+          "file": "src/game/main.js",
+          "line": 30761
+        }
+      ]
+    },
+    {
+      "path": "/api/uu-dai/nhan",
+      "methods": [
+        "POST"
+      ],
+      "locations": [
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 651
+        },
+        {
+          "file": "src/ui/item-panels.js",
+          "line": 682
+        }
+      ]
+    },
+    {
+      "path": "/api/world-pack",
+      "methods": [
+        "GET"
+      ],
+      "locations": [
+        {
+          "file": "src/network/asset-packs.js",
+          "line": 214
+        }
+      ]
+    }
+  ],
+  "missingImports": [],
+  "snapshotHashMismatches": [],
+  "downloadedFiles": 216,
+  "unavailableLiteralCandidates": 30
+}

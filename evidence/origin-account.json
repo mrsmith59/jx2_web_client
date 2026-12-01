@@ -1,0 +1,26 @@
+{
+  "testedAt": "2026-12-01T03:58:06.248Z",
+  "origin": "https://webgame.volam2us.com",
+  "account": "demo123",
+  "login": {
+    "path": "/api/account/login",
+    "status": 200,
+    "ok": true
+  },
+  "model": {
+    "path": "/assets/models/p0.jxm",
+    "status": 200,
+    "bytes": 15212,
+    "magic": "JXM1"
+  },
+  "game": {
+    "character": "kakaaa",
+    "level": 6,
+    "mapId": 200,
+    "mapName": "Biện Kinh",
+    "loaderError": null
+  },
+  "method": "Paseo browser: normal account login endpoint, reload, select existing character and click Vào game; observed live HUD/map resources.",
+  "credentialsSaved": false,
+  "coverage": "Login and entry into map 200; does not establish all maps or every gameplay feature."
+}

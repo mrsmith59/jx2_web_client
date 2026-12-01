@@ -1,0 +1,683 @@
+{
+  "target": "https://webgame.volam2us.com/",
+  "responses": [
+    {
+      "path": "/assets/ui/brand/hiep-khach-truyen-ky-small.webp",
+      "status": 200
+    },
+    {
+      "path": "/api/session",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/loading-bg.jpg",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/brand/hiep-khach-truyen-ky.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/brand/hiep-khach-us-v4-32.png",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/session",
+      "status": 200
+    },
+    {
+      "path": "/assets/pack.json",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/loading/snowy-pass.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/action-speed.json",
+      "status": 200
+    },
+    {
+      "path": "/assets/icons.json",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/session",
+      "status": 200
+    },
+    {
+      "path": "/api/characters",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/party-routes/route-0-large.webp",
+      "status": 200
+    },
+    {
+      "path": "/api/world-pack",
+      "status": 200
+    },
+    {
+      "path": "/assets/audio/login-cb2-bamboo-guzheng.mp3",
+      "status": 206
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/dichuyen.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/ngua.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/chat.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/uudai.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/addon-sidebar-v5-20261119/skills-hud.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/interact/bar.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/menu-systems/meridian.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/menu-systems/pearl.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/menu-systems/seal.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/mobile-v2/pickup.png",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/orig/overweight.png",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/orig/daily-guide-0.png",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/ngucac.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/buff-v3.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/auto-v4.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/skill/20.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/character-0@2x.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/daily-guide-0@2x.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/menu-systems/fair.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/mobile-v2/target-lock.png",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/menu-grid.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/pick-up.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/guild-0@2x.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/talk.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/gm-0@2x.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/attack.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/normal-arrow.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/inspect-item.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/buy.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/repair.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/sell.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/stall-price.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/inspect-stall.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/split-stack.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/view-equipment.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/follow.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/friend-request.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/trade-request.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/teammate.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/body-target.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/whisper.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/unlock-item.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/team-request.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/cursor/lock-item.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/orig/cursor/0.png",
+      "status": 200
+    },
+    {
+      "path": "/api/skill-pack",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/chest-lock-v2-open.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/character-actions-0.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/send-message-0.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/inventory-0.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/character-0.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/emotes-0.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/pk-training-0.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/actiontab.json",
+      "status": 403
+    },
+    {
+      "path": "/assets/ui/hud-redraw/mm-large-0.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/mm-flag-0.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/mm-pos-0.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/tex/shadow.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/mm-world-0.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/mm-up-0.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/btn/gear-swap.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/maps/100_mm.jpg",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/quest/recommend.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/quest/track.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/quest/newbie.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/skill/1.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/hud-redraw/nhiemvu/scroll.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/maps/100_hd8.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/orig/minimap/flag-0.png",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/addon-auto-v5-20261119/quest.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/orig/minimap/arrow-0.png",
+      "status": 200
+    },
+    {
+      "path": "/assets/audio.json",
+      "status": 403
+    },
+    {
+      "path": "/assets/actiontab.json",
+      "status": 403
+    },
+    {
+      "path": "/assets/sfx.json",
+      "status": 403
+    },
+    {
+      "path": "/assets/models/p0.jxm",
+      "status": 403
+    },
+    {
+      "path": "/assets/effects/index.json",
+      "status": 403
+    },
+    {
+      "path": "/assets/map-gpu/index.json",
+      "status": 403
+    },
+    {
+      "path": "/assets/spr-gpu/index.json",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/maps/100_mm.jpg",
+      "status": 200,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/maps/100_hd8.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/orig/minimap/red-0.png",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/orig/minimap/npc-0.png",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/orig/minimap/yellow-0.png",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/orig/minimap/near-0.png",
+      "status": 200
+    },
+    {
+      "path": "/assets/ui/orig/minimap/self-0.png",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/ngucac/xu",
+      "status": 200
+    },
+    {
+      "path": "/assets/blades.json",
+      "status": 403
+    },
+    {
+      "path": "/api/uu-dai",
+      "status": 200
+    },
+    {
+      "path": "/assets/skill-words.json",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/api/map/npcs",
+      "status": 200,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/api/characters",
+      "status": 200
+    },
+    {
+      "path": "/api/skilldata",
+      "status": 200
+    },
+    {
+      "path": "/api/state",
+      "status": 200
+    },
+    {
+      "path": "/api/commands",
+      "status": 200
+    },
+    {
+      "path": "/assets/anims/MA_STD/0.jxa",
+      "status": 403
+    },
+    {
+      "path": "/assets/anims/MA_STD/5.jxa",
+      "status": 403
+    },
+    {
+      "path": "/api/map-meta",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_382.jxm",
+      "status": 403
+    },
+    {
+      "path": "/assets/models/n_257.jxm",
+      "status": 403
+    },
+    {
+      "path": "/assets/models/n_229.jxm",
+      "status": 403
+    },
+    {
+      "path": "/assets/models/p1.jxm",
+      "status": 403
+    },
+    {
+      "path": "/assets/models/o1878.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/api/commands",
+      "status": 200
+    },
+    {
+      "path": "/api/state",
+      "status": 200
+    },
+    {
+      "path": "/api/map-meta",
+      "status": 403
+    },
+    {
+      "path": "/assets/maps/100_hd.webp",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/api/state",
+      "status": 200
+    },
+    {
+      "path": "/assets/models/n_218.jxm",
+      "status": 403
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/assets/icons/hd/5b210ac5.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/icons/hd/eedb4a94.webp",
+      "status": 200,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/icons/hd/e1f70765.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/icons/hd/b6fa1de.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/models/n_377.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_221.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_212.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_378.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_197.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_206.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_416.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_203.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/api/ladder",
+      "status": 200
+    },
+    {
+      "path": "/assets/models/n_209.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_414.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_411.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_215.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_379.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_381.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_223.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_227.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_265.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_230.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_404.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_422.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_402.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_426.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_455.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_456.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_295.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    }
+  ],
+  "errors": [
+    "assets/models/p0.jxm 403",
+    "assets/models/p0.jxm 403",
+    "assets/anims/MA_STD/0.jxa 403"
+  ],
+  "ws": [
+    {
+      "origin": "wss://ws.volam2us.com",
+      "frames": 272
+    }
+  ],
+  "blocked": true,
+  "ui": "LãngTử_1660\nLv.1\n–\n100/100\n15/15\n0.00%\n100/100\n⋯\nTuyền Châu\n180/175\n−\n+\n☰\n◎\n−\n+\n☰\nTổng hợp\nMật\nHệ thống\nMôn phái\nBang phái\n▲\n1\n▼\n1\n2\n3\n4\n5\n6\n7\n8\n▲\n🖱 T\n🖱 P\nBản thân\nF3\nHành trang\nF4\nKỹ năng\nF5\nLuyện công\nF9\n+\nThêm\nHệ thống khóa vật phẩm giúp bảo quản tài khoản\nTrong hành trang thêm nút khóa vật phẩm, chỉ cần thiết lập mật mã ban đầu là có thể khóa vật phẩm. Để biết thêm chi tiết nhấn F1.\n×\nMột bước giang hồ · Vạn dặm kỳ duyên\nGIANG HỒ KỲ CẢNH\n\nTuyết Ải Biên Thành\n\nĐiểm đến\n✦ TIẾN VÀO TUYỀN CHÂU ✦\n\nKhông vào được thế giới\n\n75%\nKhông tải được bản đồ 100: HTTP 403\nThử lại\nTải lại trang\nKết giao hảo hữu và lập tổ đội giúp tăng thêm kinh nghiệm khi cùng nhau tiêu diệt quái vật.\n60 FPS · 258 ms · RAM ~75 MB\nTân thủ\nTheo dõi\nĐề cử\n−\nTân thủ · bước 1/25\nBái kiến Dã Tẩu\n➜ Bấm để dẫn đường\nDẫn đường\nTự động"
+}

@@ -1,0 +1,517 @@
+{
+  "testedAt": "2026-12-01T03:45:34.397Z",
+  "browser": "Paseo visible browser, ordinary guest UI on the origin",
+  "origin": "https://webgame.volam2us.com",
+  "mode": "guest",
+  "loaderError": "Không tải được bản đồ 300: HTTP 403",
+  "assets": [
+    {
+      "path": "/assets/pack.json",
+      "status": 200,
+      "bytes": 25,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/assets/action-speed.json",
+      "status": 200,
+      "bytes": 1327,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/assets/icons.json",
+      "status": 200,
+      "bytes": 639743,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/assets/actiontab.json",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/p0.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/audio.json",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/map-gpu/index.json",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/spr-gpu/index.json",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/effects/index.json",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/skill-words.json",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/dist/qj-a042d13bde.json",
+      "status": 200,
+      "bytes": 324876,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/assets/blades.json",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/sfx.json",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/anims/MA_STD/0.jxa",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_411.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/p576.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_229.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/p1.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_382.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_257.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/api/map-meta",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/anims/MA_STD/5.jxa",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_227.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_410.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_377.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_215.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_203.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_205.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_401.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_388.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_212.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_221.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_234.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_386.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_429.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_199.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_379.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_206.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_395.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_224.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_209.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_426.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_414.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_218.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_396.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_290.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_389.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_402.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_197.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_424.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_243.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_425.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_233.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_418.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_422.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_265.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_230.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_455.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_295.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_223.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_231.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_964.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_715.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/models/n_515.jxm",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/dist/qjc-c96aaf059f.json",
+      "status": 200,
+      "bytes": 419641,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/assets/icons/3c8871e5.webp",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/icons/hd/3c8871e5.webp",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    },
+    {
+      "path": "/assets/icons/large/3c8871e5.webp",
+      "status": 403,
+      "error": "ACCOUNT_FLAGGED"
+    }
+  ],
+  "stored": [
+    "/assets/pack.json",
+    "/assets/action-speed.json",
+    "/assets/icons.json",
+    "/dist/qj-a042d13bde.json",
+    "/dist/qjc-c96aaf059f.json"
+  ],
+  "resourcePaths": [
+    "/assets/ui/brand/hiep-khach-truyen-ky-small.webp",
+    "/assets/ui/brand/hiep-khach-truyen-ky.webp",
+    "/assets/ui/loading-bg.jpg",
+    "/assets/pack.json",
+    "/assets/action-speed.json",
+    "/assets/icons.json",
+    "/assets/ui/loading/misty-mountains.webp",
+    "/assets/ui/hud-redraw/party-routes/route-0-large.webp",
+    "/assets/actiontab.json",
+    "/assets/models/p0.jxm",
+    "/assets/audio/login-cb2-bamboo-guzheng.mp3",
+    "/assets/ui/hud-redraw/btn/ngua.webp",
+    "/assets/ui/orig/overweight.png",
+    "/assets/ui/orig/daily-guide-0.png",
+    "/assets/ui/hud-redraw/btn/dichuyen.webp",
+    "/assets/ui/hud-redraw/btn/chat.webp",
+    "/assets/ui/hud-redraw/btn/uudai.webp",
+    "/assets/ui/hud-redraw/menu-systems/meridian.webp",
+    "/assets/ui/hud-redraw/menu-systems/pearl.webp",
+    "/assets/ui/hud-redraw/menu-systems/fair.webp",
+    "/assets/ui/hud-redraw/menu-systems/seal.webp",
+    "/assets/ui/addon-sidebar-v5-20261119/skills-hud.webp",
+    "/assets/ui/hud-redraw/interact/bar.webp",
+    "/assets/ui/mobile-v2/pickup.png",
+    "/assets/ui/mobile-v2/target-lock.png",
+    "/assets/ui/hud-redraw/main-bar/character-0@2x.webp",
+    "/assets/ui/hud-redraw/btn/auto-v4.webp",
+    "/assets/ui/hud-redraw/btn/buff-v3.webp",
+    "/assets/ui/hud-redraw/btn/ngucac.webp",
+    "/assets/skill/20.webp",
+    "/assets/ui/hud-redraw/btn/menu-grid.webp",
+    "/assets/ui/hud-redraw/cursor/normal-arrow.webp",
+    "/assets/ui/hud-redraw/cursor/attack.webp",
+    "/assets/ui/hud-redraw/cursor/talk.webp",
+    "/assets/ui/hud-redraw/main-bar/guild-0@2x.webp",
+    "/assets/ui/hud-redraw/daily-guide-0@2x.webp",
+    "/assets/ui/hud-redraw/main-bar/gm-0@2x.webp",
+    "/assets/ui/hud-redraw/cursor/pick-up.webp",
+    "/assets/ui/hud-redraw/cursor/buy.webp",
+    "/assets/ui/hud-redraw/cursor/inspect-item.webp",
+    "/assets/ui/hud-redraw/cursor/sell.webp",
+    "/assets/ui/hud-redraw/cursor/stall-price.webp",
+    "/assets/ui/hud-redraw/cursor/inspect-stall.webp",
+    "/assets/ui/hud-redraw/cursor/repair.webp",
+    "/assets/ui/hud-redraw/cursor/trade-request.webp",
+    "/assets/ui/hud-redraw/cursor/split-stack.webp",
+    "/assets/ui/hud-redraw/cursor/team-request.webp",
+    "/assets/ui/hud-redraw/cursor/view-equipment.webp",
+    "/assets/ui/hud-redraw/cursor/friend-request.webp",
+    "/assets/ui/hud-redraw/cursor/follow.webp",
+    "/assets/ui/hud-redraw/cursor/unlock-item.webp",
+    "/assets/ui/hud-redraw/cursor/whisper.webp",
+    "/assets/ui/hud-redraw/cursor/lock-item.webp",
+    "/assets/ui/hud-redraw/cursor/body-target.webp",
+    "/assets/ui/hud-redraw/cursor/teammate.webp",
+    "/assets/ui/orig/cursor/0.png",
+    "/assets/audio.json",
+    "/assets/ui/hud-redraw/btn/chest-lock-v2-open.webp",
+    "/assets/ui/hud-redraw/main-bar/emotes-0.webp",
+    "/assets/ui/hud-redraw/main-bar/send-message-0.webp",
+    "/assets/ui/hud-redraw/main-bar/character-actions-0.webp",
+    "/assets/ui/hud-redraw/main-bar/character-0.webp",
+    "/assets/ui/hud-redraw/main-bar/inventory-0.webp",
+    "/assets/ui/hud-redraw/main-bar/pk-training-0.webp",
+    "/assets/effects/index.json",
+    "/assets/sfx.json",
+    "/assets/spr-gpu/index.json",
+    "/assets/map-gpu/index.json",
+    "/assets/blades.json",
+    "/assets/skill-words.json",
+    "/assets/ui/hud-redraw/mm-up-0.webp",
+    "/assets/ui/hud-redraw/mm-pos-0.webp",
+    "/assets/ui/hud-redraw/mm-world-0.webp",
+    "/assets/ui/hud-redraw/mm-flag-0.webp",
+    "/assets/ui/hud-redraw/mm-large-0.webp",
+    "/assets/tex/shadow.webp",
+    "/assets/ui/hud-redraw/quest/newbie.webp",
+    "/assets/ui/hud-redraw/btn/gear-swap.webp",
+    "/assets/ui/hud-redraw/quest/track.webp",
+    "/assets/ui/addon-auto-v5-20261119/quest.webp",
+    "/assets/ui/hud-redraw/nhiemvu/scroll.webp",
+    "/assets/maps/300_mm.jpg",
+    "/assets/ui/hud-redraw/quest/recommend.webp",
+    "/assets/skill/1.webp",
+    "/assets/maps/300_hd8.webp",
+    "/assets/ui/orig/minimap/arrow-0.png",
+    "/assets/ui/orig/minimap/flag-0.png",
+    "/assets/maps/300_hd.webp",
+    "/assets/anims/MA_STD/0.jxa",
+    "/assets/ui/orig/minimap/red-0.png",
+    "/assets/ui/orig/minimap/yellow-0.png",
+    "/assets/ui/orig/minimap/npc-0.png",
+    "/assets/ui/orig/minimap/self-0.png",
+    "/assets/ui/orig/minimap/near-0.png",
+    "/assets/models/n_411.jxm",
+    "/assets/models/n_229.jxm",
+    "/assets/models/n_257.jxm",
+    "/assets/models/p1.jxm",
+    "/assets/models/p576.jxm",
+    "/assets/models/n_382.jxm",
+    "/assets/anims/MA_STD/5.jxa",
+    "/assets/icons/hd/5b210ac5.webp",
+    "/assets/icons/hd/eedb4a94.webp",
+    "/assets/icons/hd/e1f70765.webp",
+    "/assets/icons/hd/b6fa1de.webp",
+    "/assets/models/n_227.jxm",
+    "/assets/models/n_410.jxm",
+    "/assets/models/n_377.jxm",
+    "/assets/ui/orig/chat/world.png",
+    "/assets/models/n_215.jxm",
+    "/assets/models/n_203.jxm",
+    "/assets/models/n_205.jxm",
+    "/assets/models/n_401.jxm",
+    "/assets/models/n_388.jxm",
+    "/assets/models/n_212.jxm",
+    "/assets/models/n_221.jxm",
+    "/assets/models/n_234.jxm",
+    "/assets/models/n_386.jxm",
+    "/assets/models/n_429.jxm",
+    "/assets/models/n_199.jxm",
+    "/assets/models/n_379.jxm",
+    "/assets/models/n_206.jxm",
+    "/assets/models/n_395.jxm",
+    "/assets/models/n_224.jxm",
+    "/assets/models/n_209.jxm",
+    "/assets/models/n_426.jxm",
+    "/assets/models/n_414.jxm",
+    "/assets/models/n_218.jxm",
+    "/assets/models/n_396.jxm",
+    "/assets/models/n_290.jxm",
+    "/assets/models/n_389.jxm",
+    "/assets/models/n_402.jxm",
+    "/assets/models/n_197.jxm",
+    "/assets/models/n_424.jxm",
+    "/assets/models/n_243.jxm",
+    "/assets/models/n_425.jxm",
+    "/assets/models/n_233.jxm",
+    "/assets/models/n_418.jxm",
+    "/assets/models/n_422.jxm",
+    "/assets/models/n_265.jxm",
+    "/assets/models/n_230.jxm",
+    "/assets/models/n_455.jxm",
+    "/assets/models/n_295.jxm",
+    "/assets/models/n_223.jxm",
+    "/assets/models/n_231.jxm",
+    "/assets/models/n_964.jxm",
+    "/assets/models/n_715.jxm",
+    "/assets/models/n_515.jxm",
+    "/assets/ui/orig/chat/sys.png",
+    "/assets/ui/faces/8.png",
+    "/assets/icons/3c8871e5.webp",
+    "/assets/icons/hd/3c8871e5.webp",
+    "/assets/icons/large/3c8871e5.webp",
+    "/assets/ui/faces/20.png"
+  ]
+}
