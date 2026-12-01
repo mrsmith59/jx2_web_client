@@ -22,13 +22,13 @@ Build nằm trong `build/`, có source map cho source đã phục dựng. `CLIEN
 
 ## Kết quả kiểm chứng
 
-- Lượt khôi phục JS mới đã qua **27 test và 94 phép đối chiếu với engine gốc**. Đã tái tạo và build 141 module với source map. Source mới vào Biện Kinh (map 200), mở Hành trang/Bản thân/Kỹ năng, nhận dữ liệu WebSocket và không ghi nhận lỗi JS. Bằng chứng: `evidence/readability-status.json`.
+- Lượt khôi phục JS mới đã qua **33 test và 94 phép đối chiếu với engine gốc**. Đã tái tạo và build 141 module với source map. Source mới vào Biện Kinh (map 200), mở Hành trang/Bản thân/Kỹ năng, nhận dữ liệu WebSocket và không ghi nhận lỗi JS. Bằng chứng: `evidence/readability-status.json`.
 - Ba chế độ snapshot/source/build đều mở màn hình đăng nhập và import toàn bộ module game, không có lỗi JavaScript. Lượt `test:browser` mới chưa qua hoàn toàn vì `/api/health` bị hủy (`net::ERR_ABORTED`) ở snapshot/build; xem `evidence/three-package-check.json`.
 - `GET /api/session` và `GET /api/health` đi tới server gốc, trả HTTP 200. Build server quan sát ở lượt kiểm tra mới: `8266625cb29b`.
 - Luồng khách thực đã tới màn hình chọn nhân vật, mở relay WebSocket gốc và nhận **331 frame MessagePack nhị phân**.
 - Phiên khách nhận **403 `ACCOUNT_FLAGGED`** khi tải tài nguyên và `/api/map-meta`; cảnh game dừng tại bước nạp bản đồ. Trạng thái này do upstream trả về; client/proxy giữ nguyên.
 - Tài khoản test do người dùng cung cấp đã đăng nhập HTTP 200 trên web gốc và localhost. Nhân vật `kakaaa` cấp 6 vào Biện Kinh (map 200), map tải xong, WebSocket nhận dữ liệu và không có lỗi JavaScript. `/assets/models/p0.jxm` trả 200, 15.212 byte, magic `JXM1`, đã phục vụ lại từ đĩa. Bằng chứng: `evidence/account-assets.json`, `test-results/account-local-game.png`.
-- Đã chạy 27 bài kiểm thử, gồm Unicode, tách stage/controller, wire format MessagePack, delta state, giải mã chuỗi, chuyển tiếp login/cookie/CSRF/tab, relay WebSocket và lưu asset nguyên byte. Proxy test dùng fixture riêng, không ghi mật khẩu test lên server gốc.
+- Đã chạy 33 bài kiểm thử, gồm Unicode, đặt tên hằng theo giá trị, tách stage/controller, wire format MessagePack, delta state, giải mã chuỗi, chuyển tiếp login/cookie/CSRF/tab, relay WebSocket và lưu asset nguyên byte. Proxy test dùng fixture riêng, không ghi mật khẩu test lên server gốc.
 
 Các lượt kiểm thử đã tạo bốn nhân vật khách, không đăng ký tài khoản. Phiên tạm dùng cho điều tra không được đưa vào source. Chi tiết tại `evidence/browser-check.json`, `evidence/guest-smoke.json` và `evidence/origin-visible-guest.json`.
 
@@ -60,7 +60,7 @@ Các lượt kiểm thử đã tạo bốn nhân vật khách, không đăng ký
 | `tools/recover.mjs`                                | Pipeline phục dựng bằng AST, có thể chạy lại                     |
 | `evidence/`                                        | SHA-256, kết quả REA, provenance, inventory và kiểm chứng        |
 
-Chuỗi tiếng Việt trong string và template thông thường đã chuyển sang Unicode trực tiếp; các escape có ý nghĩa đặc biệt được giữ nguyên. Đã chia source thành 141 module ESM, gồm controller phiên, HUD, input, nhiệm vụ, tự động hóa và 22 nhóm phương thức stage. `main.js` chỉ còn entry point 4 dòng. Đã phục hồi hơn 3.600 binding bằng tên có căn cứ; tên được suy ra từ export và call site; vẫn còn local chưa xác định tên. Xem [hướng dẫn sửa source](docs/source-recovery.md) và ánh xạ tại `evidence/recovery.json`.
+Chuỗi tiếng Việt trong string và template thông thường đã chuyển sang Unicode trực tiếp; các escape có ý nghĩa đặc biệt được giữ nguyên. Đã chia source thành 141 module ESM, gồm controller phiên, HUD, input, nhiệm vụ, tự động hóa và 22 nhóm phương thức stage. `main.js` chỉ còn entry point 4 dòng. Đã phục hồi hơn 3.600 binding bằng tên có căn cứ, trong đó 37 hằng số lấy tên từ chính giá trị CSS / đường dẫn asset; tên còn lại suy ra từ export và call site; vẫn còn local chưa xác định tên. Xem [hướng dẫn sửa source](docs/source-recovery.md) và ánh xạ tại `evidence/recovery.json`.
 
 Three.js dùng import chuẩn `from "three"`. Import map trong `src/index.html` ánh xạ tới module npm do dev server phục vụ; build chép `three.module.js`, `three.core.js` và giấy phép MIT vào `build/dependencies/three/`. Source không chứa bản Three.js phục dựng. `npm run recover` tiếp tục giữ thư viện này là dependency.
 

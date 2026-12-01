@@ -1,9 +1,9 @@
-import { a7, r7, s7 } from "/src/ui/master-apprentice.js";
+import { JXBATTLE_STYLE, r7, s7 } from "/src/ui/master-apprentice.js";
 function createBattleScore({ readable }) {
   if (!document.getElementById("jxbattle-css")) {
     let g = document.createElement("style");
     g.id = "jxbattle-css";
-    g.textContent = a7;
+    g.textContent = JXBATTLE_STYLE;
     document.head.appendChild(g);
   }
   let jxbattleElement = document.getElementById("jxbattle");

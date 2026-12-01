@@ -1,7 +1,7 @@
-import { Fv, Ia, ma, fa, Wv } from "/src/ui/hud.js";
+import { PKMENU_STYLE, Ia, ma, fa, Wv } from "/src/ui/hud.js";
 function createCombatModeMenu({ send, getState, toast }) {
   let e = document.createElement("style");
-  e.textContent = Fv;
+  e.textContent = PKMENU_STYLE;
   document.head.appendChild(e);
   let o = document.createElement("div");
   o.id = "pkmenu";

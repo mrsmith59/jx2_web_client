@@ -286,7 +286,7 @@ var o = {
     [2, 1, 31817],
   ],
 };
-var X = "/assets/ui/page3/ca/";
+var UI_PAGE3_CA_BASE = "/assets/ui/page3/ca/";
 var J = ["#E8E2C8", "#8FCB9B", "#7EA8DE", "#E8837A", "#C9A35A"];
 var js = [
   ["info", "Thông tin"],
@@ -571,10 +571,10 @@ function createWarSeal({
     let n = `${s.g},${s.d},${s.p}`,
       t = y(s),
       a = k(s);
-    if (t) return `${X}seal${t.star}-${t.suit}.webp`;
-    if (a) return `${X}unid${a}.webp`;
+    if (t) return `${UI_PAGE3_CA_BASE}seal${t.star}-${t.suit}.webp`;
+    if (a) return `${UI_PAGE3_CA_BASE}unid${a}.webp`;
     for (let [d, p] of Object.entries(o.mats))
-      if (p.gdp === n) return `${X}${d}.webp`;
+      if (p.gdp === n) return `${UI_PAGE3_CA_BASE}${d}.webp`;
     return icon?.(s) || "";
   }
   let F = (s) => {

@@ -654,7 +654,7 @@ function createChat({
     clear: C,
   };
 }
-var Y9 = `
+var JXCHAT_STYLE = `
 #jxchat{left:calc(6px + var(--sa-l,0px));right:calc(6px + var(--sa-r,0px));top:calc(var(--cm-top,0px) + 6px + var(--sa-t,0px));
   height:calc(var(--cm-h,100dvh) - 12px - var(--sa-t,0px) - var(--sa-b,0px));max-width:760px;margin:0 auto;z-index:60}
 #jxchat .jxp-body{flex-direction:column;gap:6px;padding:2px 8px 8px;min-height:0}
@@ -693,7 +693,7 @@ function createChatWindow({
   if (!a || !r || !l) return null;
   let s = e.createElement("style");
   s.id = "jxchat-style";
-  s.textContent = Y9;
+  s.textContent = JXCHAT_STYLE;
   e.head.appendChild(s);
   let p = frame("jxchat", "Trò chuyện"),
     h = p.querySelector(".jxp-body");
@@ -897,7 +897,7 @@ function createChatWindow({
     isOpen: () => !p.hidden,
   };
 }
-var J9 = `
+var DICE_STACK_STYLE = `
 #dice-stack{position:fixed;z-index:44;left:50%;bottom:calc(150px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:flex;flex-direction:column;gap:6px;width:min(312px,calc(100vw - 16px))}
 .dice-box{display:grid;grid-template-columns:44px 1fr;gap:4px 10px;align-items:center;padding:8px 10px;border:1px solid #818387;border-radius:6px;background:rgba(21,23,27,.94);box-shadow:0 6px 18px rgba(0,0,0,.5);color:#f3f0e0;font:13px var(--lg-font)}
 .dice-box .ico{grid-row:1 / span 2;width:38px;height:38px;border:1px solid rgba(255,255,255,.35);border-radius:4px;background:rgba(200,200,200,.12);position:relative}
@@ -916,7 +916,7 @@ var Z9 = {
 function createDiceWindow({ send, escape: n, text, icon, toast }) {
   let a = document.createElement("style");
   a.id = "dice-style";
-  a.textContent = J9;
+  a.textContent = DICE_STACK_STYLE;
   document.head.appendChild(a);
   let r = document.createElement("div");
   r.id = "dice-stack";

@@ -31,7 +31,9 @@ module nằm tại `evidence/source-backups/before-module-layout.tgz`.
 | Entry point và controller ứng dụng          | `src/game/main.js`, `src/app/`                   |
 
 Đã giải **11.289 lời gọi chuỗi**, bỏ **760 alias decoder** và khôi phục hơn
-**3.600 binding** có tên mô tả. Lượt tách tiếp theo tổ chức source thành **141 module ESM**; `main.js` còn **4 dòng**.
+**3.600 binding** có tên mô tả, trong đó **37 hằng số** lấy tên trực tiếp từ giá trị
+CSS / đường dẫn asset của chính chúng. Lượt tách tiếp theo tổ chức source thành
+**141 module ESM**; `main.js` còn **4 dòng**.
 
 ## Cách phục dựng
 
@@ -47,6 +49,11 @@ module nằm tại `evidence/source-backups/before-module-layout.tgz`.
   literal. Biểu thức động không đủ căn cứ vẫn được giữ.
 - Tách subsystem theo phụ thuộc đọc **và ghi**, giữ hàm ghi cùng mutable state.
   Import / export ESM dùng tên có nghĩa; public API vốn có được giữ tên.
+- Đặt tên hằng số theo chính giá trị của nó khi giá trị đó là bằng chứng: khối CSS
+  đặt tên theo selector nó tạo kiểu (`#bigmap{...}` → `BIGMAP_STYLE`), đường dẫn
+  asset đặt tên theo thư mục/tệp đích (`/assets/ui/orig/minimap/` →
+  `UI_ORIG_MINIMAP_BASE`). Chỉ đổi khi tên chưa tồn tại trong module; export công
+  bố tên dễ đọc và importer được cập nhật qua `scope.rename`.
 - Kiểm tra source không phát sinh tên biến tự do mới so với artifact trước khi
   công nhận lượt phục dựng hoàn tất.
 
@@ -82,7 +89,7 @@ cấu trúc repository trước build. Đây là source phục dựng có thể 
 không phải bản sao xác minh của repository chưa phát hành. API, login và WebSocket
 vẫn sử dụng dịch vụ gốc thông qua proxy hiện có.
 
-Lượt kiểm chứng sau khi tách module: 27 bài test qua, 94 phép đối chiếu engine
+Lượt kiểm chứng sau khi tách module: 33 bài test qua, 94 phép đối chiếu engine
 khớp, 141 module build với source map. Cả snapshot/source/build mở màn hình
 đăng nhập và import được graph game, không có lỗi JS. Lượt kiểm tra trình duyệt
 mới ghi nhận `/api/health` bị hủy (`net::ERR_ABORTED`) ở snapshot/build, nên lệnh

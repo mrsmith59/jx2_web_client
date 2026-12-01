@@ -1438,7 +1438,7 @@ var fa = (i) => {
     t = Number(i?.pkCamp) || 1;
   return Ia.find((e) => e.mode === n && (n !== 1 || e.camp === t)) || Ia[0];
 };
-var Fv = `
+var PKMENU_STYLE = `
 #pkmenu{position:fixed;z-index:200;display:flex;flex-direction:column;gap:3px;min-width:206px;padding:6px;border:1px solid #17191d;border-radius:6px;
   background:linear-gradient(180deg,#424448,#2b2d31);box-shadow:0 0 0 1px #818387 inset,0 8px 22px rgba(0,0,0,.6)}
 #pkmenu[hidden]{display:none}
@@ -1451,4 +1451,4 @@ var Fv = `
 @media (pointer:coarse){#pkmenu kbd{display:none}#pkmenu button{min-height:38px;padding:0 12px 0 6px}}
 #pkmenu .lc{--b:#0c2a1c;--t:#7dff8a}#pkmenu .c1{--b:#f0a52a}#pkmenu .c2{--b:#f01ef0}#pkmenu .c3{--b:#16e6ef}#pkmenu .ds{--b:#141414}#pkmenu .bc{--b:#141414}
 `;
-export { Fv, Ia, ma, fa, Wv, yh, createHud };
+export { PKMENU_STYLE, Ia, ma, fa, Wv, yh, createHud };

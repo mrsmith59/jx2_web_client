@@ -1,5 +1,13 @@
 import { Pi, Fo, d1, Cs } from "/src/ui/item-panels.js";
-import { Wl, Ld, o1, Sv, xh, Bd, Nd } from "/src/ui/area-map.js";
+import {
+  UI_ORIG_MINIMAP_BASE,
+  Ld,
+  o1,
+  Sv,
+  xh,
+  Bd,
+  Nd,
+} from "/src/ui/area-map.js";
 import { Wr } from "/src/engine/bow-animation.js";
 function createMinimap({
   canvas,
@@ -15,7 +23,7 @@ function createMinimap({
 }) {
   let h = (j) => {
       let image = new Image();
-      image.src = Wl + j + ".png";
+      image.src = UI_ORIG_MINIMAP_BASE + j + ".png";
       return image;
     },
     g = null,
@@ -160,7 +168,7 @@ function createMinimap({
         ]
           .map(
             ([L, K, kt, Bt]) =>
-              `<button type="button" class="mm-arrow mm-a-${L}" data-dx="${K}" data-dy="${kt}" title="${Bt}" aria-label="${Bt}" style="--a:url(${Wl}${L}-0.png);--h:url(${Wl}${L}-1.png);--d:url(${Wl}${L}-2.png)"></button>`,
+              `<button type="button" class="mm-arrow mm-a-${L}" data-dx="${K}" data-dy="${kt}" title="${Bt}" aria-label="${Bt}" style="--a:url(${UI_ORIG_MINIMAP_BASE}${L}-0.png);--h:url(${UI_ORIG_MINIMAP_BASE}${L}-1.png);--d:url(${UI_ORIG_MINIMAP_BASE}${L}-2.png)"></button>`,
           )
           .join(""),
     );
@@ -598,7 +606,10 @@ function createMinimap({
         ["--d", 1],
       ])
         ((F.dataset[_.slice(2)] ||= F.style.getPropertyValue(_)),
-          F.style.setProperty(_, `url(${Wl}small-${et}.png)`));
+          F.style.setProperty(
+            _,
+            `url(${UI_ORIG_MINIMAP_BASE}small-${et}.png)`,
+          ));
     else
       for (let _ of ["--a", "--h", "--d"])
         F.dataset[_.slice(2)] && F.style.setProperty(_, F.dataset[_.slice(2)]);

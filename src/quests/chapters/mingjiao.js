@@ -633,21 +633,21 @@ function Ks(i, n) {
   return null;
 }
 var { A, SERIF, GOLD, PILL } = ys;
-var Eo = "/assets/ui/hud-redraw/nhiemvu/";
+var UI_HUD_REDRAW_NHIEMVU_BASE = "/assets/ui/hud-redraw/nhiemvu/";
 var y9 = [
-  [/chuyển sinh|phục sinh/i, `${Eo}b-4`],
+  [/chuyển sinh|phục sinh/i, `${UI_HUD_REDRAW_NHIEMVU_BASE}b-4`],
   [/danh vọng|thế lực|ba phe/i, `${A}t-danhvong`],
   [/khiêu chiến|vượt ải|cảnh giới|chiến cuồng/i, `${A}t-cap`],
-  [/kiếm|vũ khí|hỏa phụng/i, `${Eo}q-sword`],
-  [/ngày|tuần/i, `${Eo}q-censer`],
-  [/thú cưng/i, `${Eo}b-8`],
-  [/văn sức|trang bị|họa cạnh/i, `${Eo}b-7`],
+  [/kiếm|vũ khí|hỏa phụng/i, `${UI_HUD_REDRAW_NHIEMVU_BASE}q-sword`],
+  [/ngày|tuần/i, `${UI_HUD_REDRAW_NHIEMVU_BASE}q-censer`],
+  [/thú cưng/i, `${UI_HUD_REDRAW_NHIEMVU_BASE}b-8`],
+  [/văn sức|trang bị|họa cạnh/i, `${UI_HUD_REDRAW_NHIEMVU_BASE}b-7`],
   [/cdkey/i, `${A}t-giftcode`],
-  [/quán trọ/i, `${Eo}b-2`],
-  [/đạp xuân/i, `${Eo}b-12`],
+  [/quán trọ/i, `${UI_HUD_REDRAW_NHIEMVU_BASE}b-2`],
+  [/đạp xuân/i, `${UI_HUD_REDRAW_NHIEMVU_BASE}b-12`],
 ];
 var v9 = (i) =>
-  `${(y9.find(([n]) => n.test(i || "")) || [0, `${Eo}q-scroll`])[1]}.webp`;
+  `${(y9.find(([n]) => n.test(i || "")) || [0, `${UI_HUD_REDRAW_NHIEMVU_BASE}q-scroll`])[1]}.webp`;
 var w9 = {
   "n:1": "q-book",
   "h:system": "q-world",
@@ -1178,9 +1178,9 @@ ${en} .jxp-x{top:13px!important;right:12px!important;width:38px!important;height
 #jxtask .jxp-body{position:relative;z-index:1;padding:4px 12px 14px 10px}
 ${en} .lg-well.qj-well{border:1px solid rgba(214,170,90,.38)!important;border-radius:12px!important;background:linear-gradient(180deg,rgba(46,49,53,.97),rgba(33,36,40,.97))!important;
   box-shadow:inset 0 0 0 1px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,235,180,.07),0 4px 14px rgba(0,0,0,.45)!important}
-${en} .lg-well.qj-left{background:url(${Eo}lantern.webp) 4px bottom/62% auto no-repeat,url(${A}mtn.webp) left bottom/230% auto no-repeat,linear-gradient(180deg,rgba(46,49,53,.97),rgba(33,36,40,.97))!important}
+${en} .lg-well.qj-left{background:url(${UI_HUD_REDRAW_NHIEMVU_BASE}lantern.webp) 4px bottom/62% auto no-repeat,url(${A}mtn.webp) left bottom/230% auto no-repeat,linear-gradient(180deg,rgba(46,49,53,.97),rgba(33,36,40,.97))!important}
 ${en} .qj-right>.qj-well{position:relative}
-${en} .qj-right>.qj-well::after{content:"";position:absolute;top:-8px;right:10px;width:118px;height:118px;background:url(${Eo}scroll.webp) center/contain no-repeat;filter:drop-shadow(0 4px 6px rgba(0,0,0,.6));pointer-events:none}
+${en} .qj-right>.qj-well::after{content:"";position:absolute;top:-8px;right:10px;width:118px;height:118px;background:url(${UI_HUD_REDRAW_NHIEMVU_BASE}scroll.webp) center/contain no-repeat;filter:drop-shadow(0 4px 6px rgba(0,0,0,.6));pointer-events:none}
 ${en} .qj-msg,${en} .qj-top{position:relative;z-index:1}
 ${en} .qj-h{display:flex!important;align-items:center;gap:8px;color:#E2B866!important;font:700 12.5px/1.4 var(--lg-font)!important;letter-spacing:.06em}
 ${en} .qj-h::before{content:"◈";font-size:10px;color:#C9A04F}
@@ -1212,7 +1212,7 @@ ${en} .qj-sec{display:flex!important;align-items:center;gap:10px;min-height:36px
   clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%);background:linear-gradient(90deg,rgba(64,67,72,.95),rgba(44,47,51,.35));
   color:#F2E6C8!important;font:700 13.5px/1.3 var(--lg-font)!important;letter-spacing:.03em}
 ${en} .qj-sec::before{content:"◈";font-size:11px;color:#E2B866}
-${en} .qj-sec:is(.tc,.cn)::before{content:"";flex:none;width:24px;height:24px;background:url(${Eo}q-target.webp) center/contain no-repeat}
+${en} .qj-sec:is(.tc,.cn)::before{content:"";flex:none;width:24px;height:24px;background:url(${UI_HUD_REDRAW_NHIEMVU_BASE}q-target.webp) center/contain no-repeat}
 ${en} .qj-sec.cn::before{background-image:url(${A}t-sumon.webp)}
 ${en} .qj-sec+.qj-more{padding:10px 0 14px;text-align:center;color:#B0B3B8;font-size:14px}
 ${en} .qj-sug{display:grid;grid-template-columns:52px 54px minmax(0,1fr) auto 42px;align-items:center;gap:12px;min-height:72px;margin:0 0 8px;padding:6px 10px 6px 12px;box-sizing:border-box;
@@ -1356,7 +1356,7 @@ function Z2(
 }
 export {
   Y2,
-  Eo,
+  UI_HUD_REDRAW_NHIEMVU_BASE,
   S9,
   Ec,
   la,

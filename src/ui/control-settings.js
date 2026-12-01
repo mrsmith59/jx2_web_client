@@ -1003,7 +1003,7 @@ var mf = {
   mid: "Trang bị đã bị hỏng, cần được sửa chữa!",
   high: "Trang bị hư hỏng quá nặng, cần được sửa chữa!",
 };
-var Iw = `
+var JXWEAR_STYLE = `
 #jxwear{position:fixed;top:3px;left:calc(50% + 41px);z-index:13;width:24px;height:24px;border-radius:6px;cursor:default;
   background:rgba(20,16,10,.72);border:1px solid rgba(255,214,120,.45);box-shadow:0 1px 4px rgba(0,0,0,.5);display:none;place-items:center}
 #jxwear.on{display:grid}
@@ -1043,7 +1043,7 @@ function ff({ readable, escape: n }) {
       sync() {},
     };
   let t = document.createElement("style");
-  t.textContent = Iw;
+  t.textContent = JXWEAR_STYLE;
   document.head.appendChild(t);
   let e = document.createElement("div");
   e.id = "jxwear";

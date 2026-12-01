@@ -154,7 +154,7 @@ function zv(i, n = "") {
     ? t.head + t.body + (n ? `<p class="st-hint">${oa(n)}</p>` : "")
     : "";
 }
-var Kv = `
+var SKILL_TIP_STYLE = `
 #skill-tip{position:fixed;z-index:9999;left:0;top:0;max-width:min(300px,calc(100vw - 16px));padding:7px 9px;border:1px solid #c9a24a;border-radius:4px;
   background:rgba(13,15,19,.95);color:#f3e2b8;font:13px/1.35 var(--lg-font);pointer-events:none;box-shadow:0 2px 10px #000a}
 #skill-tip[hidden]{display:none}
@@ -249,7 +249,7 @@ function installSkillTooltips({
 }) {
   let e = doc.createElement("style");
   e.id = "skill-tip-style";
-  e.textContent = Kv;
+  e.textContent = SKILL_TIP_STYLE;
   doc.head.appendChild(e);
   let o = doc.createElement("div");
   o.id = "skill-tip";

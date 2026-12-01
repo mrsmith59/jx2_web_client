@@ -229,7 +229,8 @@ function installWorldEntryRecovery({ hub, worldStarted, getStage, getState }) {
   }, 250);
 }
 var m2 = "jx2web.login-music";
-var B8 = "/assets/audio/login-cb2-bamboo-guzheng.mp3";
+var AUDIO_LOGIN_CB2_BAMBOO_GUZHENG_PATH =
+  "/assets/audio/login-cb2-bamboo-guzheng.mp3";
 function createLoginMusic({ worldStarted }) {
   let n = false,
     t = false,
@@ -238,7 +239,7 @@ function createLoginMusic({ worldStarted }) {
     e = localStorage.getItem(m2) !== "off";
   } catch {}
   let audio = new Audio();
-  audio.src = B8;
+  audio.src = AUDIO_LOGIN_CB2_BAMBOO_GUZHENG_PATH;
   audio.loop = true;
   audio.preload = "none";
   audio.volume = 0.18;

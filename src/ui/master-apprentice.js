@@ -502,7 +502,7 @@ function createMasterApprenticePanel({
     el: l,
   };
 }
-var a7 = `
+var JXBATTLE_STYLE = `
 #jxbattle{position:fixed;top:250px;right:8px;z-index:13;display:flex;flex-direction:column;gap:5px;box-sizing:border-box;width:218px;padding:7px 9px 8px;
   border-radius:10px;background:rgb(12 13 16 / .62);border:1px solid rgb(255 255 255 / .08);pointer-events:none;
   font:600 12px/1.25 var(--lg-font, system-ui, sans-serif);text-shadow:0 1px 2px #000}
@@ -527,4 +527,4 @@ var s7 = {
   6: "Điểm Liêu:",
   7: "Kết thúc còn:",
 };
-export { a7, r7, s7, createMasterApprenticePanel };
+export { JXBATTLE_STYLE, r7, s7, createMasterApprenticePanel };

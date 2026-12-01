@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:56:30.560Z",
+  "generatedAt": "2026-12-01T10:15:04.385Z",
   "evidenceType": "Static source observations; endpoint listings do not establish authorization or runtime reachability.",
   "modules": [
     {
@@ -389,7 +389,7 @@
     },
     {
       "file": "src/automation/newbie-guide.js",
-      "bytes": 80595,
+      "bytes": 80623,
       "imports": [
         "/src/game/auto-combat.js",
         "/src/ui/item-panels.js",
@@ -535,7 +535,7 @@
     },
     {
       "file": "src/engine/audio.js",
-      "bytes": 26734,
+      "bytes": 26758,
       "imports": [
         "/src/engine/asset-loader.js",
         "/src/engine/text-codec.js"
@@ -1160,7 +1160,7 @@
     },
     {
       "file": "src/game/navigation.js",
-      "bytes": 5592,
+      "bytes": 5616,
       "imports": [
         "/src/data/faction-npc-routes.js",
         "/src/ui/tournament.js"
@@ -1200,7 +1200,7 @@
     },
     {
       "file": "src/game/status-effects.js",
-      "bytes": 22346,
+      "bytes": 22374,
       "imports": [
         "/src/engine/assets-renderer.js",
         "/src/ui/item-panels.js",
@@ -1236,7 +1236,7 @@
     },
     {
       "file": "src/input/combat-input.js",
-      "bytes": 9820,
+      "bytes": 9889,
       "imports": [
         "/src/input/mouse-bindings.js"
       ],
@@ -1471,7 +1471,7 @@
     },
     {
       "file": "src/quests/chapters/mingjiao.js",
-      "bytes": 48300,
+      "bytes": 48612,
       "imports": [
         "/src/ui/item-panels.js",
         "/src/quests/chapters/kunlun.js",
@@ -1490,7 +1490,7 @@
       ],
       "exports": [
         "Y2",
-        "Eo",
+        "UI_HUD_REDRAW_NHIEMVU_BASE",
         "S9",
         "Ec",
         "la",
@@ -1650,13 +1650,13 @@
     },
     {
       "file": "src/ui/area-map.js",
-      "bytes": 30364,
+      "bytes": 30400,
       "imports": [
         "/src/game/teleport-destinations.js",
         "/src/engine/bow-animation.js"
       ],
       "exports": [
-        "Wl",
+        "UI_ORIG_MINIMAP_BASE",
         "Ld",
         "o1",
         "Sv",
@@ -1690,7 +1690,7 @@
     },
     {
       "file": "src/ui/battle-score.js",
-      "bytes": 5306,
+      "bytes": 5330,
       "imports": [
         "/src/ui/master-apprentice.js"
       ],
@@ -1725,7 +1725,7 @@
     },
     {
       "file": "src/ui/chat.js",
-      "bytes": 28555,
+      "bytes": 28603,
       "imports": [
         "/src/ui/chat-faces.js",
         "/src/data/chat-emotes.js"
@@ -1742,7 +1742,7 @@
     },
     {
       "file": "src/ui/combat-mode.js",
-      "bytes": 2850,
+      "bytes": 2870,
       "imports": [
         "/src/ui/hud.js"
       ],
@@ -1754,7 +1754,7 @@
     },
     {
       "file": "src/ui/control-settings.js",
-      "bytes": 53557,
+      "bytes": 53577,
       "imports": [
         "/src/engine/assets-renderer.js"
       ],
@@ -1773,7 +1773,7 @@
     },
     {
       "file": "src/ui/daily-activities.js",
-      "bytes": 5391,
+      "bytes": 5413,
       "imports": [
         "/src/data/daily-activities.js",
         "/src/ui/npc-dialog.js"
@@ -1791,7 +1791,7 @@
     },
     {
       "file": "src/ui/desktop-layout.js",
-      "bytes": 7100,
+      "bytes": 7114,
       "imports": [
         "/src/ui/loading-screen.js"
       ],
@@ -1815,7 +1815,7 @@
     },
     {
       "file": "src/ui/fair-star.js",
-      "bytes": 25499,
+      "bytes": 25543,
       "imports": [
         "/src/runtime/require-shim.js"
       ],
@@ -1846,7 +1846,7 @@
     },
     {
       "file": "src/ui/hud.js",
-      "bytes": 50282,
+      "bytes": 50302,
       "imports": [
         "/src/engine/assets-renderer.js",
         "/src/game/hotbar.js",
@@ -1856,7 +1856,7 @@
         "/src/engine/bow-animation.js"
       ],
       "exports": [
-        "Fv",
+        "PKMENU_STYLE",
         "Ia",
         "ma",
         "fa",
@@ -1880,7 +1880,7 @@
     },
     {
       "file": "src/ui/item-panels.js",
-      "bytes": 707820,
+      "bytes": 708694,
       "imports": [
         "/src/ui/item-helpers.js",
         "/src/game/hotbar.js",
@@ -1926,7 +1926,7 @@
     },
     {
       "file": "src/ui/login-extras.js",
-      "bytes": 12155,
+      "bytes": 12223,
       "imports": [
         "/src/ui/loading-screen.js",
         "/src/ui/desktop-layout.js"
@@ -1941,12 +1941,12 @@
     },
     {
       "file": "src/ui/master-apprentice.js",
-      "bytes": 17098,
+      "bytes": 17122,
       "imports": [
         "/src/ui/social.js"
       ],
       "exports": [
-        "a7",
+        "JXBATTLE_STYLE",
         "r7",
         "s7",
         "createMasterApprenticePanel"
@@ -1964,7 +1964,7 @@
     },
     {
       "file": "src/ui/minimap.js",
-      "bytes": 24044,
+      "bytes": 24204,
       "imports": [
         "/src/ui/item-panels.js",
         "/src/ui/area-map.js",
@@ -1981,10 +1981,10 @@
     },
     {
       "file": "src/ui/npc-dialog.js",
-      "bytes": 23527,
+      "bytes": 23549,
       "imports": [],
       "exports": [
-        "Q3",
+        "JXDAILY_STYLE",
         "gr",
         "ng",
         "J3",
@@ -1996,7 +1996,7 @@
     },
     {
       "file": "src/ui/quest-journal.js",
-      "bytes": 21828,
+      "bytes": 21900,
       "imports": [
         "/src/quests/chapters/mingjiao.js"
       ],
@@ -2030,7 +2030,7 @@
     },
     {
       "file": "src/ui/skill-tooltips.js",
-      "bytes": 17406,
+      "bytes": 17432,
       "imports": [
         "/src/game/hotbar.js",
         "/src/engine/assets-renderer.js",
@@ -2121,7 +2121,7 @@
     },
     {
       "file": "src/ui/tester-tools.js",
-      "bytes": 46372,
+      "bytes": 46388,
       "imports": [
         "/src/ui/item-panels.js",
         "/src/game/teleport-destinations.js",
@@ -2135,19 +2135,19 @@
     },
     {
       "file": "src/ui/tournament.js",
-      "bytes": 18767,
+      "bytes": 18791,
       "imports": [
         "/src/ui/daily-activities.js"
       ],
       "exports": [
-        "h5",
+        "NAV_CHIP_STYLE",
         "p5",
         "createTournamentPanel"
       ]
     },
     {
       "file": "src/ui/war-seal.js",
-      "bytes": 41644,
+      "bytes": 41704,
       "imports": [
         "/src/ui/item-helpers.js",
         "/src/runtime/require-shim.js"

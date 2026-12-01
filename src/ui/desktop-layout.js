@@ -1,5 +1,5 @@
 import { LoadingScreen } from "/src/ui/loading-screen.js";
-var T8 = `
+var HUD_STYLE = `
 /* =========================================================================
    7. DESKTOP FULL-BLEED HUD & SETTINGS MODAL
    ========================================================================= */
@@ -146,7 +146,7 @@ function c2() {
     jxNavyElement.id = "jx-navy";
     document.head.appendChild(jxNavyElement);
   }
-  jxNavyElement.textContent = T8;
+  jxNavyElement.textContent = HUD_STYLE;
 }
 LoadingScreen.STALL_MS = 2e4;
 var loadingScreen = new LoadingScreen();

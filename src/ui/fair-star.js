@@ -107,7 +107,7 @@ var s = {
     ],
   ],
 };
-var et = "/assets/ui/page3/hc/starmap.webp";
+var UI_PAGE3_HC_STARMAP_PATH = "/assets/ui/page3/hc/starmap.webp";
 var [y, $] = s.sky;
 var rt = `
 #jxfair{left:50%;top:50%;transform:translate(-50%,-50%);width:min(1000px,calc(100vw - 12px - var(--sa-l,0px) - var(--sa-r,0px)));height:min(660px,calc(100dvh - 12px - var(--sa-t,0px) - var(--sa-b,0px)));color:#F2F3F5;font:13px/1.4 var(--lg-font)}
@@ -397,7 +397,7 @@ function createFairStar({
       v += `<button type="button" class="fs-hit ${b ? "nx" : ""}" data-star="${g}" style="left:${((r.x / y) * 100).toFixed(2)}%;top:${((r.y / $) * 100).toFixed(2)}%" aria-label="${l(o)}${b ? " · Thắp sao" : c ? " · đã thắp" : ""}" title="${l(o)}"></button>`;
     });
     let h = w != null ? s.stars[w] : null;
-    return `<div class="fs-sky"><img src="${et}" alt="Thần Long tinh đồ" draggable="false">
+    return `<div class="fs-sky"><img src="${UI_PAGE3_HC_STARMAP_PATH}" alt="Thần Long tinh đồ" draggable="false">
       <svg viewBox="0 0 ${y} ${$}" aria-hidden="true"><defs><radialGradient id="fs-glow"><stop offset="0" stop-color="#FFE6A8" stop-opacity=".75"/><stop offset=".45" stop-color="#E6C27A" stop-opacity=".32"/><stop offset="1" stop-color="#E6C27A" stop-opacity="0"/></radialGradient></defs>
       <g stroke="#E6C27A" stroke-width="3" stroke-linecap="round" opacity=".92">${e}</g>${p}</svg>${m}${v}
       ${h ? `<span class="fs-tip" style="left:${((h.x / y) * 100).toFixed(2)}%;top:${((h.y / $) * 100).toFixed(2)}%">${l(i?.stars?.[w] || h.name)}</span>` : ""}</div>`;

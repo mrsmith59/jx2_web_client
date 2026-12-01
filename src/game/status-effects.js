@@ -688,7 +688,7 @@ function pk(i, n, t = false) {
     `<b>${Zl(i.badge || "")}</b><i>${Zl(e)}</i></div>`
   );
 }
-var hk = `
+var STATUS_BAR_STYLE = `
 #status-bar { position:fixed; z-index:29; left:calc(8px + env(safe-area-inset-left, 0px)); top:calc(62px + env(safe-area-inset-top, 0px));
   display:flex; flex-direction:column; gap:3px; pointer-events:auto; max-width:204px; }
 #status-bar[hidden] { display:none; }
@@ -723,7 +723,7 @@ function createStatusBar({
   if (!document.getElementById("status-bar-css")) {
     let g = document.createElement("style");
     g.id = "status-bar-css";
-    g.textContent = hk;
+    g.textContent = STATUS_BAR_STYLE;
     document.head.appendChild(g);
   }
   let a = document.createElement("div");

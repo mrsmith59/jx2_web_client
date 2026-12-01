@@ -395,7 +395,7 @@ function Yu(i, n) {
         value: t,
       };
 }
-var Q3 = `
+var JXDAILY_STYLE = `
 #jxdaily{left:50%;top:50%;transform:translate(-50%,-50%);width:min(560px,calc(100vw - 12px));max-height:calc(100dvh - 12px);display:flex;flex-direction:column}
 #jxdaily .jxp-body{display:flex;flex-direction:column;gap:6px;padding:6px 10px 10px;min-height:0;flex:1;color:#e9eef7;font:13px/1.4 var(--lg-font)}
 .dg-tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:none}
@@ -466,4 +466,4 @@ function J3(i, n, t = new Date()) {
         ? `Mở vào ${i.week.map((l) => Y3[l % 7]).join(", ")}`
         : "";
 }
-export { Q3, gr, ng, J3, Sp, renderNpcDialog, Qu, Yu };
+export { JXDAILY_STYLE, gr, ng, J3, Sp, renderNpcDialog, Qu, Yu };

@@ -636,9 +636,9 @@ function Nd(i, n, t, e, o) {
 }
 var Bd = (i, n, t, e) =>
   e - t <= n * 2 ? (t + e) / 2 : Math.min(e - n, Math.max(t + n, i));
-var Wl = "/assets/ui/orig/minimap/";
+var UI_ORIG_MINIMAP_BASE = "/assets/ui/orig/minimap/";
 var xh = 5e3;
 var Ld = 8;
 var o1 = 10;
 var Sv = 60;
-export { Wl, Ld, o1, Sv, xh, Bd, Nd, createAreaMap };
+export { UI_ORIG_MINIMAP_BASE, Ld, o1, Sv, xh, Bd, Nd, createAreaMap };

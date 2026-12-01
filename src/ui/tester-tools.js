@@ -366,7 +366,7 @@ Cảm ơn bạn đã tham gia Closed Beta 2!`;
 }
 var Nf = "jx2.gm.tab";
 var jf = "jx2.gm.tele";
-var h6 = `
+var JXGM_STYLE = `
 #jxgm{left:50%;top:50%;transform:translate(-50%,-50%);width:min(780px,calc(100vw - 12px - var(--sa-l,0px) - var(--sa-r,0px)));
   height:min(560px,calc(100dvh - 12px - var(--sa-t,0px) - var(--sa-b,0px)))}
 #jxgm .jxp-head{height:38px}
@@ -424,7 +424,7 @@ function createTesterTools({
   if (!document.getElementById("gmw-style")) {
     let L = document.createElement("style");
     L.id = "gmw-style";
-    L.textContent = h6;
+    L.textContent = JXGM_STYLE;
     document.head.appendChild(L);
   }
   let g = frame("jxgm", "GM"),

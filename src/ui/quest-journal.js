@@ -1,6 +1,6 @@
 import {
   Y2,
-  Eo,
+  UI_HUD_REDRAW_NHIEMVU_BASE,
   S9,
   Ec,
   la,
@@ -38,7 +38,7 @@ function createQuestJournal({
   let p = frame("jxtask", "Trang nhiệm vụ"),
     h = p.querySelector(".jxp-body");
   p.querySelector(".jxp-head>b").innerHTML =
-    `<img src="${Eo}scroll.webp" alt="" draggable="false"><i class="qw-br"></i><span class="qw-ttl">Nhiệm Vụ</span>`;
+    `<img src="${UI_HUD_REDRAW_NHIEMVU_BASE}scroll.webp" alt="" draggable="false"><i class="qw-br"></i><span class="qw-ttl">Nhiệm Vụ</span>`;
   p.insertAdjacentHTML(
     "beforeend",
     '<i class="qw-cn"></i><i class="qw-cn r"></i>',
@@ -219,7 +219,7 @@ function createQuestJournal({
         (B ? ` data-fold="${a(I.key)}" aria-expanded="${j}"` : "") +
         (I.key === k ? ' aria-selected="true"' : "");
     return (
-      `<div class="qj-row${F ? " root" : ""}${I.type === 0 ? " hd" : I.type === -1 && !I.leaf ? " br" : ""}${I.key === k ? " on" : ""}" role="treeitem"${_} tabindex="0" style="--d:${I.depth}" title="${a(I.name)}">${F || B ? E9(j) : ""}${F ? `<span class="qj-ti" style="--ti:url(${Eo}${w9[I.key] || "q-scroll"}.webp)"></span>` : ""}<span class="qj-nm">${a(I.name)}</span>` +
+      `<div class="qj-row${F ? " root" : ""}${I.type === 0 ? " hd" : I.type === -1 && !I.leaf ? " br" : ""}${I.key === k ? " on" : ""}" role="treeitem"${_} tabindex="0" style="--d:${I.depth}" title="${a(I.name)}">${F || B ? E9(j) : ""}${F ? `<span class="qj-ti" style="--ti:url(${UI_HUD_REDRAW_NHIEMVU_BASE}${w9[I.key] || "q-scroll"}.webp)"></span>` : ""}<span class="qj-nm">${a(I.name)}</span>` +
       (J ? `<span class="qj-cnt">${J.n} / ${J.total}</span>` : "") +
       "</div>"
     );

@@ -439,7 +439,7 @@ function createTournamentPanel({
   return D;
 }
 var p5 = 28;
-var h5 = `
+var NAV_CHIP_STYLE = `
 #nav-chip{position:fixed;z-index:40;left:50%;top:calc(8px + env(safe-area-inset-top,0px));transform:translateX(-50%);display:flex;gap:8px;align-items:center;
   max-width:calc(100vw - 16px);padding:4px 6px 4px 12px;border-radius:16px;background:rgba(18,20,22,.88);border:1px solid rgba(255,255,255,.18);color:#f0f2f4;font:13px/1.3 system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.4)}
 #nav-chip[hidden]{display:none}
@@ -447,4 +447,4 @@ var h5 = `
 #nav-chip button{flex:none;min-height:26px;padding:0 10px;border:1px solid rgba(255,255,255,.25);border-radius:13px;background:rgba(255,255,255,.1);color:#fff;font:600 12px system-ui;touch-action:manipulation}
 @media (pointer:coarse){#nav-chip button{min-height:32px}}
 `;
-export { h5, p5, createTournamentPanel };
+export { NAV_CHIP_STYLE, p5, createTournamentPanel };

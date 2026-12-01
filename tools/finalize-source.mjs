@@ -4,6 +4,7 @@ import { organizeSource } from "./organize-source.mjs";
 import { splitStage } from "./split-stage.mjs";
 import { splitSession } from "./split-session.mjs";
 import { normalizeSourceTree } from "./unicode-source.mjs";
+import { deriveNames } from "./layout/evidence-names.mjs";
 import { auditSource } from "./audit-source.mjs";
 export async function cleanupSourceLayout(root) {
   const report = await fs
@@ -32,6 +33,7 @@ export async function finalizeSource(root) {
     ]),
   ];
   layout.unicode = await normalizeSourceTree(root);
+  layout.derivedNames = await deriveNames(root);
   layout.audit = await auditSource(root);
   if (layout.audit.newUnboundIdentifiers.length)
     throw Error(

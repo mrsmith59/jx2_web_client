@@ -22,7 +22,7 @@ var kS = {
   性感女主角: "N÷ gîi c¶m",
   娇小女主角: "KiÒu n÷",
 };
-var Bd = "assets/audio/";
+var AUDIO_BASE = "assets/audio/";
 var VS =
   "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
 var GameAudio = class {
@@ -186,7 +186,7 @@ var GameAudio = class {
       s = this.slots.find((l) => l !== a) || this.slots[0],
       n = s.el,
       currentTime = this.ctx.currentTime;
-    n.src = Bd + r;
+    n.src = AUDIO_BASE + r;
     n.loop = true;
     n.play().catch(() => {});
     this.mus = s;
@@ -217,7 +217,7 @@ var GameAudio = class {
     if (!this.buf.has(e)) {
       this.buf.set(
         e,
-        fetch(Bd + e)
+        fetch(AUDIO_BASE + e)
           .then((t) => (t.ok ? t.arrayBuffer() : Promise.reject()))
           .then((t) => this.ctx.decodeAudioData(t))
           .then((t) => {

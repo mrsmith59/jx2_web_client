@@ -1,5 +1,5 @@
 import { FACTION_NPC_ROUTES } from "/src/data/faction-npc-routes.js";
-import { h5, p5 } from "/src/ui/tournament.js";
+import { NAV_CHIP_STYLE, p5 } from "/src/ui/tournament.js";
 function ag(i, n, t = FACTION_NPC_ROUTES) {
   if (i === n) return [];
   let e = new Map([[i, null]]),
@@ -29,7 +29,7 @@ function createNavigationIndicator({
   readable,
 }) {
   let r = document.createElement("style");
-  r.textContent = h5;
+  r.textContent = NAV_CHIP_STYLE;
   document.head.appendChild(r);
   let l = document.createElement("div");
   l.id = "nav-chip";

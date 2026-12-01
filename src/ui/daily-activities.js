@@ -1,5 +1,5 @@
 import { DAILY_ACTIVITIES } from "/src/data/daily-activities.js";
-import { Q3, gr, ng, J3, Sp } from "/src/ui/npc-dialog.js";
+import { JXDAILY_STYLE, gr, ng, J3, Sp } from "/src/ui/npc-dialog.js";
 function createDailyActivities({
   frame,
   getState,
@@ -9,7 +9,7 @@ function createDailyActivities({
   toast,
 }) {
   let r = document.createElement("style");
-  r.textContent = Q3;
+  r.textContent = JXDAILY_STYLE;
   document.head.appendChild(r);
   let l = frame("jxdaily", "Hướng dẫn hằng ngày"),
     d = l.querySelector(".jxp-body"),

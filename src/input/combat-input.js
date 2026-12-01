@@ -192,7 +192,7 @@ var ju = [
   "lock-item",
   "unlock-item",
 ];
-var Eu = "/assets/ui/hud-redraw/cursor/";
+var UI_HUD_REDRAW_CURSOR_BASE = "/assets/ui/hud-redraw/cursor/";
 var D3;
 var Hu = () =>
   (D3 ??= !!globalThis.CSS?.supports?.(
@@ -201,7 +201,7 @@ var Hu = () =>
   ));
 var fl = (i) => {
   let [n, t] = _3[i],
-    e = Eu + ju[i];
+    e = UI_HUD_REDRAW_CURSOR_BASE + ju[i];
   return `${Hu() ? `-webkit-image-set(url(${e}.webp) 1x, url(${e}@2x.webp) 2x) ${n} ${t}, ` : ""}url(${e}.webp) ${n} ${t}, url(/assets/ui/orig/cursor/${i}.png) ${n} ${t}, auto`;
 };
 function qu({
@@ -251,7 +251,7 @@ html.jxcur body.lock-picking.unlock-picking #fbag .jx-slot.full{cursor:var(--jxc
   t?.addEventListener?.("change", a);
   if (t?.matches && n.Image)
     for (let r of new Set(Object.values(na)))
-      new n.Image().src = `${Eu}${ju[r]}${(n.devicePixelRatio || 1) > 1 && Hu() ? "@2x" : ""}.webp`;
+      new n.Image().src = `${UI_HUD_REDRAW_CURSOR_BASE}${ju[r]}${(n.devicePixelRatio || 1) > 1 && Hu() ? "@2x" : ""}.webp`;
 }
 function bp(i, n, t) {
   let e = i

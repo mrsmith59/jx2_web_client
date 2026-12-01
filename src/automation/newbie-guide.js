@@ -973,7 +973,7 @@ function Cx(i, n) {
           steps: Vh(o, e),
         };
 }
-var y7 = `
+var QUESTTRACK_STYLE = `
 #questtrack.ng{gap:4px;cursor:default;pointer-events:auto}
 #questtrack.ng .ng-h{display:flex;align-items:center;gap:4px}
 #questtrack.ng .ng-h b{flex:1}
@@ -1017,7 +1017,7 @@ function createNewbieGuide({
   fightAutoQuest = null,
 }) {
   let f = document.createElement("style");
-  f.textContent = y7;
+  f.textContent = QUESTTRACK_STYLE;
   document.head.appendChild(f);
   let w = document.createElement("div");
   w.id = "questtrack";
