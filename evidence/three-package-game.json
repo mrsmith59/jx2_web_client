@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-01T07:58:47.780Z",
+  "diagnosticsStartedAt": "2026-12-01T07:57:50.463Z",
+  "revision": "186",
+  "map": 200,
+  "mapLoaded": true,
+  "mapLoading": false,
+  "mapError": null,
+  "rendererUsesNpmPackage": true,
+  "sceneUsesSamePackage": true,
+  "websocketReadyState": 1,
+  "websocketFrames": 1419,
+  "errors": [],
+  "dependencyRequests": [
+    {
+      "path": "/dependencies/three/three.module.js",
+      "status": 200
+    },
+    {
+      "path": "/dependencies/three/three.core.js",
+      "status": 200
+    }
+  ]
+}

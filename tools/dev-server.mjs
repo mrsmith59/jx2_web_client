@@ -4,6 +4,7 @@ import { promises as fs, createReadStream } from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { AssetStore, assetPath } from "./asset-store.mjs";
+import { browserDependencyFiles } from "./browser-dependencies.mjs";
 
 export const ORIGINAL_ORIGIN = "https://webgame.volam2us.com";
 const project = path.resolve(import.meta.dirname, "..");
@@ -253,6 +254,12 @@ export function createDevServer({
           root,
           "build",
           pathname === "/" ? "index.html" : pathname,
+        );
+      else if (mode === "source" && browserDependencyFiles.has(pathname))
+        file = path.join(
+          root,
+          "node_modules",
+          browserDependencyFiles.get(pathname),
         );
       else if (pathname === "/")
         file = path.join(

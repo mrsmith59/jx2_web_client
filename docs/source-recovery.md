@@ -27,11 +27,11 @@ module nằm tại `evidence/source-backups/before-module-layout.tgz`.
 | Giao diện hành trang và item                | `src/ui/item-panels.js`                          |
 | Màn hình tải, menu thao tác                 | `src/ui/loading-screen.js`, `action-menu.js`     |
 | Đích dịch chuyển và catalog tĩnh            | `src/game/teleport-destinations.js`, `src/data/` |
-| Three.js r186 phát hành kèm game            | `src/vendor/three-r186.js`                       |
+| Three.js r186 từ npm                        | `package.json`: `three@0.186.0`                  |
 | Entry point và controller ứng dụng          | `src/game/main.js`, `src/app/`                   |
 
 Đã giải **11.289 lời gọi chuỗi**, bỏ **760 alias decoder** và khôi phục hơn
-**3.600 binding** có tên mô tả. Lượt tách tiếp theo tổ chức source thành **142 module ESM**; `main.js` còn **4 dòng**.
+**3.600 binding** có tên mô tả. Lượt tách tiếp theo tổ chức source thành **141 module ESM**; `main.js` còn **4 dòng**.
 
 ## Cách phục dựng
 
@@ -82,10 +82,11 @@ cấu trúc repository trước build. Đây là source phục dựng có thể 
 không phải bản sao xác minh của repository chưa phát hành. API, login và WebSocket
 vẫn sử dụng dịch vụ gốc thông qua proxy hiện có.
 
-Lượt kiểm chứng sau khi tách module: 25 bài test qua, 91 phép đối chiếu engine
-khớp, 142 module build với source map. Cả snapshot/source/build mở màn hình
-đăng nhập và import được graph game, không có lỗi JS hay request thất bại trong
-phạm vi kiểm tra trước đăng nhập. Phiên tài khoản test hiện có vào Biện Kinh
+Lượt kiểm chứng sau khi tách module: 27 bài test qua, 94 phép đối chiếu engine
+khớp, 141 module build với source map. Cả snapshot/source/build mở màn hình
+đăng nhập và import được graph game, không có lỗi JS. Lượt kiểm tra trình duyệt
+mới ghi nhận `/api/health` bị hủy (`net::ERR_ABORTED`) ở snapshot/build, nên lệnh
+`test:browser` chưa qua hoàn toàn; chi tiết ở `evidence/three-package-check.json`. Phiên tài khoản test hiện có vào Biện Kinh
 (map 200), mở Hành trang / Bản thân / Kỹ năng, nhận dữ liệu WebSocket và không
 ghi nhận JS error trong khoảng theo dõi. Model p0 trả 200, đúng 15.212 byte và
 hash gốc. Chi tiết: `evidence/source-layout-account-game.json`,
@@ -126,3 +127,16 @@ Các escape điều khiển như `\n`, biểu thức regex và raw của tagged 
 được giữ khi cần để không đổi ý nghĩa. Bản đồ tách file và ánh xạ tên được lưu
 trong `evidence/source-layout.json`. Pipeline tại `tools/finalize-source.mjs`
 được gọi tự động từ `npm run recover`.
+
+## Dependency Three.js
+
+`three` được ghim chính xác ở `0.186.0`, cùng revision 186 với artifact.
+Các module engine import trực tiếp từ `"three"`; không còn `src/vendor/three-r186.js`.
+`src/index.html` khai báo import map tới `/dependencies/three/three.module.js`.
+Dev server chỉ phục vụ các file npm trong danh sách cho phép; build chép hai
+module ESM và giấy phép MIT vào `build/dependencies/three/`, nên bản build không
+cần truy cập `node_modules` khi chạy. Không dùng CDN.
+
+Pipeline bỏ phần Three.js nhúng trong bundle và tạo import package qua
+`tools/three-dependency.mjs`. Kiểm tra đối chiếu bao gồm revision, toàn bộ
+`ShaderChunk` và mã shader trong `ShaderLib` với bản thư viện phát hành kèm game.

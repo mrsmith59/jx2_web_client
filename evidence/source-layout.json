@@ -3617,11 +3617,6 @@
       "templates": 0
     },
     {
-      "file": "src/vendor/three-r186.js",
-      "strings": 0,
-      "templates": 0
-    },
-    {
       "file": "src/workers/sheet-worker.js",
       "strings": 0,
       "templates": 0
@@ -3631,5 +3626,5 @@
     "newUnboundIdentifiers": [],
     "originalGlobalNames": 257
   },
-  "checkedAt": "2026-12-01T07:40:09.139Z"
+  "checkedAt": "2026-12-01T07:54:23.728Z"
 }

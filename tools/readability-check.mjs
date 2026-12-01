@@ -52,7 +52,7 @@ try {
       contentType: "text/javascript",
       body:
         source.replaceAll('"./c-KRBFJWXH.js"', '"/dist/c-KRBFJWXH.js"') +
-        `\nexport {Bf as readBinaryContainer,Cd as loadJxmModel,Js as decodeSealedPack,Xf as xorSealedPayload,WT as evaluateSkillCurve,XT as calculateSkillFrames,Zs as decodeLegacyText,Jc as encodeLegacyText,ea as decodeGbk};`,
+        `\nexport {Te as THREE,Bf as readBinaryContainer,Cd as loadJxmModel,Js as decodeSealedPack,Xf as xorSealedPayload,WT as evaluateSkillCurve,XT as calculateSkillFrames,Zs as decodeLegacyText,Jc as encodeLegacyText,ea as decodeGbk};`,
     }),
   );
   for (const [file, exposed] of [
@@ -196,10 +196,31 @@ try {
           newModel = await models.loadJxmModel("p0");
         compare("p0 JXM metadata and every typed array", oldModel, newModel);
       }
-      // Verify actual Three.js object behavior after namespace-based symbol recovery.
-      const three = await import("/src/vendor/three-r186.js");
-      const v = new three.THREE.Vector3(2, 3, 4).applyMatrix4(
-        new three.THREE.Matrix4().makeTranslation(5, -1, 7),
+      // Check the pinned npm dependency against the library shipped with the game.
+      const three = await import("three");
+      compare("Three revision", three.REVISION, original.THREE.REVISION);
+      compare(
+        "Three shader chunks",
+        three.ShaderChunk,
+        original.THREE.ShaderChunk,
+      );
+      compare(
+        "Three shader library source",
+        Object.fromEntries(
+          Object.entries(three.ShaderLib).map(([k, v]) => [
+            k,
+            [v.vertexShader, v.fragmentShader],
+          ]),
+        ),
+        Object.fromEntries(
+          Object.entries(original.THREE.ShaderLib).map(([k, v]) => [
+            k,
+            [v.vertexShader, v.fragmentShader],
+          ]),
+        ),
+      );
+      const v = new three.Vector3(2, 3, 4).applyMatrix4(
+        new three.Matrix4().makeTranslation(5, -1, 7),
       );
       compare("Three Vector3 + Matrix4", [v.x, v.y, v.z], [7, 2, 11]);
       return comparisons;

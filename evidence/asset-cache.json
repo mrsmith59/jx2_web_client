@@ -1,8 +1,15 @@
 {
   "origin": "https://webgame.volam2us.com",
-  "updatedAt": "2026-12-01T07:10:43.670Z",
+  "updatedAt": "2026-12-01T07:56:10.127Z",
   "coverage": "Successful static assets only; journal retains cross-process updates. API/session data is never cached.",
   "files": [
+    {
+      "path": "/api/map-chunk",
+      "status": 403,
+      "error": "OUT_OF_AOI",
+      "checkedAt": "2026-12-01T07:51:26.207Z",
+      "kind": "api-access"
+    },
     {
       "path": "/api/map-meta",
       "status": 403,
@@ -310257,6 +310264,165 @@
       "downloadedAt": "2026-12-01T06:48:02.781Z"
     },
     {
+      "path": "/assets/skill/364.webp",
+      "status": 200,
+      "bytes": 12514,
+      "sha256": "7ff93e1bc8f84e7a2764b37b0df677d094d5a70653ea3b0cd3c5f5eddff9d8eb",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:50:24.407Z"
+    },
+    {
+      "path": "/assets/skill/365.webp",
+      "status": 200,
+      "bytes": 11270,
+      "sha256": "0a00999a70c5dc041f14d4c480e8f9769e87947fd53f0d5bc857e5ab6fd80183",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:50:26.754Z"
+    },
+    {
+      "path": "/assets/skill/366.webp",
+      "status": 200,
+      "bytes": 12340,
+      "sha256": "d563e04b0f447e2e1986b5829c61a205246e597af7e53b1134478e7809203b1c",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:45:43.853Z"
+    },
+    {
+      "path": "/assets/skill/367.webp",
+      "status": 200,
+      "bytes": 12862,
+      "sha256": "24d238000fdf1090e8a5f235d1edb47f81184730cac4571c9888d94db9dd9417",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:45:43.548Z"
+    },
+    {
+      "path": "/assets/skill/368.webp",
+      "status": 200,
+      "bytes": 12116,
+      "sha256": "12515293e03a73cb206f3cde9085c4bde09ad845491b98e675db171b36a45c1d",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:45:42.147Z"
+    },
+    {
+      "path": "/assets/skill/369.webp",
+      "status": 200,
+      "bytes": 12864,
+      "sha256": "49122a5e7940ec6441d072c11115731ffbb2a3a5ccfbf128e70a760f8852707f",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:45:43.881Z"
+    },
+    {
+      "path": "/assets/skill/370.webp",
+      "status": 200,
+      "bytes": 14250,
+      "sha256": "997b75e2322902ef7c945850712300a423feae06ecfec842b26235bd7f7a9f8a",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:50:25.195Z"
+    },
+    {
+      "path": "/assets/skill/371.webp",
+      "status": 200,
+      "bytes": 11840,
+      "sha256": "1f5531e0fe18f38d25eedcd571d27baaf6af6cf7525ae7cd23b946a310374f69",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:45:43.368Z"
+    },
+    {
+      "path": "/assets/skill/372.webp",
+      "status": 200,
+      "bytes": 12470,
+      "sha256": "7b2e9092bffca86ffaf69c700a143b453f26ec045459fd6ff239cfd6c18fa74b",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:45:45.045Z"
+    },
+    {
+      "path": "/assets/skill/373.webp",
+      "status": 200,
+      "bytes": 12706,
+      "sha256": "af9f67cbf2bb1f1269c1280986e5fdac3a15a0e1b9807b34ec2631961a237700",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:45:42.910Z"
+    },
+    {
+      "path": "/assets/skill/374.webp",
+      "status": 200,
+      "bytes": 12180,
+      "sha256": "c2bd410bdeb61e17a41d9734881cf680844b86f30f0d59850540ce32906306eb",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:45:44.108Z"
+    },
+    {
+      "path": "/assets/skill/375.webp",
+      "status": 200,
+      "bytes": 13774,
+      "sha256": "0bb13db108c8e30870d56ef8c30ffab599b4772f7eb01488352ee133dee23725",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:50:23.618Z"
+    },
+    {
+      "path": "/assets/skill/376.webp",
+      "status": 200,
+      "bytes": 12454,
+      "sha256": "bd66d8e2369a92d03f6407b0a782ee6bfe41c7af0527c6e708aa78041a252093",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:50:23.116Z"
+    },
+    {
+      "path": "/assets/skill/377.webp",
+      "status": 200,
+      "bytes": 14150,
+      "sha256": "e82b539f41156fb7da583687f5a3e9a83d645674dfcfad5bc1c7e0b26a7757a7",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:50:22.994Z"
+    },
+    {
+      "path": "/assets/skill/601.webp",
+      "status": 404,
+      "error": "NOT_FOUND",
+      "checkedAt": "2026-12-01T07:46:50.495Z",
+      "kind": "asset"
+    },
+    {
+      "path": "/assets/skill/76.webp",
+      "status": 200,
+      "bytes": 5882,
+      "sha256": "1a35b21b0e8920d3d9ba68fa6641ddda01b986f05478b5e83f713ffe9e39b66f",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:54:08.755Z"
+    },
+    {
+      "path": "/assets/skill/775.webp",
+      "status": 200,
+      "bytes": 15054,
+      "sha256": "fbf251d65937a06b32aac12e20fe1c69341bdc66a0ee9e8fa6de106858b3464e",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:50:21.498Z"
+    },
+    {
+      "path": "/assets/skill/78.webp",
+      "status": 200,
+      "bytes": 6188,
+      "sha256": "44e119a8f5937ee41fd95b5a5c2db89bf87c870bfe7925031e8f0c5a59d4b66d",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:54:16.330Z"
+    },
+    {
+      "path": "/assets/skill/79.webp",
+      "status": 200,
+      "bytes": 7004,
+      "sha256": "c7136e4cbb142e5d955d12948ad1975e302af74915ea043fc9a03c0c28702a10",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:54:14.279Z"
+    },
+    {
+      "path": "/assets/skill/80.webp",
+      "status": 200,
+      "bytes": 7552,
+      "sha256": "a48a4dacdfc57ee793ad4d317ec885417517317832b5a5128cec41e47966e4a2",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:54:10.305Z"
+    },
+    {
       "path": "/assets/skill/81.webp",
       "status": 200,
       "bytes": 9638,
@@ -310265,12 +310431,28 @@
       "downloadedAt": "2026-12-01T06:29:05.087Z"
     },
     {
+      "path": "/assets/skill/82.webp",
+      "status": 200,
+      "bytes": 10826,
+      "sha256": "09c0a82ca5edb3928a59674e99cbf15fa31fe2dd23f33a5e07e3c04174636113",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:54:08.303Z"
+    },
+    {
       "path": "/assets/skill/83.webp",
       "status": 200,
       "bytes": 9732,
       "sha256": "cf6f16b21cba9239dfc4a1874f51013ce3d155a6b8e4ee221771745eb69bd9e3",
       "contentType": "image/webp",
       "downloadedAt": "2026-12-01T06:29:05.111Z"
+    },
+    {
+      "path": "/assets/skill/84.webp",
+      "status": 200,
+      "bytes": 11008,
+      "sha256": "a9f4352b648ebe2b8e1f95df0821e05002c2283ff115d9ec46bd2b0c33ae49d6",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:54:16.038Z"
     },
     {
       "path": "/assets/skill/85.webp",
@@ -356721,10 +356903,13 @@
     },
     {
       "path": "/assets/spr/3512432316.png",
-      "status": 404,
-      "error": "NOT_FOUND",
+      "status": 200,
       "checkedAt": "2026-12-01T04:42:04.620Z",
-      "kind": "asset"
+      "kind": "asset",
+      "bytes": 11266,
+      "sha256": "a6dc89556ea5104b2096a576f94b7a9246bbc476f25aa52d61b6808a3e273e47",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:54:12.053Z"
     },
     {
       "path": "/assets/spr/3512432316.webp",
@@ -359937,10 +360122,13 @@
     },
     {
       "path": "/assets/spr/3877401240.png",
-      "status": 404,
-      "error": "NOT_FOUND",
+      "status": 200,
       "checkedAt": "2026-12-01T04:42:25.820Z",
-      "kind": "asset"
+      "kind": "asset",
+      "bytes": 13020,
+      "sha256": "ec0a9e16a860097093e17c87ed45a789591acd4827dc40566f9c882b7f55ba31",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:41:32.916Z"
     },
     {
       "path": "/assets/spr/3877401240.webp",
@@ -404061,6 +404249,14 @@
       "downloadedAt": "2026-12-01T06:27:47.780Z"
     },
     {
+      "path": "/assets/ui/hud-redraw/inventory-hud-ivory-v1/bag/sort-2.webp",
+      "status": 200,
+      "bytes": 1330,
+      "sha256": "ff83a99b899c9ec04b2046f9073f446b380e01d5f6209be3da92258dc721b6c8",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:40:29.033Z"
+    },
+    {
       "path": "/assets/ui/hud-redraw/inventory-hud-ivory-v1/bag/split-0.webp",
       "status": 200,
       "bytes": 1168,
@@ -404075,6 +404271,14 @@
       "sha256": "8e332314a5e50df1c40e223cff7798653bd7f87b7360c0f8d29659bbf3750feb",
       "contentType": "image/webp",
       "downloadedAt": "2026-12-01T06:27:47.846Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/inventory-hud-ivory-v1/bag/stall-2.webp",
+      "status": 200,
+      "bytes": 1264,
+      "sha256": "8a6bd03cd9e9445cae8d6898e44c866b3a4f0c07ffa4611afb34389054534014",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:57.502Z"
     },
     {
       "path": "/assets/ui/hud-redraw/inventory-hud-ivory-v1/bag/wardrobe-0.webp",
@@ -404117,12 +404321,28 @@
       "downloadedAt": "2026-12-01T06:27:47.805Z"
     },
     {
+      "path": "/assets/ui/hud-redraw/inventory-hud-ivory-v1/main-bar/inventory-2.webp",
+      "status": 200,
+      "bytes": 1210,
+      "sha256": "70fb77723c2d19de0f71e708c94f64e532934ec0db1b16467c5ca9c360007f66",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:40:29.228Z"
+    },
+    {
       "path": "/assets/ui/hud-redraw/main-bar/battlefield-0.webp",
       "status": 200,
       "bytes": 1026,
       "sha256": "264673f2ba92d5e4eac9375ab53f7f873dab2ec21d163082c18f02b3290c1bc7",
       "contentType": "image/webp",
       "downloadedAt": "2026-12-01T06:28:57.034Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/battlefield-1.webp",
+      "status": 200,
+      "bytes": 918,
+      "sha256": "a70c3a2edba89a075827728cc50a782c062a06704e92e4709f539ca9fdfda4d9",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:21.113Z"
     },
     {
       "path": "/assets/ui/hud-redraw/main-bar/battlefield-2.webp",
@@ -404139,6 +404359,14 @@
       "sha256": "cbf9dbbbb9831cbd0e2bf53574d8919a92117463379e1b8258f8072a07def0c0",
       "contentType": "image/webp",
       "downloadedAt": "2026-12-01T03:33:42.517Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/character-1.webp",
+      "status": 200,
+      "bytes": 834,
+      "sha256": "7d2d4c8ca5cf3491083d358d90f6d329855d2411f6b818391633c7d88b376603",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:15:01.657Z"
     },
     {
       "path": "/assets/ui/hud-redraw/main-bar/character-2.webp",
@@ -404205,6 +404433,14 @@
       "downloadedAt": "2026-12-01T06:28:57.739Z"
     },
     {
+      "path": "/assets/ui/hud-redraw/main-bar/gm-1.webp",
+      "status": 200,
+      "bytes": 860,
+      "sha256": "4bc76f7d26ce380c45e0230df3bc3f2b0facdba371484a79dea0316be6953e47",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:41:15.829Z"
+    },
+    {
       "path": "/assets/ui/hud-redraw/main-bar/gm-2.webp",
       "status": 200,
       "bytes": 804,
@@ -404259,6 +404495,14 @@
       "sha256": "f06a72c95ea7f9ff955896c754421f6387f91ec4bb98a5613aefdb52b9958dba",
       "contentType": "image/webp",
       "downloadedAt": "2026-12-01T06:28:57.029Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/main-bar/party-1.webp",
+      "status": 200,
+      "bytes": 696,
+      "sha256": "1c21c435447c9625707166eb67c885a330dd6825e4b27a11416e7a86cb12295d",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:16:10.652Z"
     },
     {
       "path": "/assets/ui/hud-redraw/main-bar/party-2.webp",
@@ -404397,6 +404641,14 @@
       "downloadedAt": "2026-12-01T03:33:42.678Z"
     },
     {
+      "path": "/assets/ui/hud-redraw/mm-flag-2.webp",
+      "status": 200,
+      "bytes": 312,
+      "sha256": "8f62a528ca673c9f86beadc6d7eb37f3deb4f5975538889d7d18625138aacce4",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:15:11.315Z"
+    },
+    {
       "path": "/assets/ui/hud-redraw/mm-large-0.webp",
       "status": 200,
       "bytes": 678,
@@ -404475,6 +404727,118 @@
       "sha256": "4589e964fbb4bdcde689de9745f9703066eda698b9fe021c353d4713ac1b25bb",
       "contentType": "image/webp",
       "downloadedAt": "2026-12-01T06:47:50.952Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/blossom.webp",
+      "status": 200,
+      "bytes": 27892,
+      "sha256": "820862024c99bbec962f805ff291b2bd65b17f728f01b47065237e94370f3fa0",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:30.424Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/cloud.webp",
+      "status": 200,
+      "bytes": 7700,
+      "sha256": "cb44ffafd698525dfbb4efdf3fbc2a2c537a76c1c0edbbbaecec647d7dfd810c",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:31.280Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/coin.webp",
+      "status": 200,
+      "bytes": 4072,
+      "sha256": "1d21aea486db13dd5686c0baf00bb1e51d340cf3a9190259d975a397cdceda1f",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:31.194Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/n-1.webp",
+      "status": 200,
+      "bytes": 4672,
+      "sha256": "e71f04c0d29fb87e97cd57d83bed76163c2178afd831fccc0073bd6e180873be",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:31.177Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/n-12.webp",
+      "status": 200,
+      "bytes": 4366,
+      "sha256": "c6545e46bc778b63a57f614f4aec110dedc766ef3bd9e3b5a9503a3fcf91dc0a",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:31.250Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/n-2.webp",
+      "status": 200,
+      "bytes": 3814,
+      "sha256": "5cd5c73f273742b57da48fb2249b56e8ff6f593fa05bd179e0b703f237f7e1c7",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:31.308Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/n-3.webp",
+      "status": 200,
+      "bytes": 4264,
+      "sha256": "48cab114a4e90c21d891abea03158cac27ff748ea9afc4c496333f56a57ea942",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:31.258Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/n-5.webp",
+      "status": 200,
+      "bytes": 4976,
+      "sha256": "533b45d85c1306f7633c1751be5fae453b12eeeaff41b6a66464d0f6a9321d5b",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:31.263Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/n-6.webp",
+      "status": 200,
+      "bytes": 4500,
+      "sha256": "199d61171962d4ff45fc7b741b3e6c10e39bc53f8510a019ddaddb55a282baeb",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:31.251Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/n-7.webp",
+      "status": 200,
+      "bytes": 4798,
+      "sha256": "8f442cde6dac071252036cd543054efb5f8d15efb4348a1e52367032a506baa8",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:31.148Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/n-8.webp",
+      "status": 200,
+      "bytes": 4730,
+      "sha256": "96c4a448db81f088371ea15abb51011b943ce326fce7672f2bac3f8adb1379c3",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:31.234Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/n-9.webp",
+      "status": 200,
+      "bytes": 5930,
+      "sha256": "e0ce1ace20e3f334eb4efd6b83e333b4f52369500302e4c23f36e047f4247766",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:31.178Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/ngc-scene.webp",
+      "status": 200,
+      "bytes": 10484,
+      "sha256": "a62cfe2a6c17034271974a39974b8e2cae93818c3e3fd61c6400a28d95318df9",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:30.391Z"
+    },
+    {
+      "path": "/assets/ui/hud-redraw/ngucac/pedestal.webp",
+      "status": 200,
+      "bytes": 74782,
+      "sha256": "ed1e6bd6d76f5a28553f329efc903f9d0c84836e68c8111a7583279d81288332",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:31:32.961Z"
     },
     {
       "path": "/assets/ui/hud-redraw/nhiemvu/lantern.webp",
@@ -404717,12 +405081,28 @@
       "downloadedAt": "2026-12-01T06:27:10.176Z"
     },
     {
+      "path": "/assets/ui/orig/cursor/22.png",
+      "status": 200,
+      "bytes": 2728,
+      "sha256": "dd7e82ae49a72e72fd8ebb6a61e5c1699ea5bff2cfccd8ceda27dc00a6fc44b4",
+      "contentType": "image/png",
+      "downloadedAt": "2026-12-01T07:45:58.756Z"
+    },
+    {
       "path": "/assets/ui/orig/cursor/3.png",
       "status": 200,
       "bytes": 1950,
       "sha256": "77bbca4ff0e40d89557044acbe6c41e5c3b0073cae89ffacaea1e7592a3e1d11",
       "contentType": "image/png",
       "downloadedAt": "2026-12-01T06:34:52.327Z"
+    },
+    {
+      "path": "/assets/ui/orig/cursor/9.png",
+      "status": 200,
+      "bytes": 1384,
+      "sha256": "17839ab403f00d5beef9ed99b30deb2edde7d21c0511453f70a21aa9121ab975",
+      "contentType": "image/png",
+      "downloadedAt": "2026-12-01T07:14:23.994Z"
     },
     {
       "path": "/assets/ui/orig/minimap/arrow-0.png",
@@ -404909,6 +405289,14 @@
       "downloadedAt": "2026-12-01T06:39:51.198Z"
     },
     {
+      "path": "/assets/ui/orig/slots-gray/jewel1.webp",
+      "status": 200,
+      "bytes": 18318,
+      "sha256": "16de1cd25d82d5a19e23a7c12a3e6b0096690ac8d07b15327e7b949e3b609e92",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:15:01.776Z"
+    },
+    {
       "path": "/assets/ui/orig/slots-gray/jewel2.webp",
       "status": 200,
       "bytes": 15648,
@@ -404939,6 +405327,14 @@
       "sha256": "d222e2478431dc460b639812a99e912cc3af6220f407967767e09e52f2a813a8",
       "contentType": "image/webp",
       "downloadedAt": "2026-12-01T06:39:51.145Z"
+    },
+    {
+      "path": "/assets/ui/orig/slots-gray/shoe.webp",
+      "status": 200,
+      "bytes": 19822,
+      "sha256": "c8896c5d2069766da541d72dfa83ac9027be96cba8775704d798b919fdcf10ad",
+      "contentType": "image/webp",
+      "downloadedAt": "2026-12-01T07:15:01.747Z"
     },
     {
       "path": "/assets/ui/page3/collection/body-1.webp",

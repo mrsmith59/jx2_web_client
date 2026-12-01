@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-01T07:41:55.400Z",
+  "testedAt": "2026-12-01T07:56:28.404Z",
   "credentialsUsed": false,
   "accountOrCharacterCreated": false,
   "comparisons": [
@@ -361,6 +361,18 @@
     },
     {
       "name": "p0 JXM metadata and every typed array",
+      "equal": true
+    },
+    {
+      "name": "Three revision",
+      "equal": true
+    },
+    {
+      "name": "Three shader chunks",
+      "equal": true
+    },
+    {
+      "name": "Three shader library source",
       "equal": true
     },
     {

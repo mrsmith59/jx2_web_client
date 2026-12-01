@@ -1,6 +1,7 @@
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import { transform } from "esbuild";
+import { copyBrowserDependencies } from "./browser-dependencies.mjs";
 const root = path.resolve(import.meta.dirname, "..");
 const destination = path.join(root, "build");
 await fs.mkdir(destination, { recursive: true });
@@ -29,6 +30,7 @@ await fs.cp(path.join(root, "src"), path.join(destination, "src"), {
 });
 const html = await fs.readFile(path.join(root, "src/index.html"), "utf8");
 await fs.writeFile(path.join(destination, "index.html"), html);
+await copyBrowserDependencies(root, destination);
 let count = 0;
 async function visit(directory) {
   for (const entry of await fs.readdir(directory, { withFileTypes: true })) {

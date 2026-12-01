@@ -19,6 +19,8 @@ import {
 import { relinkSource } from "./relink-source.mjs";
 import { auditSource } from "./audit-source.mjs";
 import { cleanupSourceLayout, finalizeSource } from "./finalize-source.mjs";
+import { withBrowserImports } from "./browser-dependencies.mjs";
+import { externalizeThree } from "./three-dependency.mjs";
 
 const traverse = traverseModule.default ?? traverseModule;
 const generate = generateModule.default ?? generateModule;
@@ -28,6 +30,8 @@ const banner =
 await cleanupSourceLayout(root);
 const manifest = [];
 const subsystems = [];
+const dependencies = [];
+await fs.rm(path.join(root, "src/vendor/three-r186.js"), { force: true });
 async function write(relative, code) {
   const target = path.join(root, "src", relative);
   await fs.mkdir(path.dirname(target), { recursive: true });
@@ -79,15 +83,7 @@ for (const [file, output] of Object.entries(modules)) {
     });
   }
   if (output === "engine/assets-renderer.js") {
-    const all = topLevelNames(ast),
-      start = all.indexOf("THREE"),
-      end = all.indexOf("WebGLRenderer");
-    if (start < 0 || end < start) throw Error("Three.js boundary missing");
-    await extract("vendor/three-r186.js", [
-      "defineProperty",
-      "defineExports",
-      ...all.slice(start, end + 1),
-    ]);
+    dependencies.push(externalizeThree(ast));
     const textNames = topLevelNames(ast),
       textStart = textNames.indexOf("TCVN3_CHARACTERS"),
       textEnd = textNames.indexOf("decodeGbk");
@@ -272,7 +268,7 @@ if (audit.newUnboundIdentifiers.length)
 let html = await fs.readFile(path.join(root, "public/index.html"), "utf8");
 for (const [file, output] of Object.entries(modules))
   html = html.replaceAll("/dist/" + file, "/src/" + output);
-await write("index.html", html);
+await write("index.html", withBrowserImports(html));
 await fs.writeFile(
   path.join(root, "evidence/recovery.json"),
   JSON.stringify(
@@ -280,6 +276,7 @@ await fs.writeFile(
       mode: "Static plain/RC4 string decoding, scope-aware symbol recovery, syntax normalization, named ESM links and subsystem extraction",
       modules: manifest,
       subsystems,
+      dependencies,
       relinked,
       audit,
       layout: {

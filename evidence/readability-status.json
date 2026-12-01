@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-01T07:45:42.421Z",
+  "checkedAt": "2026-12-01T07:59:19.725Z",
   "mode": "recovered ESM source",
-  "modules": 142,
+  "modules": 141,
   "decodedStrings": 11289,
   "tables": [
     {
@@ -93,7 +93,6 @@
     "src/game/hotbar.js",
     "src/ui/item-panels.js",
     "src/input/mouse-bindings.js",
-    "src/vendor/three-r186.js",
     "src/engine/text-codec.js",
     "src/engine/asset-loader.js",
     "src/network/asset-packs.js",
@@ -102,11 +101,11 @@
   ],
   "unboundIdentifiers": [],
   "unitTests": {
-    "passed": 25,
+    "passed": 27,
     "failed": 0
   },
   "differential": {
-    "comparisons": 91,
+    "comparisons": 94,
     "failed": 0,
     "errors": []
   },
@@ -116,7 +115,12 @@
       "loginVisible": true,
       "gameGraphImported": true,
       "errors": [],
-      "failed": []
+      "failed": [
+        {
+          "path": "/api/health",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
     },
     {
       "mode": "source",
@@ -130,7 +134,12 @@
       "loginVisible": true,
       "gameGraphImported": true,
       "errors": [],
-      "failed": []
+      "failed": [
+        {
+          "path": "/api/health",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
     }
   ],
   "originalSnapshotUnchanged": true,
@@ -139,35 +148,28 @@
     "Some local and shared-state binding names remain abbreviated; feature names and module layout are inferred from recovered behavior."
   ],
   "accountGame": {
-    "checkedAt": "2026-12-01T07:45:02.158Z",
-    "mode": "source",
-    "diagnosticsStartedAt": "2026-12-01T07:43:00.939Z",
+    "checkedAt": "2026-12-01T07:58:47.780Z",
+    "diagnosticsStartedAt": "2026-12-01T07:57:50.463Z",
+    "revision": "186",
     "map": 200,
     "mapLoaded": true,
     "mapLoading": false,
     "mapError": null,
-    "websocketFrames": 2977,
+    "rendererUsesNpmPackage": true,
+    "sceneUsesSamePackage": true,
     "websocketReadyState": 1,
+    "websocketFrames": 1419,
     "errors": [],
-    "panelsOpened": [
-      "inventory",
-      "character",
-      "skills"
-    ],
-    "model": {
-      "path": "/assets/models/p0.jxm",
-      "status": 200,
-      "bytes": 15212,
-      "magic": "JXM1",
-      "sha256": "86f1592daedfdf6d3e4b7b9f0804719be40b82689ecbadc17e13288872eb2713"
-    },
-    "display": {
-      "inventory": true,
-      "character": true,
-      "skills": true
-    },
-    "reusedAuthenticatedSession": true,
-    "credentialsPersisted": false
+    "dependencyRequests": [
+      {
+        "path": "/dependencies/three/three.module.js",
+        "status": 200
+      },
+      {
+        "path": "/dependencies/three/three.core.js",
+        "status": 200
+      }
+    ]
   },
   "layout": {
     "manifest": "evidence/source-layout.json",
@@ -176,5 +178,45 @@
     "featureModules": 73,
     "stageGroups": 22,
     "controllers": 9
-  }
+  },
+  "dependencies": [
+    {
+      "package": "three",
+      "version": "0.186.0",
+      "exports": [
+        "THREE",
+        "DoubleSide",
+        "LessDepth",
+        "RepeatWrapping",
+        "LinearFilter",
+        "SRGBColorSpace",
+        "Vector3",
+        "Texture",
+        "WebGLRenderTarget",
+        "Matrix4",
+        "Euler",
+        "Group",
+        "Color",
+        "Scene",
+        "BufferAttribute",
+        "BufferGeometry",
+        "MeshBasicMaterial",
+        "Mesh",
+        "SkinnedMesh",
+        "Bone",
+        "DataTexture",
+        "Skeleton",
+        "CompressedTexture",
+        "CanvasTexture",
+        "ShaderMaterial",
+        "MeshLambertMaterial",
+        "TextureLoader",
+        "OrthographicCamera",
+        "ImageBitmapLoader",
+        "ShaderChunk"
+      ]
+    }
+  ],
+  "accountGameEvidence": "evidence/three-package-game.json",
+  "browserCheckNote": "All three modes load login and the game graph without JavaScript errors. The browser command exited 1 because /api/health recorded net::ERR_ABORTED in snapshot/build; this request cancellation remains unresolved."
 }

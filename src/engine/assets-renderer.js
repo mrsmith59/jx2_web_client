@@ -31,8 +31,8 @@ import {
   encodeLegacyText,
   decodeGbk,
 } from "/src/engine/text-codec.js";
+import * as THREE from "three";
 import {
-  THREE,
   DoubleSide,
   LessDepth,
   RepeatWrapping,
@@ -62,7 +62,7 @@ import {
   OrthographicCamera,
   ImageBitmapLoader,
   ShaderChunk,
-} from "/src/vendor/three-r186.js";
+} from "three";
 /*! Copyright (c) VoLam2US. All rights reserved. */
 import { d } from "/src/runtime/require-shim.js";
 var dynamicRequire = ((e) =>

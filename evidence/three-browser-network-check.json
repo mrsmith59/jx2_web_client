@@ -1,0 +1,188 @@
+{
+  "testedAt": "2026-12-01T07:59:38.380Z",
+  "credentialsUsed": false,
+  "accountOrCharacterCreated": false,
+  "results": [
+    {
+      "mode": "snapshot",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "form": [
+        {
+          "type": "text",
+          "name": "username",
+          "placeholder": "Nhập tên tài khoản"
+        },
+        {
+          "type": "password",
+          "name": "password",
+          "placeholder": "Nhập mật khẩu"
+        },
+        {
+          "type": "checkbox",
+          "name": "",
+          "placeholder": ""
+        }
+      ],
+      "health": {
+        "status": 200,
+        "build": "8266625cb29b"
+      },
+      "session": {
+        "status": 200,
+        "exists": false,
+        "accounts": true,
+        "maxChars": 3
+      },
+      "tabIdentityPresent": true,
+      "errors": [],
+      "failed": [
+        {
+          "path": "/api/health",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "api": [
+        {
+          "path": "/api/session",
+          "status": 200
+        },
+        {
+          "path": "/api/health",
+          "status": 200
+        },
+        {
+          "path": "/api/health",
+          "status": 200
+        },
+        {
+          "path": "/api/session",
+          "status": 200
+        },
+        {
+          "path": "/api/health",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "mode": "source",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "form": [
+        {
+          "type": "text",
+          "name": "username",
+          "placeholder": "Nhập tên tài khoản"
+        },
+        {
+          "type": "password",
+          "name": "password",
+          "placeholder": "Nhập mật khẩu"
+        },
+        {
+          "type": "checkbox",
+          "name": "",
+          "placeholder": ""
+        }
+      ],
+      "health": {
+        "status": 200,
+        "build": "8266625cb29b"
+      },
+      "session": {
+        "status": 200,
+        "exists": false,
+        "accounts": true,
+        "maxChars": 3
+      },
+      "tabIdentityPresent": true,
+      "errors": [],
+      "failed": [],
+      "api": [
+        {
+          "path": "/api/session",
+          "status": 200
+        },
+        {
+          "path": "/api/health",
+          "status": 200
+        },
+        {
+          "path": "/api/health",
+          "status": 200
+        },
+        {
+          "path": "/api/session",
+          "status": 200
+        },
+        {
+          "path": "/api/health",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "mode": "build",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "form": [
+        {
+          "type": "text",
+          "name": "username",
+          "placeholder": "Nhập tên tài khoản"
+        },
+        {
+          "type": "password",
+          "name": "password",
+          "placeholder": "Nhập mật khẩu"
+        },
+        {
+          "type": "checkbox",
+          "name": "",
+          "placeholder": ""
+        }
+      ],
+      "health": {
+        "status": 200,
+        "build": "8266625cb29b"
+      },
+      "session": {
+        "status": 200,
+        "exists": false,
+        "accounts": true,
+        "maxChars": 3
+      },
+      "tabIdentityPresent": true,
+      "errors": [],
+      "failed": [
+        {
+          "path": "/api/health",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "api": [
+        {
+          "path": "/api/session",
+          "status": 200
+        },
+        {
+          "path": "/api/health",
+          "status": 200
+        },
+        {
+          "path": "/api/health",
+          "status": 200
+        },
+        {
+          "path": "/api/session",
+          "status": 200
+        },
+        {
+          "path": "/api/health",
+          "status": 200
+        }
+      ]
+    }
+  ]
+}

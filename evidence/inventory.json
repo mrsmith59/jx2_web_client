@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:41:59.456Z",
+  "generatedAt": "2026-12-01T07:56:30.560Z",
   "evidenceType": "Static source observations; endpoint listings do not establish authorization or runtime reachability.",
   "modules": [
     {
@@ -470,14 +470,15 @@
     },
     {
       "file": "src/engine/assets-renderer.js",
-      "bytes": 107417,
+      "bytes": 107420,
       "imports": [
         "/src/engine/audio.js",
         "/src/engine/model-loader.js",
         "/src/network/asset-packs.js",
         "/src/engine/asset-loader.js",
         "/src/engine/text-codec.js",
-        "/src/vendor/three-r186.js",
+        "three",
+        "three",
         "/src/runtime/require-shim.js"
       ],
       "exports": [
@@ -787,10 +788,10 @@
     },
     {
       "file": "src/engine/model-loader.js",
-      "bytes": 16907,
+      "bytes": 16887,
       "imports": [
         "/src/engine/asset-loader.js",
-        "/src/vendor/three-r186.js"
+        "three"
       ],
       "exports": [
         "characterPitch",
@@ -2166,43 +2167,6 @@
       "exports": [
         "Dk",
         "createWorldMap"
-      ]
-    },
-    {
-      "file": "src/vendor/three-r186.js",
-      "bytes": 1139639,
-      "imports": [],
-      "exports": [
-        "THREE",
-        "DoubleSide",
-        "LessDepth",
-        "RepeatWrapping",
-        "LinearFilter",
-        "SRGBColorSpace",
-        "Vector3",
-        "Texture",
-        "WebGLRenderTarget",
-        "Matrix4",
-        "Euler",
-        "Group",
-        "Color",
-        "Scene",
-        "BufferAttribute",
-        "BufferGeometry",
-        "MeshBasicMaterial",
-        "Mesh",
-        "SkinnedMesh",
-        "Bone",
-        "DataTexture",
-        "Skeleton",
-        "CompressedTexture",
-        "CanvasTexture",
-        "ShaderMaterial",
-        "MeshLambertMaterial",
-        "TextureLoader",
-        "OrthographicCamera",
-        "ImageBitmapLoader",
-        "ShaderChunk"
       ]
     },
     {

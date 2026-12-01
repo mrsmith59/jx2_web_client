@@ -21,7 +21,7 @@ import {
   Mesh,
   Euler,
   Group,
-} from "/src/vendor/three-r186.js";
+} from "three";
 var BLOB_ARRAY_TYPES = {
   Float32Array,
   Uint16Array,

@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-01T08:00:34.342Z",
+  "dependency": {
+    "name": "three",
+    "version": "0.186.0"
+  },
+  "sourceModules": 141,
+  "vendorSourceRemoved": true,
+  "recoverCompleted": true,
+  "recoveryDoesNotGenerateVendor": true,
+  "buildCompleted": true,
+  "buildIndependentOfNodeModules": true,
+  "unitTests": {
+    "passed": 27,
+    "failed": 0
+  },
+  "differential": {
+    "comparisons": 94,
+    "failed": 0
+  },
+  "accountEvidence": "evidence/three-package-game.json",
+  "browserModes": [
+    {
+      "mode": "snapshot",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "errors": [],
+      "failed": [
+        {
+          "path": "/api/health",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "mode": "source",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "build",
+      "loginVisible": true,
+      "gameGraphImported": true,
+      "errors": [],
+      "failed": [
+        {
+          "path": "/api/health",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    }
+  ],
+  "browserCommandExitCode": 1,
+  "browserLimitation": "Request /api/health was aborted in snapshot/build; all three modes loaded the game graph without JS errors."
+}
